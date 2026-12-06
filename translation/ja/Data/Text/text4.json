@@ -1,0 +1,89 @@
+{
+  "source": "Data/Text/text4.txt",
+  "entries": {
+    "IDS_T_MiddleEast_Base_Tile15": {
+      "h": "1b969937f9a2d439",
+      "ja": "畑1"
+    },
+    "IDS_T_MiddleEast_Base_Tile21": {
+      "h": "30abefa6853afcc4",
+      "ja": "畑2"
+    },
+    "IDS_T_MiddleEast_Base_Tile27": {
+      "h": "9bc156291fdf7dc4",
+      "ja": "畑3"
+    },
+    "IDS_T_MiddleEast_Base_Tile33": {
+      "h": "4582295deb957e4f",
+      "ja": "畑4"
+    },
+    "IDS_T_MiddleEast_Overlay_Tile131": {
+      "h": "c2912696e5bd9a50",
+      "ja": "開水面"
+    },
+    "IDS_T_MiddleEast_Overlay_Tile23": {
+      "h": "23ce8eb4cfca9bdb",
+      "ja": "囲い地オーバーレイ"
+    },
+    "IDS_T_MiddleEast_Overlay_Tile67": {
+      "h": "15a0e07a4b724824",
+      "ja": "死角地オーバーレイ"
+    },
+    "IDS_T_NorthernEurope_Base_Tile15": {
+      "h": "1b969937f9a2d439",
+      "ja": "畑1"
+    },
+    "IDS_T_NorthernEurope_Base_Tile21": {
+      "h": "30abefa6853afcc4",
+      "ja": "畑2"
+    },
+    "IDS_T_NorthernEurope_Base_Tile27": {
+      "h": "9bc156291fdf7dc4",
+      "ja": "畑3"
+    },
+    "IDS_T_NorthernEurope_Base_Tile33": {
+      "h": "4582295deb957e4f",
+      "ja": "畑4"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile131": {
+      "h": "c2912696e5bd9a50",
+      "ja": "開水面"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile23": {
+      "h": "23ce8eb4cfca9bdb",
+      "ja": "囲い地オーバーレイ"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile67": {
+      "h": "15a0e07a4b724824",
+      "ja": "死角地オーバーレイ"
+    },
+    "IDS_T_SouthernEurope_Base_Tile15": {
+      "h": "1b969937f9a2d439",
+      "ja": "畑1"
+    },
+    "IDS_T_SouthernEurope_Base_Tile21": {
+      "h": "30abefa6853afcc4",
+      "ja": "畑2"
+    },
+    "IDS_T_SouthernEurope_Base_Tile27": {
+      "h": "9bc156291fdf7dc4",
+      "ja": "畑3"
+    },
+    "IDS_T_SouthernEurope_Base_Tile33": {
+      "h": "4582295deb957e4f",
+      "ja": "畑4"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile131": {
+      "h": "c2912696e5bd9a50",
+      "ja": "開水面"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile23": {
+      "h": "23ce8eb4cfca9bdb",
+      "ja": "囲い地オーバーレイ"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile67": {
+      "h": "15a0e07a4b724824",
+      "ja": "死角地オーバーレイ"
+    }
+  }
+}

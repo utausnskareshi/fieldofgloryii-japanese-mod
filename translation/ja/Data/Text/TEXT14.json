@@ -1,0 +1,13 @@
+{
+  "source": "Data/Text/TEXT14.TXT",
+  "entries": {
+    "IDS_RANKED_GAME": {
+      "h": "b16941edb37d9d95",
+      "ja": "ランク戦挑戦"
+    },
+    "IDS_RANKED_CHALLENGE": {
+      "h": "4494050f36c88134",
+      "ja": "** ランク戦挑戦 **"
+    }
+  }
+}

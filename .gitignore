@@ -1,0 +1,18 @@
+# build output
+bin/
+obj/
+dist/
+TestResults/
+*.user
+.vs/
+.vscode/
+
+# fetched at build time (build/fetch-fonts.ps1); see assets/fonts/fonts.json
+assets/fonts/*.ttf
+
+# local work area: English text extracted from YOUR OWN game install. Never commit.
+work/
+
+# python
+__pycache__/
+*.pyc

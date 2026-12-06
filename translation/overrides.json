@@ -1,0 +1,13 @@
+{
+  "Data/Text/Text1.txt": {
+    "IDS_LANG_ENG": "英語",
+    "IDS_LANG_FRE": "フランス語",
+    "IDS_LANG_GER": "ドイツ語",
+    "IDS_LANG_ITA": "イタリア語",
+    "IDS_LANG_RUS": "ロシア語",
+    "IDS_LANG_SPA": "スペイン語"
+  },
+  "Data/Text/text3.txt": {
+    "IDS_THE": " "
+  }
+}

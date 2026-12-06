@@ -1,0 +1,429 @@
+{
+  "source": "Campaigns/0Hypothetical/TEXT3.TXT",
+  "entries": {
+    "IDS_HYPO_CrusaderSeljuq1": {
+      "h": "7ab819805fac6ea0",
+      "ja": "第1回十字軍 1097年"
+    },
+    "IDS_HYPO_INTRO_CrusaderSeljuq1": {
+      "h": "3cd7e858d8265776",
+      "ja": "1097年、第1回十字軍は聖地へ向かう途上、アナトリア（トルコ）のセルジューク・トルコ領を通過した。トルコ軍はその通過を阻もうとした。"
+    },
+    "IDS_HYPO_CrusaderSyrian1": {
+      "h": "55a4354f6a8d7d97",
+      "ja": "1：第1回十字軍 1098年"
+    },
+    "IDS_HYPO_INTRO_CrusaderSyrian1": {
+      "h": "c2ec330e22304ace",
+      "ja": "1097年10月から1098年6月にかけて、第1回十字軍はアンティオキアを包囲し、ダマスクス、アレッポ、モスルのトルコ系アタベクによる3度の救援の試みを撃退した。"
+    },
+    "IDS_HYPO_CrusaderFatimid1": {
+      "h": "c06d01434555e1ed",
+      "ja": "1：第1回十字軍 1101年"
+    },
+    "IDS_HYPO_INTRO_CrusaderFatimid1": {
+      "h": "2ac00a1fd1589f39",
+      "ja": "聖都エルサレムを占領し（住民を虐殺し）たのち、第1回十字軍はファーティマ朝エジプトの反撃を幾度か退けた。"
+    },
+    "IDS_HYPO_CrusaderFatimid2": {
+      "h": "c047966466b8da4c",
+      "ja": "2：エジプト侵攻 1168年"
+    },
+    "IDS_HYPO_INTRO_CrusaderFatimid2": {
+      "h": "bb638892fb691fe5",
+      "ja": "1154年から1169年にかけて、十字軍国家のエルサレム王国は、ファーティマ朝エジプトの征服を幾度か試みた。"
+    },
+    "IDS_HYPO_CrusaderSeljuq2": {
+      "h": "ad4ec0d0757e4196",
+      "ja": "第3回十字軍 1190年"
+    },
+    "IDS_HYPO_INTRO_CrusaderSeljuq2": {
+      "h": "4dba15282cb370af",
+      "ja": "第3回十字軍の際、神聖ローマ皇帝フリードリヒ1世バルバロッサの軍はトルコ領アナトリアを通過し、セルジューク・トルコと戦って勝利を収めた。"
+    },
+    "IDS_HYPO_CrusaderAyyubid": {
+      "h": "f1a66a7b04ca1911",
+      "ja": "サラーフ・アッディーン 1182年"
+    },
+    "IDS_HYPO_INTRO_CrusaderAyyubid": {
+      "h": "629d5e2fd3c84330",
+      "ja": "1164年から1192年にかけて、エジプトとシリアのアイユーブ朝スルタン、サラーフ・アッディーンは、エルサレム王国に対して一連の戦争を戦った。"
+    },
+    "IDS_HYPO_CrusaderSyrian2": {
+      "h": "c047966466b8da4c",
+      "ja": "2：エジプト侵攻 1168年"
+    },
+    "IDS_HYPO_INTRO_CrusaderSyrian2": {
+      "h": "dd4fd374b11c4115",
+      "ja": "1160年代、十字軍国家のエルサレム王国がファーティマ朝エジプトの征服を幾度も試みるなか、ファーティマ朝はシリアのヌール・アッディーンに援軍を求めた。"
+    },
+    "IDS_HYPO_FatimidSyrian": {
+      "h": "7b4692a4e931f3ca",
+      "ja": "エジプト侵攻 1163年"
+    },
+    "IDS_HYPO_INTRO_FatimidSyrian": {
+      "h": "f9891ecc15c59de6",
+      "ja": "1163年、廃位されたファーティマ朝の宰相シャーワルを復位させるため、シリア軍がエジプトに派遣された。"
+    },
+    "IDS_HYPO_ByzantineArmenian": {
+      "h": "18f87e4f09d55112",
+      "ja": "キリキア再征服 1137年"
+    },
+    "IDS_HYPO_INTRO_ByzantineArmenian": {
+      "h": "e5f2a3e2ba7b628c",
+      "ja": "1137年から1138年にかけて、ビザンツ皇帝ヨハネス2世コムネノスはアルメニア・キリキアの大半を再征服した。"
+    },
+    "IDS_HYPO_SeljuqArmenian": {
+      "h": "eff74aff62553f75",
+      "ja": "セルジュークの侵攻 1118年"
+    },
+    "IDS_HYPO_INTRO_SeljuqArmenian": {
+      "h": "b9017aedfb34db52",
+      "ja": "1111年、キリキアのアルメニア人は、ルーム・セルジューク朝の侵攻を撃退することができた。"
+    },
+    "IDS_HYPO_ArmenianCrusader": {
+      "h": "94fde21e6692a706",
+      "ja": "アンティオキア継承戦争 1201～1219年"
+    },
+    "IDS_HYPO_INTRO_ArmenianCrusader": {
+      "h": "79b439fa197f46c3",
+      "ja": "1201年から1219年にかけて、アルメニア・キリキア初代の王、偉大なるレヴォン1世は、アンティオキア公国の宗主権をめぐって、十字軍ともシリアのイスラム教徒とも戦った。"
+    },
+    "IDS_HYPO_ArmenianSyrian": {
+      "h": "94fde21e6692a706",
+      "ja": "アンティオキア継承戦争 1201～1219年"
+    },
+    "IDS_HYPO_INTRO_ArmenianSyrian": {
+      "h": "79b439fa197f46c3",
+      "ja": "1201年から1219年にかけて、アルメニア・キリキア初代の王、偉大なるレヴォン1世は、アンティオキア公国の宗主権をめぐって、十字軍ともシリアのイスラム教徒とも戦った。"
+    },
+    "IDS_HYPO_ArmenianMamluk": {
+      "h": "5d2b93c0144deba8",
+      "ja": "マムルーク朝の侵攻 1275年"
+    },
+    "IDS_HYPO_INTRO_ArmenianMamluk": {
+      "h": "4bb928a59ff67172",
+      "ja": "1275年、エジプトのマムルーク朝はアルメニア・キリキア王国に侵攻した。"
+    },
+    "IDS_HYPO_ByzantineSeljuq1": {
+      "h": "10b38213f5da08da",
+      "ja": "1：マンジケルトの戦役 1071年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSeljuq1": {
+      "h": "13a29ee7098c001f",
+      "ja": "1071年、ビザンツ軍はマンジケルトの戦いでセルジューク・トルコに決定的な敗北を喫した。"
+    },
+    "IDS_HYPO_ByzantineSeljuq2": {
+      "h": "210a0dce714ce2f2",
+      "ja": "2：フィロメリオンの戦役 1116年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSeljuq2": {
+      "h": "0b03af926223e79e",
+      "ja": "1116年、ビザンツ軍はフィロメリオンの戦いでセルジューク・トルコに大きな打撃を与えた。"
+    },
+    "IDS_HYPO_ByzantineSeljuq3": {
+      "h": "7bbacf5975e37f4e",
+      "ja": "3：ミュリオケファロンの戦役 1176年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSeljuq3": {
+      "h": "3c3a7df6a776541e",
+      "ja": "1176年、ビザンツ軍はミュリオケファロンの戦いでセルジューク・トルコに大敗を喫した。"
+    },
+    "IDS_HYPO_ByzantineNorman3": {
+      "h": "3b717d8fb3f1b3ff",
+      "ja": "3：ノルマンのギリシア侵攻 1082年"
+    },
+    "IDS_HYPO_INTRO_ByzantineNorman3": {
+      "h": "f1ecec193141d789",
+      "ja": "1081年、ロベルト・グイスカルドとその子ボエモン率いるイタリア・ノルマン人はビザンツ帝国に侵攻し、皇帝アレクシオス1世コムネノスの軍を破って、ギリシアに進軍した。彼らは1083年にようやく追い出された。"
+    },
+    "IDS_HYPO_ByzantineSicilian": {
+      "h": "415ed4830c580f01",
+      "ja": "シチリアのギリシア侵攻 1185年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSicilian": {
+      "h": "c5fb94815a7f7cb9",
+      "ja": "1185年、シチリア王ウィリアム2世はビザンツ帝国に侵攻し、テッサロニキに達してこれを占領したが、皇帝イサキオス・アンゲロスの軍に敗れた。"
+    },
+    "IDS_HYPO_LatinBulgarian": {
+      "h": "c8ba16ccf818d8ce",
+      "ja": "ラテン帝国 1205年"
+    },
+    "IDS_HYPO_INTRO_LatinBulgarian": {
+      "h": "2bf51f51016e88f4",
+      "ja": "第4回十字軍がコンスタンティノープルを占領した翌年の1205年、ラテン皇帝ボードゥアン1世の軍は、アドリアノープルを包囲中にブルガリア軍の攻撃を受けた。"
+    },
+    "IDS_HYPO_ByzantineLatin": {
+      "h": "61c3e0a2a72e34ff",
+      "ja": "ポイマネノンの戦役 1224年"
+    },
+    "IDS_HYPO_INTRO_ByzantineLatin": {
+      "h": "0c53692ec61b9e73",
+      "ja": "1224年、ラテン帝国軍とニカイア・ビザンツ帝国軍は、マルマラ海の南のポイマネノンで相まみえた。"
+    },
+    "IDS_HYPO_NikaianEpirot": {
+      "h": "2d5d3a661ee247ea",
+      "ja": "ニカイア・エピロス戦争 1254年"
+    },
+    "IDS_HYPO_INTRO_NikaianEpirot": {
+      "h": "0efd6e98365671d7",
+      "ja": "第4回十字軍によるコンスタンティノープル占領とラテン帝国の成立ののち、ニカイア、エピロス、トレビゾンドにビザンツの残存国家が生まれた。ラテン帝国の力が衰えるにつれ、ニカイアとエピロスは、どちらがビザンツ帝国の後継となるかをめぐって争った。"
+    },
+    "IDS_HYPO_EpirotBulgarian": {
+      "h": "0a37d60501659a64",
+      "ja": "クロコトニツァの戦役 1230年"
+    },
+    "IDS_HYPO_INTRO_EpirotBulgarian": {
+      "h": "0ee59b3564849d7a",
+      "ja": "1230年、エピロスとテッサリアの支配者テオドロス・コムネノス・ドゥーカスはブルガリアに侵攻したが、ブルガリア皇帝イヴァン・アセン2世に敗れた。"
+    },
+    "IDS_HYPO_ByzantinePecheneg1": {
+      "h": "8714622250e6e572",
+      "ja": "1：ペチェネグの反乱 1050年"
+    },
+    "IDS_HYPO_INTRO_ByzantinePecheneg1": {
+      "h": "c9fd48644c81168f",
+      "ja": "1049年、ペチェネグの戦士1万5000人を東の国境へ移そうとしたビザンツの試みは、4年間続く反乱を招いた。"
+    },
+    "IDS_HYPO_ByzantinePecheneg2": {
+      "h": "977f0bbe0ef4fe77",
+      "ja": "2：ペチェネグの侵攻 1089年"
+    },
+    "IDS_HYPO_INTRO_ByzantinePecheneg2": {
+      "h": "a6b9e628d4921eb9",
+      "ja": "1087年、ビザンツ帝国は巨大なペチェネグの大群の侵攻を受け、バルカンを略奪して回ったが、1091年のレブニオンでビザンツ・クマン連合軍に決定的な敗北を喫した。"
+    },
+    "IDS_HYPO_ByzantineCrusader1": {
+      "h": "ef58b615442b093f",
+      "ja": "ビザンツ・アンティオキア戦争 1101年"
+    },
+    "IDS_HYPO_INTRO_ByzantineCrusader1": {
+      "h": "1c4d016603e47f17",
+      "ja": "1100年から1108年にかけて、十字軍国家のアンティオキア公国はビザンツ帝国と戦争状態にあった。"
+    },
+    "IDS_HYPO_ByzantineHungarian1": {
+      "h": "846444d009f38a8c",
+      "ja": "1：ビザンツ・ハンガリー戦争 1128年"
+    },
+    "IDS_HYPO_INTRO_ByzantineHungarian1": {
+      "h": "2876c270c26157ea",
+      "ja": "1127年から1129年にかけて、ビザンツ帝国はハンガリーと戦争状態にあった。"
+    },
+    "IDS_HYPO_ByzantineHungarian2": {
+      "h": "3edd1f253e84713a",
+      "ja": "2：ビザンツ・ハンガリー戦争 1164年"
+    },
+    "IDS_HYPO_INTRO_ByzantineHungarian2": {
+      "h": "5e14822673a003df",
+      "ja": "1163年から1168年にかけて、ビザンツ帝国はハンガリーと戦争状態にあり、シルミウムの戦いでのビザンツの勝利で頂点に達した。"
+    },
+    "IDS_HYPO_ByzantineBulgarian1": {
+      "h": "d3fda74b937fc6d8",
+      "ja": "1：第二次ブルガリア帝国 1186年"
+    },
+    "IDS_HYPO_INTRO_ByzantineBulgarian1": {
+      "h": "e723236a6c90e389",
+      "ja": "1185年、ヴラフ人とブルガリア人によるビザンツ帝国への反乱が成功し、第二次ブルガリア帝国が成立した。"
+    },
+    "IDS_HYPO_ByzantineBulgarian2": {
+      "h": "504908a7eb30553b",
+      "ja": "2：ブルガリア・ニカイア戦争 1255年"
+    },
+    "IDS_HYPO_INTRO_ByzantineBulgarian2": {
+      "h": "9e9e019d26093cc4",
+      "ja": "1254年から1256年にかけて、ブルガリア帝国は、ニカイア・ビザンツ帝国に再征服された領土の奪還を試みたが、失敗に終わった。"
+    },
+    "IDS_HYPO_ByzantineSerbian1": {
+      "h": "40465190c0f3420c",
+      "ja": "1：タラの戦役 1150年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSerbian1": {
+      "h": "7b63011c881acf2b",
+      "ja": "1150年、セルビア大公ウロシュ2世はビザンツ帝国に侵攻したが、タラの戦いで敗れた。"
+    },
+    "IDS_HYPO_ByzantineSerbian2": {
+      "h": "bf4284ce8aac4c35",
+      "ja": "2：パンティナの戦役 1167年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSerbian2": {
+      "h": "d7428d295f9b50f0",
+      "ja": "1167年、セルビアの継承をめぐる戦争は、パンティナの戦いでのビザンツの敗北に終わった。"
+    },
+    "IDS_HYPO_ByzantineCuman1": {
+      "h": "acf6891314f101dc",
+      "ja": "クマンの侵攻 1094年"
+    },
+    "IDS_HYPO_INTRO_ByzantineCuman1": {
+      "h": "4c358c16a2ac4b83",
+      "ja": "1094年、クマン人の大群がビザンツ帝国のバルカン諸州を襲撃したが、アドリアノープル近郊で敗れた。"
+    },
+    "IDS_HYPO_BulgarianSerbian": {
+      "h": "3e1960ad84c899d0",
+      "ja": "ブルガリア・セルビア戦争 1203年"
+    },
+    "IDS_HYPO_INTRO_BulgarianSerbian": {
+      "h": "8932bb1692bfb073",
+      "ja": "1203年、ブルガリアはセルビア人をニシュから追い払った。ニシュは、セルビア人がハンガリーのエメリックから臣下として与えられていた地であった。"
+    },
+    "IDS_HYPO_SerbianMongol": {
+      "h": "b7059d846e7d9344",
+      "ja": "モンゴルの侵攻 1242年"
+    },
+    "IDS_HYPO_INTRO_SerbianMongol": {
+      "h": "7bfcc0e1e393262e",
+      "ja": "モーヒの戦いでハンガリー軍が敗れたのち、モンゴル軍はセルビアとブルガリアに侵攻した。"
+    },
+    "IDS_HYPO_BulgarianMongol2": {
+      "h": "b7059d846e7d9344",
+      "ja": "モンゴルの侵攻 1242年"
+    },
+    "IDS_HYPO_INTRO_BulgarianMongol2": {
+      "h": "7bfcc0e1e393262e",
+      "ja": "モーヒの戦いでハンガリー軍が敗れたのち、モンゴル軍はセルビアとブルガリアに侵攻した。"
+    },
+    "IDS_HYPO_MongolKhwarazmian": {
+      "h": "d0a91ead52dc8dfb",
+      "ja": "モンゴルの征服 1220年"
+    },
+    "IDS_HYPO_INTRO_MongolKhwarazmian": {
+      "h": "ac005376c288ca3e",
+      "ja": "1219年から1221年にかけて、モンゴルはホラズム・シャー朝の最初の征服を成し遂げた。"
+    },
+    "IDS_HYPO_KhwarazmianSeljuq": {
+      "h": "d2fbc0bf8d4f4543",
+      "ja": "セルジューク朝の滅亡 1194年"
+    },
+    "IDS_HYPO_INTRO_KhwarazmianSeljuq": {
+      "h": "b2aeca8f06a7e40f",
+      "ja": "1194年、ホラズムの君主アラー・アッディーン・テキシュは、ハマダーンの最後のセルジューク朝スルタン、トゥグリル3世を破って討ち取った。"
+    },
+    "IDS_HYPO_KhwarazmianGhurid": {
+      "h": "70ddcb1919b9652e",
+      "ja": "ゴール朝の滅亡 1215年"
+    },
+    "IDS_HYPO_INTRO_KhwarazmianGhurid": {
+      "h": "188fcee5ee5f1387",
+      "ja": "1215年、ホラズム・シャーのアラー・アッディーン・ムハンマド2世は、1206年にデリー・スルタン朝が分離したのちのゴール朝の残存領を征服した。"
+    },
+    "IDS_HYPO_MongolSeljuq": {
+      "h": "d301a3f2bdbfbafd",
+      "ja": "モンゴルの侵攻 1243年"
+    },
+    "IDS_HYPO_INTRO_MongolSeljuq": {
+      "h": "2f73ab3ecf3a9839",
+      "ja": "1243年、モンゴルはルーム・セルジューク朝に侵攻してこれを破り、スルタンに臣従を受け入れさせた。"
+    },
+    "IDS_HYPO_SeljuqGhaznavid": {
+      "h": "f83bea1557dbf983",
+      "ja": "ダンダナカン戦役 1040年"
+    },
+    "IDS_HYPO_INTRO_SeljuqGhaznavid": {
+      "h": "1e4c704e3d635f8c",
+      "ja": "1040年、セルジューク・トルコはダンダーナカーンの戦いでガズナ朝を破り、ホラーサーンにおけるガズナ朝の支配を終わらせた。"
+    },
+    "IDS_HYPO_GhaznavidGhurid": {
+      "h": "09d4573bf1a9be86",
+      "ja": "ゴール朝の征服 1186年"
+    },
+    "IDS_HYPO_INTRO_GhaznavidGhurid": {
+      "h": "7581b4fff81f3994",
+      "ja": "1186年、ゴール朝はガズナ朝権力の最後の拠点であったラホールを征服した。"
+    },
+    "IDS_HYPO_GhuridDelhi": {
+      "h": "3f62efd24aaafb16",
+      "ja": "タラインの戦役 1216年"
+    },
+    "IDS_HYPO_INTRO_GhuridDelhi": {
+      "h": "0f61da72d44694f1",
+      "ja": "1215年にゴール朝の首都ガズニがホラズム人の手に落ちたのち、追われたゴール朝の支配者は、1206年までゴール朝の一部であったデリー・スルタン朝への支配を取り戻そうと試みた。彼はタラインの戦いで敗れた。"
+    },
+    "IDS_HYPO_DelhiMongol": {
+      "h": "bd07464e532ccd9d",
+      "ja": "モンゴルのインド侵攻 1241年"
+    },
+    "IDS_HYPO_INTRO_DelhiMongol": {
+      "h": "bfe389c73ce55a6f",
+      "ja": "1221年から1327年にかけて、モンゴルは幾度かインドに侵攻した。"
+    },
+    "IDS_HYPO_DelhiRajput": {
+      "h": "258103bdaaffcca0",
+      "ja": "ラージャスターン侵攻 1226年"
+    },
+    "IDS_HYPO_INTRO_DelhiRajput": {
+      "h": "6841dd80b8c80519",
+      "ja": "シャムス・ウッディーン・イルトゥトゥミシュの治世、デリー・スルタン朝はラージャスターンの一部を征服した。"
+    },
+    "IDS_HYPO_MongolSyrian": {
+      "h": "e21e2b8d4fcf076d",
+      "ja": "モンゴルのシリア征服 1260年"
+    },
+    "IDS_HYPO_INTRO_MongolSyrian": {
+      "h": "8bc47d6dbe6f6171",
+      "ja": "1260年、モンゴルは地元のアイユーブ朝諸侯からシリアを征服した。"
+    },
+    "IDS_HYPO_MongolGeorgian": {
+      "h": "2a8291d9ff1b4c39",
+      "ja": "モンゴルのジョージア征服 1236年"
+    },
+    "IDS_HYPO_INTRO_MongolGeorgian": {
+      "h": "c3afff473e73ac48",
+      "ja": "1236年、ジョージア王国はモンゴルに服属させられた。"
+    },
+    "IDS_HYPO_MongolMamluk": {
+      "h": "50c82d8a32875886",
+      "ja": "アイン・ジャールート戦役 1260年"
+    },
+    "IDS_HYPO_INTRO_MongolMamluk": {
+      "h": "99dc24484eace131",
+      "ja": "1260年、モンゴルはアイン・ジャールートの戦いでエジプトのマムルーク朝に敗れ、ついに好敵手に出会った。"
+    },
+    "IDS_HYPO_GeorgianSeljuq1": {
+      "h": "d73870d642187737",
+      "ja": "1：アルプ・アルスラーン 1064年"
+    },
+    "IDS_HYPO_INTRO_GeorgianSeljuq1": {
+      "h": "26e86aede73050fe",
+      "ja": "1064年、ジョージアはアルプ・アルスラーンのセルジューク・トルコに席巻されたが、のちに立ち直ることができた。"
+    },
+    "IDS_HYPO_GeorgianSeljuq2": {
+      "h": "b71bcb53008af677",
+      "ja": "2：ディドゴリの戦役 1121年"
+    },
+    "IDS_HYPO_INTRO_GeorgianSeljuq2": {
+      "h": "00ded3a1971a85c1",
+      "ja": "1121年、バグダードのセルジューク朝スルタンはジョージアに侵攻したが、ディドゴリの戦いで敗れた。"
+    },
+    "IDS_HYPO_GeorgianSeljuq3": {
+      "h": "39325a2c6ba59ed5",
+      "ja": "3：バシアニの戦役 1203年"
+    },
+    "IDS_HYPO_INTRO_GeorgianSeljuq3": {
+      "h": "e7136dfdccc85cd5",
+      "ja": "1203年、ジョージアの拡大に警戒したルーム・セルジューク朝のスルタンはジョージアに侵攻したが、バシアニの戦いで敗れた。"
+    },
+    "IDS_HYPO_GeorgianAyyubid": {
+      "h": "2200af26020539d9",
+      "ja": "ジョージア・アイユーブ朝戦争 1209年"
+    },
+    "IDS_HYPO_INTRO_GeorgianAyyubid": {
+      "h": "f6982b5770330d71",
+      "ja": "1209年、アナトリア東部でアイユーブ朝を犠牲にして勢力を広げようとしたジョージアの試みは、膠着状態に終わった。"
+    },
+    "IDS_HYPO_AyyubidSyrian": {
+      "h": "1799a2a08908cbbd",
+      "ja": "ハマの角の戦役 1175年"
+    },
+    "IDS_HYPO_INTRO_AyyubidSyrian": {
+      "h": "88d4d73164ee6710",
+      "ja": "1175年、シリアにおけるサラディンのアイユーブ朝とザンギー朝の戦争は、アイユーブ朝の勝利で終わった。"
+    },
+    "IDS_HYPO_TrebizondSeljuq": {
+      "h": "4a74db0d504ec5be",
+      "ja": "トレビゾンド・セルジューク戦争 1254年"
+    },
+    "IDS_HYPO_INTRO_TrebizondSeljuq": {
+      "h": "23840d00c4848b60",
+      "ja": "13世紀の大半、トレビゾンド帝国はセルジューク・トルコと争っていた。"
+    }
+  }
+}

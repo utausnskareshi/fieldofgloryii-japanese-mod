@@ -1,0 +1,1005 @@
+{
+  "source": "Multiplayer/MP_SOUTH_WEST_EARLY/TEXT9.TXT",
+  "entries": {
+    "IDS_CUSTOMGENERAL_1": {
+      "h": "55e3b735c8fc1daf",
+      "ja": "ハンフリー・ド・オートヴィル"
+    },
+    "IDS_CUSTOMGENERAL_2": {
+      "h": "1cdf9921bc1155b7",
+      "ja": "アヴェルサのリチャード"
+    },
+    "IDS_CUSTOMGENERAL_3": {
+      "h": "36d807830be1f58c",
+      "ja": "ロベルト・グイスカルド"
+    },
+    "IDS_CUSTOMGENERAL_4": {
+      "h": "faa2b0f947869b7a",
+      "ja": "ユーグ伯"
+    },
+    "IDS_CUSTOMGENERAL_5": {
+      "h": "f48278009c256b9c",
+      "ja": "ヴェルナー・フォン・マーデン"
+    },
+    "IDS_CUSTOMGENERAL_6": {
+      "h": "d3c3163c0e3a49df",
+      "ja": "アルベルト・フォン・ヴィンタートゥール"
+    },
+    "IDS_CUSTOMGENERAL_7": {
+      "h": "d2a4907074fa8351",
+      "ja": "ベネヴェント公子ルドルフ"
+    },
+    "IDS_CUSTOMGENERAL_8": {
+      "h": "3c4b966a71a6d78e",
+      "ja": "ロレーヌ公ジェラール"
+    },
+    "IDS_AUTO_MARKER_0": {
+      "h": "b7b3e22e2e3a2d78",
+      "ja": "チヴィターテ"
+    },
+    "IDS_AUTO_MARKER_1": {
+      "h": "e6d158a135fb7ac9",
+      "ja": "シポントへ"
+    },
+    "IDS_SCN_CIVITATE_PAPAL1_BP0TEXT": {
+      "h": "28698c5bdfbb0be9",
+      "ja": "教皇軍はまだ戦闘準備中で、動くことができない。"
+    },
+    "IDS_SCN_CIVITATE_PAPAL2_BP0TEXT": {
+      "h": "b5a21502acea1f01",
+      "ja": "教皇軍は命令を受けられるようになった。"
+    },
+    "IDS_CUSTOMUNITNAME_1": {
+      "h": "824b8b0b3782c409",
+      "ja": "ノルマンの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_2": {
+      "h": "f9b9b6ef845868a9",
+      "ja": "ロンバルディアの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_3": {
+      "h": "f6aa2b88095ec2c4",
+      "ja": "イタリアの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_4": {
+      "h": "fa1ea2f09fec63fe",
+      "ja": "カラブリア槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_5": {
+      "h": "932bc55bcacd0934",
+      "ja": "ドイツ傭兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_6": {
+      "h": "592a973b20b79a72",
+      "ja": "ロンバルディアの民兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_7": {
+      "h": "f4db62c3ce15e1d5",
+      "ja": "イタリアの民兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_8": {
+      "h": "366252a59f3de696",
+      "ja": "イタリアの民兵弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_9": {
+      "h": "471af2146fa15bc0",
+      "ja": "ロンバルディア弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_10": {
+      "h": "3d180af2b29ae745",
+      "ja": "イタリア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_11": {
+      "h": "f6aa2b88095ec2c4",
+      "ja": "イタリアの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_12": {
+      "h": "f9b9b6ef845868a9",
+      "ja": "ロンバルディアの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_13": {
+      "h": "35da95d571e7331c",
+      "ja": "シュヴァーベン騎士"
+    },
+    "IDS_CUSTOMUNITNAME_14": {
+      "h": "6ba733482af94491",
+      "ja": "シュヴァーベン弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_15": {
+      "h": "5da3448d9c19c4e5",
+      "ja": "ロンバルディア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_16": {
+      "h": "b071dfe102ee3141",
+      "ja": "ロンバルディア軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_17": {
+      "h": "ac3a4f6faf198746",
+      "ja": "ロンバルディア農民"
+    },
+    "IDS_CUSTOMUNITNAME_18": {
+      "h": "9166f2fdd2db70ec",
+      "ja": "ドイツ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_19": {
+      "h": "e2644a1211f6f755",
+      "ja": "セビリアの重装甲槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_20": {
+      "h": "4ba956ecc3c0248e",
+      "ja": "アンダルシア軽騎兵（投槍）"
+    },
+    "IDS_CUSTOMUNITNAME_21": {
+      "h": "eeb5ea9c43dc0a58",
+      "ja": "アンダルシア軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_22": {
+      "h": "0a3785b305965f7e",
+      "ja": "アンダルシア騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_23": {
+      "h": "9b5e4c008dd7eb70",
+      "ja": "ムラービト騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_24": {
+      "h": "5e48d2dd80e82d55",
+      "ja": "ムラービトのラクダ槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_25": {
+      "h": "eabf595a5921376c",
+      "ja": "ムラービト軽騎兵（投槍）"
+    },
+    "IDS_CUSTOMUNITNAME_26": {
+      "h": "59cc9f3d97e907f0",
+      "ja": "ムラービト弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_27": {
+      "h": "1d755192b0814894",
+      "ja": "黒人親衛隊"
+    },
+    "IDS_CUSTOMUNITNAME_28": {
+      "h": "886acd4e99553fb7",
+      "ja": "グズ軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_29": {
+      "h": "0af67fbd9c301935",
+      "ja": "アラゴン騎士"
+    },
+    "IDS_CUSTOMUNITNAME_30": {
+      "h": "4217d80ea776303a",
+      "ja": "アラゴンのカバジェロス・ビリャーノス"
+    },
+    "IDS_CUSTOMUNITNAME_31": {
+      "h": "3d9b189327323d25",
+      "ja": "カスティーリャのカバジェロス・ビリャーノス"
+    },
+    "IDS_CUSTOMUNITNAME_32": {
+      "h": "8398ee5fd2dd5068",
+      "ja": "カスティーリャ騎士"
+    },
+    "IDS_CUSTOMUNITNAME_33": {
+      "h": "8fa638ed5ce98676",
+      "ja": "カスティーリャの重装甲槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_34": {
+      "h": "b7ab7015317bab20",
+      "ja": "カスティーリャ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_35": {
+      "h": "95c344bbe697158d",
+      "ja": "バスク軽騎兵（投槍）"
+    },
+    "IDS_SIDENAME_SAGRAJAS_C_0": {
+      "h": "a4c85daf752d300e",
+      "ja": "カスティーリャ"
+    },
+    "IDS_SIDENAME_SAGRAJAS_C_1": {
+      "h": "7e5238dbd8dce0f3",
+      "ja": "ムラービト"
+    },
+    "IDS_SIDENAME_SAGRAJAS_M_0": {
+      "h": "7e5238dbd8dce0f3",
+      "ja": "ムラービト"
+    },
+    "IDS_SIDENAME_SAGRAJAS_M_1": {
+      "h": "a4c85daf752d300e",
+      "ja": "カスティーリャ"
+    },
+    "IDS_SCN_SAGRAJAS_MURABIT1_BP0TEXT": {
+      "h": "7ffccfdc5e74ac4e",
+      "ja": "ムラービト軍はまだ祈りを捧げており、動くことができない。"
+    },
+    "IDS_SCN_SAGRAJAS_MURABIT2_BP0TEXT": {
+      "h": "0ce0737756cfc5a7",
+      "ja": "アンダルシアの部隊は命令を受けられるようになった。"
+    },
+    "IDS_SCN_SAGRAJAS_MURABIT3_BP0TEXT": {
+      "h": "d53198e9c7c5d98d",
+      "ja": "祈りが終わり、ムラービト軍全体が命令を受けられるようになった！"
+    },
+    "IDS_CUSTOMGENERAL_9": {
+      "h": "38119dfb57b31a74",
+      "ja": "アルフォンソ6世"
+    },
+    "IDS_CUSTOMGENERAL_10": {
+      "h": "d73eb9d8414ae85b",
+      "ja": "アルバル・ファニェス"
+    },
+    "IDS_CUSTOMGENERAL_11": {
+      "h": "1600d6b9796dfed6",
+      "ja": "サンチョ・ラミレス"
+    },
+    "IDS_CUSTOMGENERAL_12": {
+      "h": "059674a84c4041c4",
+      "ja": "ロドリゴ・ムニョス"
+    },
+    "IDS_CUSTOMGENERAL_13": {
+      "h": "df111b28dd484abc",
+      "ja": "ユースフ・イブン・ターシュフィーン"
+    },
+    "IDS_CUSTOMGENERAL_14": {
+      "h": "ffb2b4e47d83aed9",
+      "ja": "アッバード・アル＝ムータミド"
+    },
+    "IDS_CUSTOMGENERAL_15": {
+      "h": "38fc21004a1da283",
+      "ja": "ダーウード・イブン・アイサー"
+    },
+    "IDS_CUSTOMGENERAL_16": {
+      "h": "524d08ca55426b08",
+      "ja": "アブー・バクル"
+    },
+    "IDS_AUTO_MARKER_2": {
+      "h": "ed023f77a044defc",
+      "ja": "グアディアナ川"
+    },
+    "IDS_AUTO_MARKER_3": {
+      "h": "0160d8e612c28748",
+      "ja": "サグラハスへ"
+    },
+    "IDS_AUTO_MARKER_4": {
+      "h": "2aaa007c6e5c67f0",
+      "ja": "バダホスへ"
+    },
+    "IDS_SIDENAME_CABRA_S_0": {
+      "h": "e52db39235aa57a4",
+      "ja": "セビリア"
+    },
+    "IDS_SIDENAME_CABRA_G_1": {
+      "h": "e52db39235aa57a4",
+      "ja": "セビリア"
+    },
+    "IDS_CUSTOMUNITNAME_36": {
+      "h": "dcbaefd8eac387a5",
+      "ja": "エル・シッドのメスナデロス"
+    },
+    "IDS_CUSTOMUNITNAME_37": {
+      "h": "105b0f6c1367a77c",
+      "ja": "エル・シッドの槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_38": {
+      "h": "684fffb6375d51c9",
+      "ja": "グラナダ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_39": {
+      "h": "2f95cb7c80fb5844",
+      "ja": "グラナダ軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_40": {
+      "h": "847776461aa7476c",
+      "ja": "グラナダの集団弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_41": {
+      "h": "5a55a4e3415fe154",
+      "ja": "グラナダ騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_42": {
+      "h": "49a7f1e922770b00",
+      "ja": "グラナダ軽騎兵（投槍）"
+    },
+    "IDS_CUSTOMUNITNAME_43": {
+      "h": "d3eb5d7ad93cdc01",
+      "ja": "ベルベルの非正規歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_44": {
+      "h": "97542130bfc38404",
+      "ja": "ベルベル投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_45": {
+      "h": "ea991dc765e890da",
+      "ja": "セビリア軽騎兵（投槍）"
+    },
+    "IDS_CUSTOMUNITNAME_46": {
+      "h": "9e6701fc468b570e",
+      "ja": "セビリア軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_47": {
+      "h": "b31aac60abef853b",
+      "ja": "セビリア騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_48": {
+      "h": "d4aab7ae0e750719",
+      "ja": "セビリア軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_49": {
+      "h": "d63a0915d4b2190a",
+      "ja": "セビリアの集団弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_50": {
+      "h": "f9a2732762a2be46",
+      "ja": "セビリア槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_51": {
+      "h": "7db84639535aa607",
+      "ja": "セビリアの徴集槍兵"
+    },
+    "IDS_CUSTOMGENERAL_17": {
+      "h": "935959bd9af6b850",
+      "ja": "エル・シッド"
+    },
+    "IDS_CUSTOMGENERAL_18": {
+      "h": "24717c447b86acfc",
+      "ja": "アブー・ナスル"
+    },
+    "IDS_CUSTOMGENERAL_19": {
+      "h": "c0264314f941d2cf",
+      "ja": "イブン・アンマール"
+    },
+    "IDS_CUSTOMGENERAL_20": {
+      "h": "ff6d607ec2a4dec1",
+      "ja": "アブダッラー・イブン・ブルギン"
+    },
+    "IDS_CUSTOMGENERAL_21": {
+      "h": "b0decff0414548eb",
+      "ja": "ガルシア・オルドーニェス"
+    },
+    "IDS_CUSTOMGENERAL_22": {
+      "h": "7dcfef9d3739838b",
+      "ja": "タミーム・イブン・ブルギーン"
+    },
+    "IDS_CUSTOMGENERAL_23": {
+      "h": "c6c44b700d41ae6a",
+      "ja": "マクサン・イブン・ハブース"
+    },
+    "IDS_AUTO_MARKER_5": {
+      "h": "3aa011ad395de2e6",
+      "ja": "オファント川"
+    },
+    "IDS_CUSTOMUNITNAME_52": {
+      "h": "04c70bb254210130",
+      "ja": "ロンバルディアの貴族槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_53": {
+      "h": "b5bcad511b84e79c",
+      "ja": "ロンバルディア槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_54": {
+      "h": "57ce9f4810e16d0f",
+      "ja": "ノルマン弩兵"
+    },
+    "IDS_CUSTOMGENERAL_24": {
+      "h": "ec658cf24b875daf",
+      "ja": "ドロゴ・ド・オートヴィル"
+    },
+    "IDS_CUSTOMGENERAL_25": {
+      "h": "6a611301b4bdace2",
+      "ja": "ウィリアム・ブラ＝ド＝フェール"
+    },
+    "IDS_CUSTOMGENERAL_26": {
+      "h": "095339f9ea614bad",
+      "ja": "ライヌルフ・ドレンゴ"
+    },
+    "IDS_CUSTOMGENERAL_27": {
+      "h": "99fe5a3392cc6afe",
+      "ja": "ミカエル・ドケイアノス"
+    },
+    "IDS_CUSTOMGENERAL_28": {
+      "h": "4eb63c28bc274eb2",
+      "ja": "ハーラル・ハードラーダ"
+    },
+    "IDS_CUSTOMUNITNAME_55": {
+      "h": "5efe5f36502f712a",
+      "ja": "ペチェネグ軽騎馬弓兵"
+    },
+    "IDS_SCN_MONTE_NORMANS1_BP0TEXT": {
+      "h": "33f99a7c3e025793",
+      "ja": "ウィリアム・ブラ＝ド＝フェールは熱病で体調を崩し、ノルマン軍後方の丘で戦いを見守っている。動かすことはできない。"
+    },
+    "IDS_SCN_MONTE_NORMANS2_BP0TEXT": {
+      "h": "c42f95a18e7476d1",
+      "ja": "戦場の光景に奮い立ち、病をおして、ウィリアム・ブラ＝ド＝フェールはついに自制できず戦いに加わった！"
+    },
+    "IDS_CUSTOMGENERAL_29": {
+      "h": "ade222e10038d4d4",
+      "ja": "フリードリヒ1世バルバロッサ"
+    },
+    "IDS_CUSTOMGENERAL_30": {
+      "h": "374a2e4854ad01e9",
+      "ja": "ケルン大司教フィリップ"
+    },
+    "IDS_CUSTOMGENERAL_31": {
+      "h": "3d9ff98a9eaf885b",
+      "ja": "ヴォルムス司教コンラート"
+    },
+    "IDS_CUSTOMGENERAL_32": {
+      "h": "f3eee53ef2ef57bc",
+      "ja": "ツェーリンゲン公ベルトルト"
+    },
+    "IDS_CUSTOMGENERAL_33": {
+      "h": "b84bc0850f34a263",
+      "ja": "グイド・ダ・ランディリアーノ"
+    },
+    "IDS_CUSTOMGENERAL_34": {
+      "h": "e1e4c692c6a64aa3",
+      "ja": "エッツェリーノ1世・ダ・ロマーノ"
+    },
+    "IDS_CUSTOMGENERAL_35": {
+      "h": "ef2d72ee1d2b2fde",
+      "ja": "ドヴァーラのアンセルモ"
+    },
+    "IDS_GENERAL113000": {
+      "h": "274041dc4221b5c3",
+      "ja": "アルベルト・ロンゴ"
+    },
+    "IDS_SIDENAME_LEGNANO_G_1": {
+      "h": "c0b8d510ec772cad",
+      "ja": "ロンバルディア同盟"
+    },
+    "IDS_SIDENAME_LEGNANO_L_0": {
+      "h": "c0b8d510ec772cad",
+      "ja": "ロンバルディア同盟"
+    },
+    "IDS_SIDENAME_LEGNANO_G_0": {
+      "h": "55a867fb93eee694",
+      "ja": "帝国"
+    },
+    "IDS_SIDENAME_LEGNANO_L_1": {
+      "h": "55a867fb93eee694",
+      "ja": "帝国"
+    },
+    "IDS_AUTO_MARKER_6": {
+      "h": "13f653ef8f4e3080",
+      "ja": "オローナ川"
+    },
+    "IDS_CUSTOMUNITNAME_56": {
+      "h": "f7d0b512281f8393",
+      "ja": "コモの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_57": {
+      "h": "e3eb627ed1eda186",
+      "ja": "帝国騎士"
+    },
+    "IDS_CUSTOMUNITNAME_58": {
+      "h": "dc3f52cdbfa111bf",
+      "ja": "ミラノのコンタード騎士"
+    },
+    "IDS_CUSTOMUNITNAME_59": {
+      "h": "86a4402db2943f79",
+      "ja": "ミラノの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_60": {
+      "h": "e33c16b3f4a3280c",
+      "ja": "トレヴィーゾのコンタード騎士"
+    },
+    "IDS_CUSTOMUNITNAME_61": {
+      "h": "ec453b752e8c6b56",
+      "ja": "トレヴィーゾの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_62": {
+      "h": "e12749edb401147c",
+      "ja": "クレモナのコンタード騎士"
+    },
+    "IDS_CUSTOMUNITNAME_63": {
+      "h": "5791e506d24b48f8",
+      "ja": "クレモナの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_64": {
+      "h": "5b3e23f7c7c77271",
+      "ja": "ブレシアの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_65": {
+      "h": "042488fff7ee1f39",
+      "ja": "ロンバルディアの自治都市民兵"
+    },
+    "IDS_CUSTOMUNITNAME_66": {
+      "h": "fdc6c8fbc310ff0c",
+      "ja": "ロンバルディアの重装甲都市民兵"
+    },
+    "IDS_CUSTOMUNITNAME_67": {
+      "h": "4fe63241dfe9598d",
+      "ja": "ロンバルディアの都市民兵弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_68": {
+      "h": "cf38b6d3739d3b5e",
+      "ja": "カロッチョ"
+    },
+    "IDS_AUTO_MARKER_7": {
+      "h": "e2ed74b5515e11dd",
+      "ja": "レニャーノへ"
+    },
+    "IDS_AUTO_REINF_0_BP0TEXT": {
+      "h": "26082cbada4ce68e",
+      "ja": "ブレシア出身のロンバルディア同盟の新手の騎士が到着した！"
+    },
+    "IDS_AUTO_REINF_1_BP0TEXT": {
+      "h": "1f975cef68d0240e",
+      "ja": "ロンバルディア同盟の増援がさらに到着した！"
+    },
+    "IDS_SCENUI_VC_LEGNANO_G": {
+      "h": "cf37c4ba81c6e4b6",
+      "ja": "目標：敵軍を撃破せよ。~敵兵力の60%を敗走させること。"
+    },
+    "IDS_SCENUI_VC_LEGNANO_L": {
+      "h": "31bc75c74d3214b8",
+      "ja": "次のいずれかで敵軍を撃破してください。~a）敵兵力の40%以上を敗走させ、かつ自軍の損失より25%多く敗走させる。~b）敵兵力の60%を敗走させる。"
+    },
+    "IDS_CUSTOMGENERAL_36": {
+      "h": "bef577247c4560a8",
+      "ja": "カスティーリャ王アルフォンソ8世"
+    },
+    "IDS_CUSTOMGENERAL_37": {
+      "h": "f9597f3c66fab61e",
+      "ja": "ナバラ王サンチョ7世"
+    },
+    "IDS_CUSTOMGENERAL_38": {
+      "h": "4dd339ccfd955439",
+      "ja": "アラゴン王ペドロ2世"
+    },
+    "IDS_CUSTOMGENERAL_39": {
+      "h": "d706f6660b120b72",
+      "ja": "ディエゴ・ロペス2世・デ・アロ"
+    },
+    "IDS_CUSTOMGENERAL_40": {
+      "h": "fee8873c5f2eae61",
+      "ja": "ムハンマド・アン＝ナースィル"
+    },
+    "IDS_CUSTOMGENERAL_41": {
+      "h": "24d824e560f42e45",
+      "ja": "アブー・ムハンマド・アブドゥッラー"
+    },
+    "IDS_CUSTOMGENERAL_42": {
+      "h": "03d3288e3ccf657f",
+      "ja": "アブー・アル＝アラー・イドリース"
+    },
+    "IDS_CUSTOMGENERAL_43": {
+      "h": "89fa7a16bb5eeff1",
+      "ja": "アブー・ムーサー"
+    },
+    "IDS_CUSTOMUNITNAME_69": {
+      "h": "806786cda8eff1d2",
+      "ja": "アンダルシアの重装甲騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_70": {
+      "h": "9efe9e014a3cff58",
+      "ja": "ベルベル騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_71": {
+      "h": "2a3dc35b7f97fda0",
+      "ja": "ベルベル軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_72": {
+      "h": "037167fab6c3b86e",
+      "ja": "ムワッヒド親衛隊"
+    },
+    "IDS_CUSTOMUNITNAME_73": {
+      "h": "ad30c17fabd2ac65",
+      "ja": "ムワッヒドの新兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_74": {
+      "h": "8a86e4e533dd4ba1",
+      "ja": "ムワッヒド槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_75": {
+      "h": "9ba89a039a6a9ceb",
+      "ja": "アラゴン槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_76": {
+      "h": "3887b13b5522202d",
+      "ja": "アラゴンの都市民兵"
+    },
+    "IDS_CUSTOMUNITNAME_77": {
+      "h": "dac1d764b4c82d22",
+      "ja": "アラゴンの重装甲槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_78": {
+      "h": "2bbd828b800e596c",
+      "ja": "アラゴン弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_79": {
+      "h": "be16be74155074d1",
+      "ja": "カスティーリャ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_80": {
+      "h": "a02a3139b34dd565",
+      "ja": "ナバラ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_81": {
+      "h": "1ecec3e0145f849c",
+      "ja": "ナバラ弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_82": {
+      "h": "d88f570417786763",
+      "ja": "ビデ"
+    },
+    "IDS_CUSTOMUNITNAME_83": {
+      "h": "11268a333bb2c6c1",
+      "ja": "ナバラの重装甲槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_84": {
+      "h": "f2fcbaf916d40674",
+      "ja": "ナバラ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_85": {
+      "h": "d9cd3623246627ea",
+      "ja": "ナバラ騎士"
+    },
+    "IDS_CUSTOMUNITNAME_86": {
+      "h": "8881951335d61a90",
+      "ja": "騎士修道会の騎士"
+    },
+    "IDS_CUSTOMUNITNAME_87": {
+      "h": "6d783d495f04939a",
+      "ja": "カスティーリャ弓兵"
+    },
+    "IDS_SCN_LAS_NAVAS1_BP0TEXT": {
+      "h": "2878d965c95cf073",
+      "ja": "激しい対立の末、アンダルシア騎兵がムワッヒド軍を見捨てた！"
+    },
+    "IDS_SCN_LAS_NAVAS2_BP0TEXT": {
+      "h": "680ac16788b84eef",
+      "ja": "アンダルシア騎兵が戦場から撤退を図っている！"
+    },
+    "IDS_SCN_LAS_NAVAS3_BP0TEXT": {
+      "h": "7afcd7615d42126d",
+      "ja": "ムワッヒド親衛隊は、足首をつながれているため、動きが極めて制限されている。"
+    },
+    "IDS_SIDENAME_LAS_NAVAS_DE_TOLOSA_C_0": {
+      "h": "6a5766771aac44e7",
+      "ja": "カスティーリャ十字軍"
+    },
+    "IDS_SIDENAME_LAS_NAVAS_DE_TOLOSA_C_1": {
+      "h": "b11d29b851bc0862",
+      "ja": "ムワッヒド"
+    },
+    "IDS_SIDENAME_LAS_NAVAS_DE_TOLOSA_A_0": {
+      "h": "b11d29b851bc0862",
+      "ja": "ムワッヒド"
+    },
+    "IDS_SIDENAME_LAS_NAVAS_DE_TOLOSA_A_1": {
+      "h": "6a5766771aac44e7",
+      "ja": "カスティーリャ十字軍"
+    },
+    "IDS_CUSTOMUNITNAME_88": {
+      "h": "4350362e32c38aea",
+      "ja": "フランス騎士"
+    },
+    "IDS_CUSTOMUNITNAME_89": {
+      "h": "e50b2d391343bd6d",
+      "ja": "ポルトガル騎士"
+    },
+    "IDS_SIDENAME_MONTAPERTI_S_0": {
+      "h": "6271c9d5c2feedbd",
+      "ja": "ギベリン派"
+    },
+    "IDS_SIDENAME_MONTAPERTI_S_1": {
+      "h": "e149d10b8b516122",
+      "ja": "ゲルフ派"
+    },
+    "IDS_SIDENAME_MONTAPERTI_F_0": {
+      "h": "e149d10b8b516122",
+      "ja": "ゲルフ派"
+    },
+    "IDS_SIDENAME_MONTAPERTI_F_1": {
+      "h": "6271c9d5c2feedbd",
+      "ja": "ギベリン派"
+    },
+    "IDS_AUTO_MARKER_8": {
+      "h": "b2eecb9cf8ed4466",
+      "ja": "アルビア川"
+    },
+    "IDS_AUTO_MARKER_9": {
+      "h": "c282ddbacaabe38a",
+      "ja": "コスタベルチ"
+    },
+    "IDS_AUTO_MARKER_10": {
+      "h": "8cc9ae0227115a04",
+      "ja": "モンセルヴォリ"
+    },
+    "IDS_AUTO_MARKER_11": {
+      "h": "f74b72bce54c11c1",
+      "ja": "ラ・カーサ"
+    },
+    "IDS_AUTO_MARKER_12": {
+      "h": "552de4b11eff2bfa",
+      "ja": "シエナへ"
+    },
+    "IDS_AUTO_MARKER_13": {
+      "h": "68a4899042da15ca",
+      "ja": "アシャーノへ"
+    },
+    "IDS_AUTO_MARKER_14": {
+      "h": "545c5bbeca8bdb0f",
+      "ja": "アレッツォへ"
+    },
+    "IDS_CUSTOMGENERAL_44": {
+      "h": "1e5b7295c9d54df1",
+      "ja": "ヤコピーノ・ランゴーニ"
+    },
+    "IDS_CUSTOMGENERAL_45": {
+      "h": "3b8eab80b6ede494",
+      "ja": "ウベルト・ギベリーノ"
+    },
+    "IDS_CUSTOMGENERAL_46": {
+      "h": "ac1458c3460ce4e1",
+      "ja": "ブオンコンテ・モナルデスキ"
+    },
+    "IDS_CUSTOMGENERAL_47": {
+      "h": "a2df472263d74978",
+      "ja": "ボッカ・デリ・アバーティ"
+    },
+    "IDS_CUSTOMGENERAL_48": {
+      "h": "2a56c30ee8c8ddeb",
+      "ja": "ファリナータ・デリ・ウベルティ"
+    },
+    "IDS_CUSTOMGENERAL_49": {
+      "h": "febf81d6bfb2a09e",
+      "ja": "ジョルダーノ・ランチア"
+    },
+    "IDS_CUSTOMGENERAL_50": {
+      "h": "d0107176263ce0d7",
+      "ja": "アルドブランディーノ・アルドブランデスキ"
+    },
+    "IDS_CUSTOMGENERAL_51": {
+      "h": "528e00ab25681b4a",
+      "ja": "ニッコロ・ダ・ビゴッツィ"
+    },
+    "IDS_CUSTOMUNITNAME_90": {
+      "h": "92a4617a8a19c341",
+      "ja": "フィレンツェのカロッチョ"
+    },
+    "IDS_CUSTOMUNITNAME_91": {
+      "h": "0b2f08691502bda6",
+      "ja": "ゲルフの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_92": {
+      "h": "ad84bfa5696d4372",
+      "ja": "フィレンツェの自治都市騎士"
+    },
+    "IDS_CUSTOMUNITNAME_93": {
+      "h": "42166b5a0cae8b19",
+      "ja": "ゲルフの民兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_94": {
+      "h": "e756c7e7d97246e8",
+      "ja": "ゲルフのポポロ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_95": {
+      "h": "0b1896536831e9ce",
+      "ja": "ゲルフのコンタード槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_96": {
+      "h": "ebfa083a5631ec3a",
+      "ja": "ゲルフのザフォーネ"
+    },
+    "IDS_CUSTOMUNITNAME_97": {
+      "h": "877afb92bbd4f229",
+      "ja": "ゲルフ軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_98": {
+      "h": "602fffdd3272c314",
+      "ja": "ギベリン軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_99": {
+      "h": "5d596a50332d3957",
+      "ja": "ギベリンの民兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_100": {
+      "h": "fb3fad88d668ac8e",
+      "ja": "ギベリンのポポロ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_101": {
+      "h": "34daca25a387256b",
+      "ja": "ギベリンのコンタード槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_102": {
+      "h": "7cd3587aaac4e471",
+      "ja": "ギベリンのザフォーネ"
+    },
+    "IDS_CUSTOMUNITNAME_103": {
+      "h": "9609bd8e35889700",
+      "ja": "ギベリン騎士"
+    },
+    "IDS_CUSTOMUNITNAME_104": {
+      "h": "54e0a07de5df8f5d",
+      "ja": "シエナ騎士"
+    },
+    "IDS_CUSTOMUNITNAME_105": {
+      "h": "d3e4cbb16d96c205",
+      "ja": "ドイツ傭兵騎士"
+    },
+    "IDS_CUSTOMUNITNAME_106": {
+      "h": "a5918ae770ddf06b",
+      "ja": "シエナのカロッチョ"
+    },
+    "IDS_AUTO_REINF_2_BP0TEXT": {
+      "h": "352c3036a770a5c2",
+      "ja": "ギベリン軍は事前に決めておいた合図「サン・ジョルジョ」を叫び、アラス伯が伏兵から騎士たちを率いて躍り出た！"
+    },
+    "IDS_GENERAL112000": {
+      "h": "cad7cfa33253fe5d",
+      "ja": "アラス伯"
+    },
+    "IDS_SCN_MONTAPERTI_CHANGED_SIDES_BP0TEXT": {
+      "h": "2d3791e05bfcc9c7",
+      "ja": "ギベリン派はボッカ・デリ・アバーティとその騎士たちを寝返らせることに成功した！"
+    },
+    "IDS_SCN_MONTAPERTI_STAY_BP0TEXT": {
+      "h": "120a52228cca4e5d",
+      "ja": "ギベリン派はボッカ・デリ・アバーティとその騎士たちを寝返らせようとしたが、彼らは忠誠を守ることを選んだ！"
+    },
+    "IDS_CUSTOMUNITNAME_107": {
+      "h": "1103ab8d2fd101d3",
+      "ja": "貧弱な武装のゲルフ農民兵"
+    },
+    "IDS_CUSTOMUNITNAME_108": {
+      "h": "94f1ab817bd672d5",
+      "ja": "ゲルフ盾持ち兵"
+    },
+    "IDS_CUSTOMUNITNAME_109": {
+      "h": "9c9ff89e0b0c15df",
+      "ja": "ゲルフ新兵盾持ち兵"
+    },
+    "IDS_CUSTOMUNITNAME_110": {
+      "h": "2c586a5aaf0bc592",
+      "ja": "ゲルフ新兵弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_111": {
+      "h": "c7de3cb304df8d6a",
+      "ja": "ギベリン新兵盾持ち兵"
+    },
+    "IDS_CUSTOMUNITNAME_112": {
+      "h": "c995522d889ec565",
+      "ja": "ギベリン盾持ち兵"
+    },
+    "IDS_CUSTOMUNITNAME_113": {
+      "h": "75d36f272ba25d20",
+      "ja": "サラセン軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_114": {
+      "h": "d086f29f6b1366cb",
+      "ja": "シチリアの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_115": {
+      "h": "b3a731ae2a1fa3f6",
+      "ja": "サラセン弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_116": {
+      "h": "3b21a645bb9afc17",
+      "ja": "サラセン軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_117": {
+      "h": "bcd343d59b7740d2",
+      "ja": "サラセン歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_118": {
+      "h": "f43150ee34da80f7",
+      "ja": "リボー"
+    },
+    "IDS_CUSTOMUNITNAME_119": {
+      "h": "23f961e3e302574a",
+      "ja": "プロヴァンスの騎士"
+    },
+    "IDS_CUSTOMUNITNAME_120": {
+      "h": "16f7fcd89b99c544",
+      "ja": "ラングドックの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_121": {
+      "h": "24bf636035afa314",
+      "ja": "フランドルの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_122": {
+      "h": "9e5a64e67ed771a4",
+      "ja": "フランス槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_123": {
+      "h": "90e2d38ebcc88432",
+      "ja": "フランスの重装甲槍兵"
+    },
+    "IDS_AUTO_MARKER_15": {
+      "h": "7c39011e5d9f882e",
+      "ja": "ベネヴェント"
+    },
+    "IDS_AUTO_MARKER_16": {
+      "h": "4937ab1e59e01226",
+      "ja": "カローレ川"
+    },
+    "IDS_AUTO_MARKER_17": {
+      "h": "fa331a7c5160d796",
+      "ja": "マンフォルテへ"
+    },
+    "IDS_AUTO_MARKER_18": {
+      "h": "0ea7b4cbc5156a3e",
+      "ja": "ペスコラニャッツァへ"
+    },
+    "IDS_AUTO_MARKER_19": {
+      "h": "e4116c6a200db72e",
+      "ja": "モンテ・スコーパ"
+    },
+    "IDS_CUSTOMGENERAL_52": {
+      "h": "10fd082436b523b4",
+      "ja": "シチリアのマンフレディ"
+    },
+    "IDS_CUSTOMGENERAL_53": {
+      "h": "c1325ca82709a91c",
+      "ja": "ガルヴァーノ・アングローナ"
+    },
+    "IDS_CUSTOMGENERAL_54": {
+      "h": "d8388c584eeccd35",
+      "ja": "ガルヴァーノ・ランチア公子"
+    },
+    "IDS_CUSTOMGENERAL_55": {
+      "h": "f2ffa8ab866ccc94",
+      "ja": "アンジュー伯シャルル"
+    },
+    "IDS_CUSTOMGENERAL_56": {
+      "h": "53b154184fbe89ca",
+      "ja": "ユーグ・ド・ミルポワ"
+    },
+    "IDS_CUSTOMGENERAL_57": {
+      "h": "b28015b4fbf7bf89",
+      "ja": "グイド・ゲッラ"
+    },
+    "IDS_CUSTOMGENERAL_58": {
+      "h": "1769e7cec0ba52a7",
+      "ja": "騎士隊長ギー・ル・ブラン"
+    },
+    "IDS_SCN_BENEVENTO_SICILIAN1_BP0TEXT": {
+      "h": "6574d635f6e2e415",
+      "ja": "サラセンの散兵が命令に背き、敵に向かって前進している！シチリア軍の残りはまだ戦闘準備中で、動くことができない。"
+    },
+    "IDS_SCN_BENEVENTO_SICILIAN2_BP0TEXT": {
+      "h": "01332e22f0497a6d",
+      "ja": "サラセンの散兵が交戦状態に入り、完全にあなたの指揮下に入った。"
+    },
+    "IDS_SCN_BENEVENTO_SICILIAN3_BP0TEXT": {
+      "h": "0ccb2f72222c7268",
+      "ja": "シチリア騎士の3個師団が前進可能になった！"
+    },
+    "IDS_SCN_BENEVENTO_SICILIAN4_BP0TEXT": {
+      "h": "dcfae5522e00de8b",
+      "ja": "フランス騎士がドイツ軍の板金鎧の脇の下に弱点があることに気づいた！十字軍から、ドイツ騎士の腋の下を突けという叫びが上がる！ドイツ騎士の装甲値が低下した。"
+    },
+    "IDS_SIDENAME_BENEVENTO_S_1": {
+      "h": "17bc54a0de980f2d",
+      "ja": "アンジュー系十字軍"
+    },
+    "IDS_SIDENAME_BENEVENTO_C_0": {
+      "h": "17bc54a0de980f2d",
+      "ja": "アンジュー系十字軍"
+    },
+    "IDS_AUTO_MARKER_20": {
+      "h": "c941f3bb2d4b93a4",
+      "ja": "十字軍の野営地"
+    },
+    "IDS_AUTO_MARKER_21": {
+      "h": "0ba716bba5dc1ab7",
+      "ja": "シチリアの野営地"
+    },
+    "IDS_SIDENAME_900": {
+      "h": "e52db39235aa57a4",
+      "ja": "セビリア"
+    },
+    "IDS_SIDENAME_901": {
+      "h": "c0b8d510ec772cad",
+      "ja": "ロンバルディア同盟"
+    },
+    "IDS_SIDENAME_902": {
+      "h": "6a5766771aac44e7",
+      "ja": "カスティーリャ十字軍"
+    },
+    "IDS_SIDENAME_903": {
+      "h": "17bc54a0de980f2d",
+      "ja": "アンジュー系十字軍"
+    }
+  }
+}

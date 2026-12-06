@@ -1,0 +1,37 @@
+{
+  "source": "Multiplayer/MP_STORM_OF_ARROWS/TEXT2.TXT",
+  "entries": {
+    "IDS_SCENARIO_COURTRAI_L": {
+      "h": "01c659149d5b0de7",
+      "ja": "コルトレイク（フランドル対フランス）"
+    },
+    "IDS_SCENARIO_LAUPEN_I": {
+      "h": "7d4d1e5417f9ba05",
+      "ja": "ラウペン（フリブール対ベルン）"
+    },
+    "IDS_SCENARIO_CRECY_E": {
+      "h": "247d2c7cf7aa5afa",
+      "ja": "クレシー（イングランド対フランス）"
+    },
+    "IDS_SCENARIO_KULIKOVO_R": {
+      "h": "487a3aea152f6d2b",
+      "ja": "クリコヴォ（ルーシ対ジョチ・ウルス）"
+    },
+    "IDS_SCENARIO_ALJUBARROTA_C": {
+      "h": "1c5fd3998f7398db",
+      "ja": "アルジュバロータ（カスティーリャ対ポルトガル）"
+    },
+    "IDS_SCENARIO_CASTAGNARO_V": {
+      "h": "d96ce79004cf431d",
+      "ja": "カスタニャーロ（ヴェローナ対パドヴァ）"
+    },
+    "IDS_SCENARIO_GRUNWALD_P": {
+      "h": "17467f60873c12bf",
+      "ja": "グルンヴァルト（ポーランド・リトアニア対ドイツ騎士団）"
+    },
+    "IDS_SCENARIO_AGINCOURT_F": {
+      "h": "96cb1668c4c7041c",
+      "ja": "アジャンクール（フランス対イングランド）"
+    }
+  }
+}

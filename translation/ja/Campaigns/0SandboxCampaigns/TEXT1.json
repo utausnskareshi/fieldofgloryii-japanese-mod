@@ -1,0 +1,13 @@
+{
+  "source": "Campaigns/0SandboxCampaigns/TEXT1.TXT",
+  "entries": {
+    "IDS_CAMPAIGN_NAME": {
+      "h": "a63b8b6539bab37e",
+      "ja": "サンドボックス・キャンペーン"
+    },
+    "IDS_CAMPAIGN_TEXT": {
+      "h": "e2b194ebf295c91d",
+      "ja": "これらの複数戦闘キャンペーンでは、好みの国家を選んで戦術レベルのキャンペーン全体を戦えます。道中のシナリオや決断は、プレイするたびに変わります。"
+    }
+  }
+}

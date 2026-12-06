@@ -1,0 +1,525 @@
+{
+  "source": "Campaigns/0Hypothetical/TEXT6.TXT",
+  "entries": {
+    "IDS_HYPO_OttomanByzantine1": {
+      "h": "428670f233d646d7",
+      "ja": "1：ビテュニア征服 1302年"
+    },
+    "IDS_HYPO_INTRO_OttomanByzantine1": {
+      "h": "f7720fd8feb5f9ae",
+      "ja": "14世紀初頭、オスマン1世に率いられたトルコ系諸部族は、マルマラ海南方のビザンツ領ビテュニアの大半を奪った。"
+    },
+    "IDS_HYPO_OttomanByzantine2": {
+      "h": "50335667a37584b4",
+      "ja": "2：モレア征服 1460年"
+    },
+    "IDS_HYPO_INTRO_OttomanByzantine2": {
+      "h": "dae529e054087d0e",
+      "ja": "コンスタンティノープルは1453年にオスマンの手に落ちた。モレア専制公国（ペロポネソス半島）は1460年に、黒海北東岸のトレビゾンド「帝国」は1461年に滅んだ。"
+    },
+    "IDS_HYPO_OttomanByzantine3": {
+      "h": "072a150427159226",
+      "ja": "トレビゾンド征服 1461年"
+    },
+    "IDS_HYPO_INTRO_OttomanByzantine3": {
+      "h": "dae529e054087d0e",
+      "ja": "コンスタンティノープルは1453年にオスマンの手に落ちた。モレア専制公国（ペロポネソス半島）は1460年に、黒海北東岸のトレビゾンド「帝国」は1461年に滅んだ。"
+    },
+    "IDS_HYPO_OttomanSerbian1": {
+      "h": "5a5efc44cf654872",
+      "ja": "1：ディモティカ戦役 1352年"
+    },
+    "IDS_HYPO_INTRO_OttomanSerbian1": {
+      "h": "846dab0796b34318",
+      "ja": "1352年、オスマンとセルビアはビザンツ内戦で敵対する側をそれぞれ支持し、トラキアでのディモティカの戦いに至った。"
+    },
+    "IDS_HYPO_OttomanBulgarian": {
+      "h": "374dc7abe86756ae",
+      "ja": "ブルガリア征服 1382年"
+    },
+    "IDS_HYPO_INTRO_OttomanBulgarian": {
+      "h": "327a0bfcec4560cc",
+      "ja": "1380年から1388年の間に、オスマンはブルガリアの大部分を征服した。"
+    },
+    "IDS_HYPO_OttomanWallachian1": {
+      "h": "3dd3496a4bf96c9b",
+      "ja": "1：ロヴィネ戦役 1395年"
+    },
+    "IDS_HYPO_INTRO_OttomanWallachian1": {
+      "h": "5f8c330b95315f0f",
+      "ja": "1395年、オスマンはワラキアに侵攻したが、ロヴィネの戦いで膠着状態に追い込まれた。"
+    },
+    "IDS_HYPO_OttomanCrusader1": {
+      "h": "6b527a5eb2b5b2ab",
+      "ja": "ニコポリス十字軍 1396年"
+    },
+    "IDS_HYPO_INTRO_OttomanCrusader1": {
+      "h": "afa223b03b34f3cf",
+      "ja": "1394年、教皇ボニファティウス9世はトルコに対する十字軍を宣言した。ハンガリー、フランス、ワラキア、神聖ローマ帝国、ボヘミア、ポーランド、ブルゴーニュ、スペイン諸王国の十字軍兵力は、1396年の初夏にブダに集結した。"
+    },
+    "IDS_HYPO_OttomanTimurid": {
+      "h": "3b727f79573b7ee4",
+      "ja": "アンカラ戦役 1402年"
+    },
+    "IDS_HYPO_INTRO_OttomanTimurid": {
+      "h": "83c100ba5ab17417",
+      "ja": "1402年、ティムール朝の君主ティムールはオスマン領アナトリアに侵攻した。スルタン・バヤズィト1世はアンカラの戦いで壊滅的な敗北を喫し、捕らえられた。"
+    },
+    "IDS_HYPO_OttomanOttoman": {
+      "h": "0c4e27871b444abd",
+      "ja": "オスマン内戦 1410年"
+    },
+    "IDS_HYPO_INTRO_OttomanOttoman": {
+      "h": "1cd62a42111d8be8",
+      "ja": "アンカラでのティムールに対する敗北と、スルタン・バヤズィト1世の捕囚中の死の後、バヤズィトの息子たちの間で内戦が勃発し、10年間続くことになる。"
+    },
+    "IDS_HYPO_OttomanHungarian1": {
+      "h": "911e3c1b6e657c4a",
+      "ja": "1：ゴルバツ戦役 1428年"
+    },
+    "IDS_HYPO_INTRO_OttomanHungarian1": {
+      "h": "d2f8baf8b52fcf21",
+      "ja": "1428年、オスマンとハンガリーは、セルビアのゴルバツ要塞の支配をめぐって戦った。"
+    },
+    "IDS_HYPO_OttomanAlbanian": {
+      "h": "93451c45d1cbf14b",
+      "ja": "アルバニアの反乱 1449年"
+    },
+    "IDS_HYPO_INTRO_OttomanAlbanian": {
+      "h": "05da0c0a262f4aff",
+      "ja": "1444年から1468年にかけて、ジェルジ・カストリオティ（スカンデルベグ）率いるアルバニア人はオスマンに対して反乱を起こしていた。"
+    },
+    "IDS_HYPO_OttomanWallachian2": {
+      "h": "818278703ab4fc19",
+      "ja": "2：トゥルゴヴィシュテ戦役 1462年"
+    },
+    "IDS_HYPO_INTRO_OttomanWallachian2": {
+      "h": "9d5bf48d3b85ce9d",
+      "ja": "1462年、スルタン・メフメト2世はワラキアに侵攻し、ヴォイヴォダのヴラド3世ツェペシュ（串刺し公ヴラド、またの名をドラキュラ）によるゲリラ戦に苦しめられた。ようやくワラキアの首都トゥルゴヴィシュテに到達したオスマン軍が目にしたのは、この遠征とそれ以前の遠征で捕らえられた2万人を超えるトルコ人捕虜が串刺しにされた光景だった。軍の士気が完全に失われたメフメトは、撤退を余儀なくされた。"
+    },
+    "IDS_HYPO_OttomanSerbian2": {
+      "h": "a0426e7bd73d4851",
+      "ja": "2：プロチュニク戦役 1386年"
+    },
+    "IDS_HYPO_INTRO_OttomanSerbian2": {
+      "h": "e525b00d7ae08e84",
+      "ja": "1386年、オスマン軍はセルビアに侵攻したが、プロチュニクの戦いでセルビア軍に敗れた。"
+    },
+    "IDS_HYPO_OttomanHungarian2": {
+      "h": "d46ca6840fa55fb4",
+      "ja": "2：オスマン・ハンガリー戦争 1442年"
+    },
+    "IDS_HYPO_INTRO_OttomanHungarian2": {
+      "h": "1a99c085c0d22ae5",
+      "ja": "1442年、オスマンはハンガリー領トランシルヴァニアに侵攻した。"
+    },
+    "IDS_HYPO_OttomanAqQoyunlu": {
+      "h": "6ad40cfc5cbc0fa0",
+      "ja": "オスマン・アク・コユンル戦争 1473年"
+    },
+    "IDS_HYPO_INTRO_OttomanAqQoyunlu": {
+      "h": "92fed0810f702c4c",
+      "ja": "1473年、スルタン・メフメト2世と白羊朝トルクメンのウズン・ハサンとの戦争は、アナトリア北東部のオトルクベリの戦いでのオスマンの勝利で頂点に達した。"
+    },
+    "IDS_HYPO_OttomanMamluk": {
+      "h": "cac324d50cba0fdb",
+      "ja": "オスマン・マムルーク戦争 1485年"
+    },
+    "IDS_HYPO_INTRO_OttomanMamluk": {
+      "h": "89bd6f09629aa708",
+      "ja": "1485年、オスマンはマムルークからキリキアの都市アダナを奪った。その後の戦いでオスマンは敗れた。"
+    },
+    "IDS_HYPO_OttomanMoldavian": {
+      "h": "8d8f5d712cee686e",
+      "ja": "ヴァスルイ戦役 1475年"
+    },
+    "IDS_HYPO_INTRO_OttomanMoldavian": {
+      "h": "46fc2385ad2f932c",
+      "ja": "1475年、オスマンはモルダヴィアに侵攻したが、ヴァスルイの戦いで敗れた。"
+    },
+    "IDS_HYPO_OttomanNeapolitan": {
+      "h": "bcb9555223f2de91",
+      "ja": "オスマンのイタリア侵攻 1480年"
+    },
+    "IDS_HYPO_INTRO_OttomanNeapolitan": {
+      "h": "0ec9b275eec4b527",
+      "ja": "1480年、オスマンはプーリアに侵攻してオトラントを占領した。翌年のスルタン・メフメト2世の死により侵攻軍は増援を受けられず、都市はナポリ王国によって奪還された。"
+    },
+    "IDS_HYPO_OttomanAnatolian1": {
+      "h": "410abf4c608c2bd5",
+      "ja": "1：アナトリア征服 1345年"
+    },
+    "IDS_HYPO_INTRO_OttomanAnatolian1": {
+      "h": "97982edb6d670c5e",
+      "ja": "新興オスマン帝国の第2代君主オルハン・ガーズィーは、アナトリア北西部のカラスィ侯国を征服して、アナトリアのほかのトルコ系侯国の征服を開始した。"
+    },
+    "IDS_HYPO_OttomanAnatolian2": {
+      "h": "7d3dbde8f55268fb",
+      "ja": "2：アナトリア征服 1390年"
+    },
+    "IDS_HYPO_INTRO_OttomanAnatolian2": {
+      "h": "d12fb72ef8bd006e",
+      "ja": "1390年、スルタン・バヤズィト1世は、アナトリア北東部の旧エレトナ侯国に侵攻した。同国は当時、カーディー・ブルハーヌッディーンがスルタンとして統治していた。"
+    },
+    "IDS_HYPO_OttomanVenetian": {
+      "h": "64bba9580dccf349",
+      "ja": "第一次オスマン・ヴェネツィア戦争 1463年"
+    },
+    "IDS_HYPO_INTRO_OttomanVenetian": {
+      "h": "188b36596c5a2e54",
+      "ja": "1463年、ヴェネツィア軍はモレア（ギリシャのペロポネソス半島）に上陸した。現地のオスマン軍に対する初期の勝利の後、オスマンの大規模な野戦軍が到着したため撤退を余儀なくされた。"
+    },
+    "IDS_HYPO_SerbianBulgarian2": {
+      "h": "00fae4efbc02feef",
+      "ja": "2：ブルガリア・セルビア戦争 1330年"
+    },
+    "IDS_HYPO_INTRO_SerbianBulgarian2": {
+      "h": "8a8c94cd197852a8",
+      "ja": "1330年、拡大するセルビア帝国に対するブルガリアとビザンツの共同攻勢は、両軍が合流する前にセルビアがヴェルブジドでブルガリア軍と交戦したため、頓挫した。"
+    },
+    "IDS_HYPO_ByzantineSerbian3": {
+      "h": "90dd456a5da3b95b",
+      "ja": "3：ビザンツ・セルビア戦争 1343年"
+    },
+    "IDS_HYPO_INTRO_ByzantineSerbian3": {
+      "h": "afe2ee0baa80e2de",
+      "ja": "1331年、ステファン・ウロシュ4世ドゥシャンがセルビアの王位に就き、その後20年の間にビザンツからエピロス、アルバニア、テッサリアの大半を征服して、セルビア帝国を建てた。"
+    },
+    "IDS_HYPO_ByzantineLatin2": {
+      "h": "b8d0e9d7cefd5d8a",
+      "ja": "2：ビザンツ・フランク戦争 1263年"
+    },
+    "IDS_HYPO_INTRO_ByzantineLatin2": {
+      "h": "5fe14f18e7cef0d9",
+      "ja": "1263年、ラテン人のアカイア公国を再征服しようとしたビザンツの試みは、プリニツァの戦いで挫折した。"
+    },
+    "IDS_HYPO_ByzantineCatalan": {
+      "h": "6e6b4671927677bd",
+      "ja": "アプロス戦役 1305年"
+    },
+    "IDS_HYPO_INTRO_ByzantineCatalan": {
+      "h": "f02bbac4c18bcde6",
+      "ja": "カタルーニャ傭兵団はトルコ勢に対抗する傭兵としてビザンツに雇われていたが、関係は悪化し、1305年4月に皇帝がカタルーニャ側の指導者たちを暗殺させるまでに至った。同年のうちに、ビザンツ軍はトラキアのアプロス近郊で傭兵団と対峙した。"
+    },
+    "IDS_HYPO_HungarianBulgarian": {
+      "h": "27f82985d1e14b45",
+      "ja": "ハンガリーのブルガリア侵攻 1261年"
+    },
+    "IDS_HYPO_INTRO_HungarianBulgarian": {
+      "h": "0d54190e539a6b53",
+      "ja": "1261年、ハンガリー王ベーラ4世は、ハンガリー領への襲撃に対する報復として、ブルガリア帝国に軍を送って侵攻した。"
+    },
+    "IDS_HYPO_ByzantineBulgarian3": {
+      "h": "8daf6814569a1589",
+      "ja": "3：ルソカストロ戦役 1332年"
+    },
+    "IDS_HYPO_INTRO_ByzantineBulgarian3": {
+      "h": "bf3415809db2a6d3",
+      "ja": "1332年、ビザンツ軍は宣戦布告なしにブルガリア領へ侵攻した。ビザンツ軍はルソカストロの戦いで敗れた。"
+    },
+    "IDS_HYPO_HungarianSerbian1": {
+      "h": "fbabc427f8277059",
+      "ja": "1：マチョー戦争 1268年"
+    },
+    "IDS_HYPO_INTRO_HungarianSerbian1": {
+      "h": "3273c534e6613fef",
+      "ja": "1268年、セルビア王ステファン・ウロシュ1世はマチョー公領に侵攻した。公は祖父のハンガリー王ベーラ4世に援軍を求めた。"
+    },
+    "IDS_HYPO_HungarianSerbian2": {
+      "h": "d37e90d9f7aec270",
+      "ja": "2：ハンガリー・セルビア戦争 1334年"
+    },
+    "IDS_HYPO_INTRO_HungarianSerbian2": {
+      "h": "cacd42f0419de6cf",
+      "ja": "1334年、ハンガリー王カール（カーロイ）1世は、セルビアの襲撃への報復としてセルビアに侵攻した。"
+    },
+    "IDS_HYPO_HungarianSerbian3": {
+      "h": "0881cdaa19245d5e",
+      "ja": "3：ハンガリー・セルビア戦争 1358年"
+    },
+    "IDS_HYPO_INTRO_HungarianSerbian3": {
+      "h": "d4a2e5c1d2c3e750",
+      "ja": "1358年、ハンガリー王ルートヴィヒ（ラヨシュ）1世はセルビアに侵攻した。"
+    },
+    "IDS_HYPO_HungarianMoldavian1": {
+      "h": "69eb054a5edb36b8",
+      "ja": "1：ハンガリー・モルダヴィア戦争 1366年"
+    },
+    "IDS_HYPO_INTRO_HungarianMoldavian1": {
+      "h": "78adb55d0ccf7dc7",
+      "ja": "1366年、ハンガリー王ルートヴィヒ（ラヨシュ）1世は、ハンガリーの宗主権を押し付けようとしてモルダヴィアと戦った。"
+    },
+    "IDS_HYPO_HungarianMoldavian2": {
+      "h": "bf20668dfea3bd55",
+      "ja": "2：バイア戦役 1467年"
+    },
+    "IDS_HYPO_INTRO_HungarianMoldavian2": {
+      "h": "51da14587751a5f6",
+      "ja": "1467年、ハンガリー王マーチャーシュ・コルヴィヌスはモルダヴィアに侵攻したが、バイアの戦いで君主シュテファン大公に敗れた。"
+    },
+    "IDS_HYPO_HungarianWallachian1": {
+      "h": "5a6686ec855cf4b9",
+      "ja": "1：ハンガリー・ワラキア戦争 1368年"
+    },
+    "IDS_HYPO_INTRO_HungarianWallachian1": {
+      "h": "1f72707dc5e96160",
+      "ja": "1368年、ハンガリー王ルートヴィヒ（ラヨシュ）1世は、ハンガリーの宗主権を押し付けようとしてワラキアと戦った。"
+    },
+    "IDS_HYPO_HungarianWallachian2": {
+      "h": "d692de5b66551d08",
+      "ja": "2：ハンガリー・ワラキア戦争 1447年"
+    },
+    "IDS_HYPO_INTRO_HungarianWallachian2": {
+      "h": "d8a2c2923bcd6eac",
+      "ja": "1447年、ハンガリーの摂政フニャディ・ヤーノシュはワラキアに侵攻し、ヴラド2世ドラクル（串刺し公ヴラドの父）を廃位した。"
+    },
+    "IDS_HYPO_MoldavianPolish": {
+      "h": "2fd8b357f5bbac96",
+      "ja": "ポーランド・モルダヴィア戦争 1497年"
+    },
+    "IDS_HYPO_INTRO_MoldavianPolish": {
+      "h": "0093710bad7c80e6",
+      "ja": "1497年、ポーランド王ヤン1世オルブラフト（ジョン1世アルバート）がオスマンに対する侵攻軍を準備していたところ、モルダヴィアのヴォイヴォダ、大ステファン（シュテファン）は、ヤン王が実は自分を退けて、王の弟であるポーランド王子ジグムントを据えようとしているとの情報を得た。そこでステファンはポーランド領を襲撃し、その結果ポーランドの侵攻軍はモルダヴィアへ矛先を変えた。"
+    },
+    "IDS_HYPO_MoldavianTatar": {
+      "h": "afd415d744d86a50",
+      "ja": "モルダヴィア侵攻 1470年"
+    },
+    "IDS_HYPO_INTRO_MoldavianTatar": {
+      "h": "2b0838166167491d",
+      "ja": "1470年、アフマド・ハン率いるジョチ・ウルスはモルダヴィアに侵攻したが、リプニクの戦いで君主シュテファン大公に敗れた。"
+    },
+    "IDS_HYPO_VenetianAlbanian": {
+      "h": "d0fcd9d4838063ff",
+      "ja": "ヴェネツィア・アルバニア戦争 1447年"
+    },
+    "IDS_HYPO_INTRO_VenetianAlbanian": {
+      "h": "f3a5c6af5357952f",
+      "ja": "1447年から48年のヴェネツィア・アルバニア戦争は、オスマンと同盟したヴェネツィアが、ジェルジ・カストリオティ（スカンデルベグ）率いるアルバニア人と戦ったものである。"
+    },
+    "IDS_HYPO_StJohnMamluk": {
+      "h": "a78155e6d39b4f1c",
+      "ja": "ロドス島侵攻 1444年"
+    },
+    "IDS_HYPO_INTRO_StJohnMamluk": {
+      "h": "3d7a54dbd2d9aaa4",
+      "ja": "1444年、マムルーク軍はロドス島に侵攻して市を包囲した。包囲が失敗に終わると、総長は撤退するマムルークへの攻撃を提案したが、軍事評議会はその案を退けた。"
+    },
+    "IDS_HYPO_StJohnOttoman": {
+      "h": "5da37626e5e85d1e",
+      "ja": "ロドス島侵攻 1480年"
+    },
+    "IDS_HYPO_INTRO_StJohnOttoman": {
+      "h": "f9029997df0bd001",
+      "ja": "1480年、オスマンはロドス島に大軍を上陸させて市を包囲した。激しい戦闘の末、オスマンは撤退を余儀なくされた。"
+    },
+    "IDS_HYPO_StJohnAlbanian": {
+      "h": "97af415ccee82ce2",
+      "ja": "アルタ侵攻 1378年"
+    },
+    "IDS_HYPO_INTRO_StJohnAlbanian": {
+      "h": "bb1186e27f28cf35",
+      "ja": "1378年、ホスピタル騎士団の総長はアルバニアのアルタ専制公国の首都アルタを攻略しようとしたが失敗し、戦闘で捕らえられた。"
+    },
+    "IDS_HYPO_CypriotTurkish1": {
+      "h": "1185d7074b7c983c",
+      "ja": "キプロス・トルコ戦争 1361年"
+    },
+    "IDS_HYPO_INTRO_CypriotTurkish1": {
+      "h": "43d0ab9c1cfc3e6d",
+      "ja": "1361年、キプロス王ピエール1世はアナトリア南岸に軍を上陸させ、トルコ勢が保持するアンタルヤを占領した。"
+    },
+    "IDS_HYPO_CypriotMamluk1": {
+      "h": "60333c0ca6f0ac43",
+      "ja": "1：キプロス・マムルーク戦争 1366年"
+    },
+    "IDS_HYPO_INTRO_CypriotMamluk1": {
+      "h": "a33009d07dbe02ea",
+      "ja": "1366年、キプロス王ピエール1世は、マムルークが保持するトリポリ（現在のレバノン）を襲撃した。"
+    },
+    "IDS_HYPO_CypriotMamluk2": {
+      "h": "6e8d1f70122cacdf",
+      "ja": "2：マムルークの侵攻 1426年"
+    },
+    "IDS_HYPO_INTRO_CypriotMamluk2": {
+      "h": "64de83f6d2bf160f",
+      "ja": "1426年、マムルークはキプロスに侵攻した。ジャヌス王はキロキティアの戦いで敗れて捕らえられ、カイロで10か月間の捕虜生活を送った。"
+    },
+    "IDS_HYPO_CatalanTurk": {
+      "h": "1374717a8317f9bc",
+      "ja": "キュジコス戦役 1303年"
+    },
+    "IDS_HYPO_INTRO_CatalanTurk": {
+      "h": "b18609e1b1c81888",
+      "ja": "1303年、ビザンツ帝国のために傭兵として戦うカタルーニャ傭兵団は、マルマラ海南岸のアルタケ岬付近で、カラスィ侯国のトルコ勢に圧勝した。"
+    },
+    "IDS_HYPO_CatalanAlan": {
+      "h": "2e03b92615333f51",
+      "ja": "ハエモス山戦役 1307年"
+    },
+    "IDS_HYPO_INTRO_CatalanAlan": {
+      "h": "d47b3205712142c8",
+      "ja": "1307年、カタルーニャ傭兵団は、ビザンツ皇帝によるロジェール・デ・フロール暗殺の実行役となったアラン人への復讐を決意した。傭兵団はトラキアのハエモス山付近で彼らを追い詰めた。"
+    },
+    "IDS_HYPO_CatalanLatin": {
+      "h": "b10433c190397f2e",
+      "ja": "ハルミロス戦役 1311年"
+    },
+    "IDS_HYPO_INTRO_CatalanLatin": {
+      "h": "1a57dca8eef5549b",
+      "ja": "1310年、カタルーニャ傭兵団はアテネ公領の継承者であるブリエンヌのゴーティエ5世に雇われ、主にビザンツのテッサリア支配者ヨハネス2世ドゥーカスをはじめとする敵と戦った。アテネ公のために戦争に勝利した傭兵団は報酬を期待したが、ゴーティエは約束を破り、傭兵団を領内から追放しようとした。その結果起こったのがハルミロスの戦いであり、ゴーティエは敗れて戦死し、傭兵団が公領の事実上の支配者となった。"
+    },
+    "IDS_HYPO_CatalanNavarrese": {
+      "h": "720568efc32763b0",
+      "ja": "ナバラ・カタルーニャ戦争 1380年"
+    },
+    "IDS_HYPO_INTRO_CatalanNavarrese": {
+      "h": "f91bb2c72c6e8f24",
+      "ja": "1378年、もう一つの傭兵団であるナバラ傭兵団がモレア（ペロポネソス半島）に入り、アカイア公国の継承権を主張するボー家のジャックに仕えた。1379年、彼らはボイオティアに侵攻し、カタルーニャ傭兵団が保持していたテーベを略奪した。"
+    },
+    "IDS_HYPO_NavarreseAlbanian": {
+      "h": "eb81ad456c6377f1",
+      "ja": "ドゥラッツォ戦役 1376年"
+    },
+    "IDS_HYPO_INTRO_NavarreseAlbanian": {
+      "h": "780c55bab6b1261c",
+      "ja": "1376年、ナバラ傭兵団は、2番目の妻の権利によりドゥラッツォ公国とアルバニア王国を主張するエヴルー家のルイに雇われ、アルバニアのトピア家をドゥラッツォの市から追い出した。"
+    },
+    "IDS_HYPO_NavarreseByzantine": {
+      "h": "8d79b68d6af9f058",
+      "ja": "アカイア・ビザンツ戦争 1387年"
+    },
+    "IDS_HYPO_INTRO_NavarreseByzantine": {
+      "h": "f3ec0b9487f265c4",
+      "ja": "1383年にボー家のジャックが死去すると、ナバラ傭兵団がアカイア公国を事実上支配し、ビザンツのモレア専制公国と絶えず戦争状態にあった。"
+    },
+    "IDS_HYPO_NavarreseOttoman": {
+      "h": "58b310588c2bd124",
+      "ja": "オスマンの侵攻 1399年"
+    },
+    "IDS_HYPO_INTRO_NavarreseOttoman": {
+      "h": "51a1730e35f2dc12",
+      "ja": "1399年、ナバラ傭兵団はオスマンのアカイア侵攻を撃退した。"
+    },
+    "IDS_HYPO_MamlukAqQoyunlu": {
+      "h": "6c92c08c8f8547a3",
+      "ja": "ウルファ戦役 1480年"
+    },
+    "IDS_HYPO_INTRO_MamlukAqQoyunlu": {
+      "h": "575a94d96777b5be",
+      "ja": "1480年、マムルークはアク・コユンル（白羊朝トルクメン）の領土に侵攻したが、ウルファの戦いで敗れた。"
+    },
+    "IDS_HYPO_MamlukTimurid": {
+      "h": "9419b16509ced418",
+      "ja": "ティムール朝の侵攻 1400年"
+    },
+    "IDS_HYPO_INTRO_MamlukTimurid": {
+      "h": "fdca363221281f2c",
+      "ja": "1400年、ティムールはマムルーク朝支配下のシリアに侵攻し、アレッポ、ハマー、ホムス、バールベックを占領した。"
+    },
+    "IDS_HYPO_TimuridChagatai": {
+      "h": "adaaf2d4ff2ef4a5",
+      "ja": "バルフ戦役 1370年"
+    },
+    "IDS_HYPO_INTRO_TimuridChagatai": {
+      "h": "e380e990c9b40020",
+      "ja": "1370年、ティムールはかつての同盟者であるバルフのアミール・フサインを攻撃した。"
+    },
+    "IDS_HYPO_TimuridPersian": {
+      "h": "5e0836e29bf1cca8",
+      "ja": "ヘラート戦役 1381年"
+    },
+    "IDS_HYPO_INTRO_TimuridPersian": {
+      "h": "a47848feb7fa6777",
+      "ja": "1381年、ティムールはカルト朝の首都ヘラートを攻撃して、ペルシア征服を開始した。"
+    },
+    "IDS_HYPO_TimuridTatar": {
+      "h": "4dcdcea9163c88d2",
+      "ja": "ティムール・トクタミシュ戦争 1391年"
+    },
+    "IDS_HYPO_INTRO_TimuridTatar": {
+      "h": "6b53cac66012cb5c",
+      "ja": "1391年、ティムールはジョチ・ウルスの領土に侵攻した。"
+    },
+    "IDS_HYPO_TimuridIndian": {
+      "h": "817ad65f819d6e0b",
+      "ja": "インド侵攻 1398年"
+    },
+    "IDS_HYPO_INTRO_TimuridIndian": {
+      "h": "cc7bcee84370a381",
+      "ja": "1398年、ティムールはデリー・スルタン朝の領土である北インドに侵攻した。"
+    },
+    "IDS_HYPO_QaraqoyunluJalayirid": {
+      "h": "5669bcca4130153e",
+      "ja": "タブリーズ戦役 1410年"
+    },
+    "IDS_HYPO_INTRO_QaraqoyunluJalayirid": {
+      "h": "e31bf770e3d71bdf",
+      "ja": "1410年、バグダードのスルタン・アフマド・ジャライルは、アゼルバイジャンのカラ・コユンル（黒羊朝トルクメン）に対するジャライル朝の宗主権を再建しようとしたが、タブリーズ近郊で敗れ処刑された。"
+    },
+    "IDS_HYPO_TimuridJalayirid": {
+      "h": "9419b16509ced418",
+      "ja": "ティムール朝の侵攻 1400年"
+    },
+    "IDS_HYPO_INTRO_TimuridJalayirid": {
+      "h": "1900cfb3d059d1e8",
+      "ja": "1400年、ティムールはバグダードを首都とするジャライル朝を攻撃した。スルタン・アフマド・ジャライルはオスマンのもとへ逃れざるを得なかった。"
+    },
+    "IDS_HYPO_TimuridQaraqoyunlu": {
+      "h": "9419b16509ced418",
+      "ja": "ティムール朝の侵攻 1400年"
+    },
+    "IDS_HYPO_INTRO_TimuridQaraqoyunlu": {
+      "h": "d642caa4624e3bc8",
+      "ja": "1400年、ティムールはカラ・コユンル（黒羊朝トルクメン）のアゼルバイジャンを攻撃した。スルタン・カラ・ユースフはオスマンのもとへ逃れざるを得なかった。"
+    },
+    "IDS_HYPO_QaraqoyunluAqQoyunlu": {
+      "h": "389e33f4e9210837",
+      "ja": "アク・コユンルの征服 1467年"
+    },
+    "IDS_HYPO_INTRO_QaraqoyunluAqQoyunlu": {
+      "h": "c8710d403fcd8ace",
+      "ja": "1467年、ウズン・ハサン率いるアク・コユンル（白羊朝トルクメン）は、現在のトルコ東部のビンギョル近郊でカラ・コユンル（黒羊朝トルクメン）を決定的に破った。その後、彼らはイラク、アゼルバイジャン、西イランを征服した。"
+    },
+    "IDS_HYPO_VijanagaraHindu": {
+      "h": "823b811fbefb6214",
+      "ja": "ヴィジャヤナガルの拡大 1346年"
+    },
+    "IDS_HYPO_INTRO_VijanagaraHindu": {
+      "h": "6214a1668ef64e08",
+      "ja": "1336年にヒンドゥー教のヴィジャヤナガル帝国が建国されてからの最初の20年間で、ハリハラ1世はトゥンガバドラー川以南のインドの大半を支配下に置いた。"
+    },
+    "IDS_HYPO_VijanagaraMuslim": {
+      "h": "b078d6220819a0e9",
+      "ja": "ヴィジャヤナガル・バフマニー戦争 1443年"
+    },
+    "IDS_HYPO_INTRO_VijanagaraMuslim": {
+      "h": "2399ecd40d8e7e97",
+      "ja": "1443年、ヴィジャヤナガル帝国とデカンのバフマニー朝との間で戦争が勃発した。"
+    },
+    "IDS_HYPO_ByzantineAlbanian": {
+      "h": "e7da2404e74ffae8",
+      "ja": "アケロオス戦役 1359年"
+    },
+    "IDS_HYPO_INTRO_ByzantineAlbanian": {
+      "h": "a4073db9b649da5c",
+      "ja": "1359年、復活して間もないエピロス専制公国が、アルバニアの諸部族に対する宗主権を再び主張しようとした際、エピロス軍はアケロオスの戦いで敗れた。"
+    },
+    "IDS_ALT_SIDENAME_123": {
+      "h": "4c0cb631862a8f4f",
+      "ja": "オスマン・トルコ"
+    },
+    "IDS_ALT_SIDENAME_253": {
+      "h": "4507e99567f9c63e",
+      "ja": "ニコポリス十字軍"
+    },
+    "IDS_HYPO_BulgarianSerbian": {
+      "h": "d59ef1ef01d97fb9",
+      "ja": "1：ブルガリア・セルビア戦争 1203年"
+    },
+    "IDS_HYPO_ByzantineLatin": {
+      "h": "1caebb50ad128360",
+      "ja": "1：ポイマネノン戦役 1224年"
+    }
+  }
+}

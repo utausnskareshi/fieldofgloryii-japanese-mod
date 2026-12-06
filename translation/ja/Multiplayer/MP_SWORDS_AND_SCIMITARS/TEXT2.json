@@ -1,0 +1,37 @@
+{
+  "source": "Multiplayer/MP_SWORDS_AND_SCIMITARS/TEXT2.TXT",
+  "entries": {
+    "IDS_SCENARIO_MANZIKERT_B": {
+      "h": "64d99607f9595ffc",
+      "ja": "マンジケルト（ビザンツ対セルジューク・トルコ）"
+    },
+    "IDS_SCENARIO_DORYLAEUM_C": {
+      "h": "f60e9314922552b3",
+      "ja": "ドリュライオン（十字軍対セルジューク・トルコ）"
+    },
+    "IDS_SCENARIO_ASCALON_C": {
+      "h": "6609151b69024335",
+      "ja": "アスカロン（十字軍対ファーティマ朝エジプト）"
+    },
+    "IDS_SCENARIO_SIRMIUM_B": {
+      "h": "000e2db591b7012e",
+      "ja": "シルミウム（ビザンツ対ハンガリー）"
+    },
+    "IDS_SCENARIO_ARSUF_A": {
+      "h": "9a41ac8ed5a92298",
+      "ja": "アルスーフ（アイユーブ朝エジプト対十字軍）"
+    },
+    "IDS_SCENARIO_LA_FORBIE_C": {
+      "h": "3232c3e984e009f3",
+      "ja": "ラ・フォルビー（エルサレム王国対アイユーブ朝エジプト）"
+    },
+    "IDS_SCENARIO_HOMS_M": {
+      "h": "7768e9eabc128106",
+      "ja": "ホムス（マムルーク朝エジプト対イルハン朝モンゴル）"
+    },
+    "IDS_SCENARIO_KILI_D": {
+      "h": "2b6ffb290dcb8c65",
+      "ja": "キリ（デリー・スルタン朝対チャガタイ・モンゴル）"
+    }
+  }
+}

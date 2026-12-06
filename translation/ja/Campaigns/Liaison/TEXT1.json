@@ -1,0 +1,85 @@
+{
+  "source": "Campaigns/Liaison/TEXT1.TXT",
+  "entries": {
+    "IDS_SIDENAME_13": {
+      "h": "25cc7b0f19fe3b4a",
+      "ja": "バクトリア"
+    },
+    "IDS_SIDENAME_197": {
+      "h": "91a232d5a4eb7480",
+      "ja": "砂漠の部族"
+    },
+    "IDS_SIDENAME_202": {
+      "h": "90925a95c994b0d6",
+      "ja": "ラピナトーレス"
+    },
+    "IDS_SIDENAME_31": {
+      "h": "51e93c0f11f34c54",
+      "ja": "エピロス"
+    },
+    "IDS_SIDENAME_69": {
+      "h": "fe1d9c7db3762da6",
+      "ja": "イタリア"
+    },
+    "IDS_SIDENAME_90": {
+      "h": "50b59c4d6a90b0ab",
+      "ja": "セム系"
+    },
+    "IDS_UNITINFO109": {
+      "h": "5d12b5afd9d7744b",
+      "ja": "重い投槍と剣を持つ歴戦の中装歩兵"
+    },
+    "IDS_UNITINFO264": {
+      "h": "5bb360d72359069d",
+      "ja": "軽い槍と剣を持つ重装歩兵"
+    },
+    "IDS_UNITINFO39": {
+      "h": "ce2c7392f2ddd004",
+      "ja": "軽槍と剣を持つ中装歩兵"
+    },
+    "IDS_UNITNAME108": {
+      "h": "f1c137137953117c",
+      "ja": "サムニウム式歩兵"
+    },
+    "IDS_UNITNAME109": {
+      "h": "94671cac187c9548",
+      "ja": "リネン軍団"
+    },
+    "IDS_UNITNAME110": {
+      "h": "8bc6750c18a1f389",
+      "ja": "重戦車（槍）"
+    },
+    "IDS_UNITNAME134": {
+      "h": "aedba7cab3588055",
+      "ja": "重戦車（弓）"
+    },
+    "IDS_UNITNAME135": {
+      "h": "170d7855b5c6e08a",
+      "ja": "重装甲騎兵"
+    },
+    "IDS_UNITNAME138": {
+      "h": "3f42208fac3fb241",
+      "ja": "槍兵と弓兵"
+    },
+    "IDS_UNITNAME140": {
+      "h": "5ee617cbb6dcb65a",
+      "ja": "近衛歩兵"
+    },
+    "IDS_UNITNAME144": {
+      "h": "aedba7cab3588055",
+      "ja": "重戦車（弓）"
+    },
+    "IDS_UNITNAME150": {
+      "h": "3821e221546eaf4a",
+      "ja": "イラン槍兵"
+    },
+    "IDS_UNITNAME264": {
+      "h": "5223665978b3960e",
+      "ja": "重装歩兵"
+    },
+    "IDS_UNITNAME39": {
+      "h": "45189ebfa174a7ad",
+      "ja": "セム系歩兵"
+    }
+  }
+}

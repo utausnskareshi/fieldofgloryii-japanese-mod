@@ -1,0 +1,37 @@
+{
+  "source": "Multiplayer/MP_RISE_OF_THE_SWISS/TEXT2.TXT",
+  "entries": {
+    "IDS_SCENARIO_KUTNA_HORA_H": {
+      "h": "b500372f4f56a0ab",
+      "ja": "クトナー・ホラ（フス派対十字軍）"
+    },
+    "IDS_SCENARIO_TOWTON_Y": {
+      "h": "40e8dc25a43a624d",
+      "ja": "タウトン（ヨーク派対ランカスター派）"
+    },
+    "IDS_SCENARIO_BRUNKEBERG_S": {
+      "h": "71248de9a2d78ddf",
+      "ja": "ブルンケベリ（スウェーデン反乱軍対カルマル同盟派）"
+    },
+    "IDS_SCENARIO_GRANDSON_B": {
+      "h": "9c10c4c12c1c2ba1",
+      "ja": "グランソン（ブルゴーニュ対スイス）"
+    },
+    "IDS_SCENARIO_LOJA_G": {
+      "h": "86198951c2bd2eba",
+      "ja": "ロハ（グラナダ対カスティーリャ）"
+    },
+    "IDS_SCENARIO_BOSWORTH_Y": {
+      "h": "50c6852f136bb511",
+      "ja": "ボズワースの戦い（ヨーク派対テューダー）"
+    },
+    "IDS_SCENARIO_FORNOVO_V": {
+      "h": "725d9bfd25425659",
+      "ja": "フォルノーヴォ（ヴェネツィア同盟対フランス）"
+    },
+    "IDS_SCENARIO_DORNACH_I": {
+      "h": "35f30917f68ad39a",
+      "ja": "ドルナハ（シュヴァーベン同盟対スイス）"
+    }
+  }
+}

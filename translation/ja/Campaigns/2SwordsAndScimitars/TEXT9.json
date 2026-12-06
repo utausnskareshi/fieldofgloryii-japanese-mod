@@ -1,0 +1,1021 @@
+{
+  "source": "Campaigns/2SwordsAndScimitars/TEXT9.TXT",
+  "entries": {
+    "IDS_SCN_MANZIKERT_DECAMPED_BP0TEXT": {
+      "h": "0b76468b82bfd551",
+      "ja": "ビザンツ軍の予備線が戦場から立ち去った！"
+    },
+    "IDS_SCN_MANZIKERT_ACTIVATED_BP0TEXT": {
+      "h": "a60107280d9dc7df",
+      "ja": "アンドロニコス・ドゥカスがついに皇帝を助ける決意をした！予備線が命令を受けられるようになった。"
+    },
+    "IDS_SCN_MANZIKERT1_BP0TEXT": {
+      "h": "157814ff55c63302",
+      "ja": "皇帝ロマノスは帝国旗を反転させ、ビザンツ軍に野営地への帰還を知らせるよう命じた。ビザンツ軍の部隊は操作できない。"
+    },
+    "IDS_SCN_MANZIKERT2_BP0TEXT": {
+      "h": "9b55b7e72dd9877b",
+      "ja": "撤退命令がビザンツ軍の隊列に混乱を招き、部隊がばらばらの方向に向きを変え、いくつもが崩壊寸前に陥った。平原の端の荒れ地や丘陵に身を潜めていたセルジューク軍が、ここぞとばかりに攻撃を開始した！"
+    },
+    "IDS_SCN_MANZIKERT3_BP0TEXT": {
+      "h": "a4dd6e8da532cf54",
+      "ja": "ビザンツ軍の第一線は命令を受けられるようになったが、予備線は引き続き野営地へ撤退している！"
+    },
+    "IDS_SCN_MANZIKERTS1_BP0TEXT": {
+      "h": "702dbd8202400f16",
+      "ja": "皇帝ロマノスは帝国旗を反転させ、ビザンツ軍に野営地への帰還を知らせるよう命じた。"
+    },
+    "IDS_SCN_MANZIKERTS2_BP0TEXT": {
+      "h": "ee9d5d950322bf6c",
+      "ja": "撤退命令がビザンツ軍の隊列に混乱を招き、部隊がばらばらの方向に向きを変え、いくつもが動揺状態に陥った。セルジューク軍に攻撃を命じられるようになった！"
+    },
+    "IDS_SCN_MANZIKERTS3_BP0TEXT": {
+      "h": "40d8daf9377e817a",
+      "ja": "ビザンツ軍の第一線部隊は再び向きを変えて攻撃者に立ち向かったが、アンドロニコス・ドゥカス率いる予備線は撤退を続けている！"
+    },
+    "IDS_SCN_MANZIKERTS4_BP0TEXT": {
+      "h": "19598ecfe3288a81",
+      "ja": "セルジューク軍は、攻撃の合図まで潜伏を続けるよう命じられている。このターンは動くことができない。"
+    },
+    "IDS_SCN_MANZIKERTS_ACTIVATED_BP0TEXT": {
+      "h": "186d2b91b1c8b58f",
+      "ja": "アンドロニコス・ドゥカスがついに皇帝を助ける決意をした！部隊に引き返して戦闘に戻るよう命じている。"
+    },
+    "IDS_CUSTOMUNITNAME_1": {
+      "h": "8e2b6db0a23617f9",
+      "ja": "ブルガール騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_2": {
+      "h": "e82870c362c9b50b",
+      "ja": "ブルガール軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_3": {
+      "h": "5efe5f36502f712a",
+      "ja": "ペチェネグ軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_4": {
+      "h": "8281fe23826162b4",
+      "ja": "ペチェネグ騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_5": {
+      "h": "a0e86679f5dfb41e",
+      "ja": "西方テマ騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_6": {
+      "h": "be4980a3b6ac2a3b",
+      "ja": "アナトリア・テマ騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_7": {
+      "h": "3570b56a83a178b4",
+      "ja": "カッパドキア・テマ騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_8": {
+      "h": "b5a27f4215db6429",
+      "ja": "アルメニア・テマ歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_9": {
+      "h": "24a68e459f223e0b",
+      "ja": "オグズ騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_10": {
+      "h": "a7442ee755d36714",
+      "ja": "オグズ軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_11": {
+      "h": "f577cbb22671e443",
+      "ja": "ジョージアの家臣団"
+    },
+    "IDS_CUSTOMUNITNAME_12": {
+      "h": "2c0e9c26d9ca3b5a",
+      "ja": "ジョージアの貴族槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_13": {
+      "h": "e8c8413eb24ce040",
+      "ja": "アルメニアの貴族槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_14": {
+      "h": "b7876a8254711df4",
+      "ja": "フランク騎士"
+    },
+    "IDS_CUSTOMUNITNAME_15": {
+      "h": "58dfb8469980b3c7",
+      "ja": "アルコンテスの従者騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_16": {
+      "h": "6b04994c984cbcb1",
+      "ja": "ハザール騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_17": {
+      "h": "505b0bce56daca30",
+      "ja": "アラン軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_18": {
+      "h": "c593d7044c540cef",
+      "ja": "トルクメン軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_19": {
+      "h": "67514aeb25f80fe2",
+      "ja": "トルクメン騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_20": {
+      "h": "3dafb4f3b2f51240",
+      "ja": "クルド槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_21": {
+      "h": "e01e3d1cc24b9f66",
+      "ja": "ギルマン"
+    },
+    "IDS_AUTO_MARKER_0": {
+      "h": "b7df7ecbf0f81c8f",
+      "ja": "マンジケルトとビザンツ軍野営地へ"
+    },
+    "IDS_AUTO_MARKER_1": {
+      "h": "3275d21ee721e056",
+      "ja": "放棄されたセルジューク軍の野営地"
+    },
+    "IDS_CUSTOMGENERAL_1": {
+      "h": "9545cda3d55c9d79",
+      "ja": "皇帝ロマノス4世"
+    },
+    "IDS_CUSTOMGENERAL_2": {
+      "h": "a7f96b1969fade94",
+      "ja": "ニケフォロス・ブリュエンニオス"
+    },
+    "IDS_CUSTOMGENERAL_3": {
+      "h": "77fea011da68049a",
+      "ja": "テオドロス・アリアテス"
+    },
+    "IDS_CUSTOMGENERAL_4": {
+      "h": "d0839dcd9eb9f695",
+      "ja": "アンドロニコス・ドゥカス"
+    },
+    "IDS_CUSTOMGENERAL_5": {
+      "h": "1aec72e1db122e56",
+      "ja": "アルプ・アルスラーン"
+    },
+    "IDS_CUSTOMGENERAL_6": {
+      "h": "199a117e6a2be963",
+      "ja": "タラン・オウル"
+    },
+    "IDS_CUSTOMGENERAL_7": {
+      "h": "342b33b268f5c916",
+      "ja": "アフシン・ベイ"
+    },
+    "IDS_CUSTOMGENERAL_8": {
+      "h": "9a41af9bfbb96db0",
+      "ja": "アルトゥク・ベイ"
+    },
+    "IDS_SCENUI_VC_MANZIKERT_B": {
+      "h": "ffb6767f73a059c9",
+      "ja": "次のいずれかで敵軍を撃破してください。~a）敵兵力の40%以上を敗走させ、かつ自軍の損失より25%多く敗走させる。~b）敵兵力の50%を敗走させる。"
+    },
+    "IDS_CUSTOMGENERAL_9": {
+      "h": "ea800f3eb0ce1098",
+      "ja": "ターラントのボエモン"
+    },
+    "IDS_CUSTOMGENERAL_10": {
+      "h": "2e1db1200afb99f3",
+      "ja": "ロベール・クルトゥーズ"
+    },
+    "IDS_CUSTOMGENERAL_11": {
+      "h": "5f5bc1f958159154",
+      "ja": "ブイヨンのゴドフロワ"
+    },
+    "IDS_CUSTOMGENERAL_12": {
+      "h": "748ff542bbe5da8f",
+      "ja": "ル・ピュイのアデマール"
+    },
+    "IDS_CUSTOMGENERAL_13": {
+      "h": "a56b96693deb2adb",
+      "ja": "クルチ・アルスラーン"
+    },
+    "IDS_CUSTOMGENERAL_14": {
+      "h": "add4c7ffc5d0180f",
+      "ja": "ガーズィー・ギュムシュティギン"
+    },
+    "IDS_CUSTOMGENERAL_15": {
+      "h": "f69c18e68ddd68f5",
+      "ja": "カッパドキアのハサン"
+    },
+    "IDS_CUSTOMUNITNAME_22": {
+      "h": "d6aa8a0300a54b8c",
+      "ja": "十字軍槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_23": {
+      "h": "456573b5cf249cdb",
+      "ja": "巡礼者"
+    },
+    "IDS_CUSTOMUNITNAME_24": {
+      "h": "c5d70f239eb115cb",
+      "ja": "十字軍弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_25": {
+      "h": "b076140d51b8d76d",
+      "ja": "十字軍弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_26": {
+      "h": "a95f2691a800bf9c",
+      "ja": "イタリア＝ノルマン騎士"
+    },
+    "IDS_AUTO_REINF_0_BP0TEXT": {
+      "h": "25aac5c05cb0c1f7",
+      "ja": "ブイヨンのゴドフロワの騎士団が現れた！"
+    },
+    "IDS_AUTO_REINF_1_BP0TEXT": {
+      "h": "545a9fe348ee6ad9",
+      "ja": "ル・ピュイのアデマールとその騎士団が到着した！"
+    },
+    "IDS_AUTO_REINF_2_BP0TEXT": {
+      "h": "8734bb1f0c5e96bd",
+      "ja": "セルジューク軍の追尾部隊が現れた！"
+    },
+    "IDS_AUTO_MARKER_2": {
+      "h": "c941f3bb2d4b93a4",
+      "ja": "十字軍の野営地"
+    },
+    "IDS_AUTO_MARKER_3": {
+      "h": "6e8c1a649b11f846",
+      "ja": "カラ・ス・デレ"
+    },
+    "IDS_AUTO_MARKER_4": {
+      "h": "ade379106a570ab1",
+      "ja": "ナナ・デレ"
+    },
+    "IDS_AUTO_MARKER_5": {
+      "h": "32a15565d0f07573",
+      "ja": "ニカイアへ"
+    },
+    "IDS_AUTO_MARKER_6": {
+      "h": "0bc6f7193c5ec6a6",
+      "ja": "ドリュライオンへ"
+    },
+    "IDS_AUTO_MARKER_7": {
+      "h": "9df28ef6066ced78",
+      "ja": "花咲く草原"
+    },
+    "IDS_AUTO_MARKER_8": {
+      "h": "ef0fa6b4ee0eff69",
+      "ja": "ドラムリン"
+    },
+    "IDS_GENERAL102000": {
+      "h": "5f5bc1f958159154",
+      "ja": "ブイヨンのゴドフロワ"
+    },
+    "IDS_GENERAL102001": {
+      "h": "748ff542bbe5da8f",
+      "ja": "ル・ピュイのアデマール"
+    },
+    "IDS_CUSTOMUNITNAME_27": {
+      "h": "3334c32908f1db6d",
+      "ja": "ビザンツのトルコポロイ"
+    },
+    "IDS_CUSTOMUNITNAME_28": {
+      "h": "756bed18950922ff",
+      "ja": "フランドル騎士"
+    },
+    "IDS_CUSTOMUNITNAME_29": {
+      "h": "d632ca66dd66817f",
+      "ja": "ノルマン騎士"
+    },
+    "IDS_CUSTOMUNITNAME_30": {
+      "h": "4350362e32c38aea",
+      "ja": "フランス騎士"
+    },
+    "IDS_CUSTOMUNITNAME_31": {
+      "h": "d58997fd65e76b29",
+      "ja": "落伍した巡礼者"
+    },
+    "IDS_CUSTOMGENERAL_16": {
+      "h": "076f8383729f38db",
+      "ja": "タンクレード・ド・オートヴィル"
+    },
+    "IDS_CUSTOMGENERAL_17": {
+      "h": "83d1bfed04eeb2d4",
+      "ja": "トゥールーズ伯レーモン4世"
+    },
+    "IDS_CUSTOMGENERAL_18": {
+      "h": "bbcb9a0c733a9f9b",
+      "ja": "宰相アル＝アフダル・シャーハンシャー"
+    },
+    "IDS_CUSTOMGENERAL_19": {
+      "h": "810d1934615f104e",
+      "ja": "ジャアファル"
+    },
+    "IDS_CUSTOMGENERAL_20": {
+      "h": "22a5f29ee19362c2",
+      "ja": "サマ・アル＝ムルク"
+    },
+    "IDS_CUSTOMGENERAL_21": {
+      "h": "bca5ab920130588d",
+      "ja": "アル＝マアムーン・アル＝バターイヒー"
+    },
+    "IDS_CUSTOMUNITNAME_32": {
+      "h": "71d16cf53ad63497",
+      "ja": "アラブ槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_33": {
+      "h": "50f80a1d81037c60",
+      "ja": "シリア槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_34": {
+      "h": "ace68125d7f99da0",
+      "ja": "サリーラーヤ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_35": {
+      "h": "9eafbf194c024cf2",
+      "ja": "スーダン弓兵"
+    },
+    "IDS_AUTO_MARKER_10": {
+      "h": "376454e6b71967b8",
+      "ja": "エルサレムへ"
+    },
+    "IDS_AUTO_MARKER_9": {
+      "h": "fd2909fd5d892d68",
+      "ja": "アスカロン"
+    },
+    "IDS_AUTO_MARKER_11": {
+      "h": "d0438fab2724470e",
+      "ja": "エルサレム門"
+    },
+    "IDS_AUTO_MARKER_12": {
+      "h": "920ca248f1e7abd6",
+      "ja": "サヴァ川"
+    },
+    "IDS_CUSTOMGENERAL_22": {
+      "h": "2c82aa1787747ac9",
+      "ja": "アンドロニコス・コントステファノス"
+    },
+    "IDS_CUSTOMGENERAL_23": {
+      "h": "7c1ff15c4446e7f3",
+      "ja": "デメトリオス・ブラナス"
+    },
+    "IDS_CUSTOMGENERAL_24": {
+      "h": "10e2dc407a8ff133",
+      "ja": "コグ・ヴァシル"
+    },
+    "IDS_CUSTOMGENERAL_25": {
+      "h": "a8d984e45218e712",
+      "ja": "アンドロニコス・ランパルダス"
+    },
+    "IDS_CUSTOMGENERAL_26": {
+      "h": "814fbf37d719862b",
+      "ja": "バーチ伯デーネシュ"
+    },
+    "IDS_CUSTOMGENERAL_27": {
+      "h": "3246adde06c06693",
+      "ja": "バン・ボリチ"
+    },
+    "IDS_CUSTOMGENERAL_28": {
+      "h": "f87d5dfe65f0d6c1",
+      "ja": "シクロルム伯"
+    },
+    "IDS_CUSTOMGENERAL_29": {
+      "h": "fc862e818c46fd0c",
+      "ja": "ビセノルム伯"
+    },
+    "IDS_CUSTOMUNITNAME_36": {
+      "h": "517652ce03941941",
+      "ja": "クマン軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_37": {
+      "h": "c4b4a458b2ea2a38",
+      "ja": "傭兵騎士"
+    },
+    "IDS_CUSTOMUNITNAME_38": {
+      "h": "7f55dd529ac27559",
+      "ja": "ヘタイレイア"
+    },
+    "IDS_CUSTOMUNITNAME_39": {
+      "h": "cd0355f903a1ebeb",
+      "ja": "ロンバルディア傭兵騎士"
+    },
+    "IDS_CUSTOMUNITNAME_40": {
+      "h": "11839ab17f152fac",
+      "ja": "セルビア槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_41": {
+      "h": "6fc71a54abddadf7",
+      "ja": "オイケイオイ"
+    },
+    "IDS_CUSTOMUNITNAME_42": {
+      "h": "00193c8bd5ef36cb",
+      "ja": "下馬したファランゴイ"
+    },
+    "IDS_CUSTOMUNITNAME_43": {
+      "h": "57663470bac15f08",
+      "ja": "デフェンソレス"
+    },
+    "IDS_CUSTOMUNITNAME_44": {
+      "h": "d3e4cbb16d96c205",
+      "ja": "ドイツ傭兵騎士"
+    },
+    "IDS_CUSTOMUNITNAME_45": {
+      "h": "ddfb34a8ca9c2443",
+      "ja": "プロクルサトレス"
+    },
+    "IDS_CUSTOMUNITNAME_46": {
+      "h": "002e9cfde35af24c",
+      "ja": "ビザンツのバルカン騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_47": {
+      "h": "16f3c65f2d59fa13",
+      "ja": "セルビア軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_48": {
+      "h": "f193a2f80f4afff9",
+      "ja": "セルビア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_49": {
+      "h": "0de678441d611152",
+      "ja": "スラヴ歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_50": {
+      "h": "a75582cbf3cf2f73",
+      "ja": "スラヴ弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_51": {
+      "h": "c677e5da4990bb34",
+      "ja": "スラヴ軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_52": {
+      "h": "4bca213a5852e68c",
+      "ja": "ベッソイ軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_53": {
+      "h": "88238f1d7edfa4f4",
+      "ja": "ベッソイ騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_54": {
+      "h": "787ebd6fed1d0976",
+      "ja": "ハンガリー騎士"
+    },
+    "IDS_CUSTOMUNITNAME_55": {
+      "h": "5a96d5690342cc13",
+      "ja": "ハンガリーの地主騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_56": {
+      "h": "9c3f431cc045bbd7",
+      "ja": "デーネシュの軍旗荷馬車"
+    },
+    "IDS_CUSTOMUNITNAME_57": {
+      "h": "4fa2483460815824",
+      "ja": "ワラキアの貴族槍騎兵"
+    },
+    "IDS_AUTO_MARKER_13": {
+      "h": "184ca91d9a145e1b",
+      "ja": "地中海"
+    },
+    "IDS_AUTO_MARKER_14": {
+      "h": "065e1804cc3797be",
+      "ja": "アルスーフ"
+    },
+    "IDS_AUTO_MARKER_15": {
+      "h": "f4f1bfdb29229db7",
+      "ja": "アッコへ"
+    },
+    "IDS_AUTO_MARKER_16": {
+      "h": "2bc20e3e9db8fa2f",
+      "ja": "ビルキト・アル＝ラマダーン湿地"
+    },
+    "IDS_AUTO_MARKER_17": {
+      "h": "63750976e2ad2a0b",
+      "ja": "アルスーフの森"
+    },
+    "IDS_CUSTOMUNITNAME_58": {
+      "h": "7ce776705813a40e",
+      "ja": "テンプル騎士団のトゥルコポール"
+    },
+    "IDS_CUSTOMUNITNAME_59": {
+      "h": "26ad373645fab1aa",
+      "ja": "テンプル騎士団歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_60": {
+      "h": "2460e08a6e84236c",
+      "ja": "アンジュー歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_61": {
+      "h": "d44f53493f840c15",
+      "ja": "アンジュー騎士"
+    },
+    "IDS_CUSTOMUNITNAME_62": {
+      "h": "ebb9e0c5195b9b2a",
+      "ja": "ポワトゥー騎士"
+    },
+    "IDS_CUSTOMUNITNAME_63": {
+      "h": "2d92755490d92b5c",
+      "ja": "ポワトゥー歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_64": {
+      "h": "29e1d6e5ba87079b",
+      "ja": "アングロ＝ノルマン歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_65": {
+      "h": "56766058d5faa02c",
+      "ja": "アングロ＝ノルマン騎士"
+    },
+    "IDS_CUSTOMUNITNAME_66": {
+      "h": "01169f929bcca314",
+      "ja": "アヴェーヌのジェームズ配下のフランス騎士"
+    },
+    "IDS_CUSTOMUNITNAME_67": {
+      "h": "f78e8ac38cf78cb1",
+      "ja": "アヴェーヌのジェームズ配下のフランス歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_68": {
+      "h": "01e1ba65df8a6a1a",
+      "ja": "ドルー伯配下のフランス歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_69": {
+      "h": "6bc18a9acdfd4099",
+      "ja": "ドルー伯配下のフランス騎士"
+    },
+    "IDS_CUSTOMUNITNAME_70": {
+      "h": "d4b99783b3d9785d",
+      "ja": "ウィリアム・デ・バール配下のフランス騎士"
+    },
+    "IDS_CUSTOMUNITNAME_71": {
+      "h": "b2100eaf5c980d30",
+      "ja": "ウィリアム・デ・バール配下のフランス歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_72": {
+      "h": "816d9880025c21d0",
+      "ja": "フランドル歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_73": {
+      "h": "756bed18950922ff",
+      "ja": "フランドル騎士"
+    },
+    "IDS_CUSTOMUNITNAME_74": {
+      "h": "ed8b3231119812ec",
+      "ja": "アウトルメールの騎士"
+    },
+    "IDS_CUSTOMUNITNAME_75": {
+      "h": "8717ef9fa44d044f",
+      "ja": "アウトルメールの歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_76": {
+      "h": "1c2aed62b2486b88",
+      "ja": "十字軍歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_77": {
+      "h": "8090b2b83a9d834f",
+      "ja": "十字軍騎士"
+    },
+    "IDS_CUSTOMUNITNAME_78": {
+      "h": "ad684240576491e6",
+      "ja": "ホスピタル騎士団歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_79": {
+      "h": "11b6eccd3042fa8a",
+      "ja": "ホスピタル騎士団のトゥルコポール"
+    },
+    "IDS_CUSTOMUNITNAME_80": {
+      "h": "de83172cf50fedad",
+      "ja": "シャンパーニュのアンリ配下のトゥルコポール"
+    },
+    "IDS_CUSTOMUNITNAME_81": {
+      "h": "0b132f50aeb971d3",
+      "ja": "リチャード王の軍旗荷馬車"
+    },
+    "IDS_CUSTOMGENERAL_30": {
+      "h": "0ef50d850bb8bbb9",
+      "ja": "ギー・ド・リュジニャン"
+    },
+    "IDS_CUSTOMGENERAL_31": {
+      "h": "eafde00defa35ffe",
+      "ja": "イングランド王リチャード1世"
+    },
+    "IDS_CUSTOMGENERAL_32": {
+      "h": "4720caefcc29dff5",
+      "ja": "総長ロベール4世・ド・サブレ"
+    },
+    "IDS_CUSTOMGENERAL_33": {
+      "h": "4d0c499f9a5b714a",
+      "ja": "総長ガルニエ・ド・ナブルス"
+    },
+    "IDS_CUSTOMGENERAL_34": {
+      "h": "86690652eb686bd3",
+      "ja": "シャンパーニュ伯アンリ2世"
+    },
+    "IDS_CUSTOMGENERAL_35": {
+      "h": "6486c3911f8ec340",
+      "ja": "サラーフ・アッディーン"
+    },
+    "IDS_CUSTOMGENERAL_36": {
+      "h": "9cdceeaf428174dc",
+      "ja": "アル＝アフダル"
+    },
+    "IDS_CUSTOMGENERAL_37": {
+      "h": "24436b928f4d8c73",
+      "ja": "サリム・アッディーン・カイマーズ"
+    },
+    "IDS_CUSTOMGENERAL_38": {
+      "h": "f5346ca4ba4dbd8e",
+      "ja": "アル＝アーディル"
+    },
+    "IDS_CUSTOMGENERAL_39": {
+      "h": "e087e08a831b1460",
+      "ja": "モスルのアラー・アッディーン"
+    },
+    "IDS_CUSTOMUNITNAME_82": {
+      "h": "5a131fa6b32292da",
+      "ja": "ダマスカスのマムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_83": {
+      "h": "61da3a19923c898d",
+      "ja": "下馬したマムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_84": {
+      "h": "3a8808a4794eacfa",
+      "ja": "シリアのマムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_85": {
+      "h": "0f471984cdb649fd",
+      "ja": "地元のベドウィン歩兵"
+    },
+    "IDS_CUSTOMGENERAL_40": {
+      "h": "4d28de1ee0783395",
+      "ja": "ブリエンヌのゴーティエ4世"
+    },
+    "IDS_CUSTOMGENERAL_41": {
+      "h": "faf738663c61c00a",
+      "ja": "フィリップ・ド・モンフォール"
+    },
+    "IDS_CUSTOMGENERAL_42": {
+      "h": "2b71e657fd0a080d",
+      "ja": "アル＝マンスール"
+    },
+    "IDS_CUSTOMGENERAL_43": {
+      "h": "27cbf4d41f54d804",
+      "ja": "アン＝ナースィル"
+    },
+    "IDS_CUSTOMGENERAL_44": {
+      "h": "99c493fdff1d4ad7",
+      "ja": "ルクン・アッディーン・バイバルス"
+    },
+    "IDS_CUSTOMGENERAL_45": {
+      "h": "239cc18e749ab6ab",
+      "ja": "ベルケ・ハン"
+    },
+    "IDS_CUSTOMGENERAL_46": {
+      "h": "6aca312dd4cc2f97",
+      "ja": "ファーリス・アッディーン・アクタイ"
+    },
+    "IDS_CUSTOMGENERAL_47": {
+      "h": "24f4d544d93b04b6",
+      "ja": "ビルバン・アル＝ラシーディー"
+    },
+    "IDS_CUSTOMUNITNAME_86": {
+      "h": "389854e4d3f63cc5",
+      "ja": "トリポリの騎士"
+    },
+    "IDS_CUSTOMUNITNAME_87": {
+      "h": "0a9ff395d59cb0c6",
+      "ja": "キプロスの騎士"
+    },
+    "IDS_CUSTOMUNITNAME_88": {
+      "h": "85a1968a8765a4ed",
+      "ja": "アイユーブ朝槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_89": {
+      "h": "713f21a546cadaba",
+      "ja": "アイユーブ朝マムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_90": {
+      "h": "b4520214d9240f47",
+      "ja": "ホラズム騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_91": {
+      "h": "13dc19cf754b7fb6",
+      "ja": "騎士修道会の槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_92": {
+      "h": "00715a965cd97481",
+      "ja": "ホムスのマムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_93": {
+      "h": "e3375ebed567d2a4",
+      "ja": "ケラクのマムルーク"
+    },
+    "IDS_AUTO_MARKER_18": {
+      "h": "1fe021038886c51b",
+      "ja": "ガザへ"
+    },
+    "IDS_AUTO_MARKER_19": {
+      "h": "184ca91d9a145e1b",
+      "ja": "地中海"
+    },
+    "IDS_SIDENAME_LA_FORBIE_C_0": {
+      "h": "c1ce6563770d3f7f",
+      "ja": "エルサレム王国"
+    },
+    "IDS_SIDENAME_LA_FORBIE_A_1": {
+      "h": "c1ce6563770d3f7f",
+      "ja": "エルサレム王国"
+    },
+    "IDS_SIDENAME_HOMS_M_1": {
+      "h": "f3964c0f72c0b324",
+      "ja": "イルハン朝モンゴル"
+    },
+    "IDS_SIDENAME_HOMS_I_0": {
+      "h": "f3964c0f72c0b324",
+      "ja": "イルハン朝モンゴル"
+    },
+    "IDS_CUSTOMGENERAL_48": {
+      "h": "43aad87db92fcda6",
+      "ja": "スルタン・カラーウーン"
+    },
+    "IDS_CUSTOMGENERAL_49": {
+      "h": "157a7c88979202fc",
+      "ja": "スンクル・アル＝アシュカル"
+    },
+    "IDS_CUSTOMGENERAL_50": {
+      "h": "c95d35a13b1213cf",
+      "ja": "トゥランタイ"
+    },
+    "IDS_CUSTOMGENERAL_51": {
+      "h": "e784b4032f61b3ec",
+      "ja": "アイベグ・アル＝アフラム"
+    },
+    "IDS_CUSTOMGENERAL_52": {
+      "h": "9b6362734d66a990",
+      "ja": "イーサー・ブン・ムハンナー"
+    },
+    "IDS_CUSTOMGENERAL_53": {
+      "h": "15533fc8fe638a9a",
+      "ja": "モンケ・テムル"
+    },
+    "IDS_CUSTOMGENERAL_54": {
+      "h": "fb6428e6293a2190",
+      "ja": "アリナク"
+    },
+    "IDS_CUSTOMGENERAL_55": {
+      "h": "ee706789268051a1",
+      "ja": "トゥクナ"
+    },
+    "IDS_CUSTOMGENERAL_56": {
+      "h": "2db7da57bb32b3d0",
+      "ja": "ドラダイ"
+    },
+    "IDS_CUSTOMGENERAL_57": {
+      "h": "ac9c820a5a7dfea9",
+      "ja": "マズク・アガ"
+    },
+    "IDS_CUSTOMGENERAL_58": {
+      "h": "4fb4fd910a9de566",
+      "ja": "アルメニア王レオ2世"
+    },
+    "IDS_CUSTOMGENERAL_59": {
+      "h": "0ce56a3061229b8f",
+      "ja": "アバジ"
+    },
+    "IDS_CUSTOMGENERAL_60": {
+      "h": "34ec5a92553af218",
+      "ja": "ジョージア王ディミトリ2世"
+    },
+    "IDS_CUSTOMGENERAL_61": {
+      "h": "3a78184114ff84cf",
+      "ja": "ベクタシュ"
+    },
+    "IDS_CUSTOMUNITNAME_94": {
+      "h": "994523ed5a3fb321",
+      "ja": "ヒスン・アル＝アクラードの槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_95": {
+      "h": "68bf7224bff1fe67",
+      "ja": "マムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_96": {
+      "h": "e7fbd7be87873045",
+      "ja": "ハルカ"
+    },
+    "IDS_CUSTOMUNITNAME_97": {
+      "h": "975ca984c359bcd4",
+      "ja": "マンスーリーヤ・マムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_98": {
+      "h": "20a301a58466e9d6",
+      "ja": "イル・ハン国親衛騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_99": {
+      "h": "b0b42aecf4cb776a",
+      "ja": "イル・ハン国歴戦騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_100": {
+      "h": "f4d4d7fe511cbeb2",
+      "ja": "イル・ハン国騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_101": {
+      "h": "04a4b21525ae550a",
+      "ja": "イル・ハン国軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_102": {
+      "h": "1c5eac69666ab63c",
+      "ja": "ルーム騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_103": {
+      "h": "850f56b37536c790",
+      "ja": "ルームのギルマーン"
+    },
+    "IDS_CUSTOMUNITNAME_104": {
+      "h": "41e6dd47ee1de28b",
+      "ja": "ジョージアの貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_105": {
+      "h": "b3266914e68e9584",
+      "ja": "アルメニアの貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_106": {
+      "h": "41e4f52d32504da7",
+      "ja": "アルメニアの近侍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_107": {
+      "h": "912dfa230d79fa52",
+      "ja": "オイラト騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_108": {
+      "h": "f7f8217aef68c47e",
+      "ja": "ナッファーティーンとミドファ"
+    },
+    "IDS_AUTO_MARKER_20": {
+      "h": "4c5e8acb19d1ca09",
+      "ja": "ホムスへ"
+    },
+    "IDS_CUSTOMGENERAL_62": {
+      "h": "00b1be5ca4da4540",
+      "ja": "スルタン・アラーウッディーン・ハルジー"
+    },
+    "IDS_CUSTOMGENERAL_63": {
+      "h": "be0c1561ae16f3d3",
+      "ja": "ヌスラト・ハン"
+    },
+    "IDS_CUSTOMGENERAL_64": {
+      "h": "25e3993e301374e5",
+      "ja": "ザファル・ハン"
+    },
+    "IDS_CUSTOMGENERAL_65": {
+      "h": "0202e1aba1b364f9",
+      "ja": "アカト・ハン"
+    },
+    "IDS_CUSTOMGENERAL_66": {
+      "h": "527f594cbf92527d",
+      "ja": "ウルグ・ハン"
+    },
+    "IDS_CUSTOMGENERAL_67": {
+      "h": "fff2f4fc8eab19c1",
+      "ja": "クトルグ・ホージャ"
+    },
+    "IDS_CUSTOMGENERAL_68": {
+      "h": "57f18ed575ab1c50",
+      "ja": "ヒジュラク"
+    },
+    "IDS_CUSTOMGENERAL_69": {
+      "h": "e0293789efd86a60",
+      "ja": "タマル・ブガ"
+    },
+    "IDS_CUSTOMGENERAL_70": {
+      "h": "b83def3a22bfb9c9",
+      "ja": "タルギ"
+    },
+    "IDS_CUSTOMGENERAL_71": {
+      "h": "5d505ca1d19fda4e",
+      "ja": "イサキルバ"
+    },
+    "IDS_CUSTOMUNITNAME_109": {
+      "h": "e5ee36cf46ac602d",
+      "ja": "ヒンドゥー槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_110": {
+      "h": "c1b678fae10f08fc",
+      "ja": "ハルジー朝マムルーク"
+    },
+    "IDS_CUSTOMUNITNAME_111": {
+      "h": "3da6f1b9e99213fb",
+      "ja": "ヒンドゥー槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_112": {
+      "h": "4bc2cb20de161252",
+      "ja": "ヒンドゥー弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_113": {
+      "h": "84a28b2ba1b0c55e",
+      "ja": "ヒンドゥー軽投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_114": {
+      "h": "3c7298d6c5c2fd87",
+      "ja": "ヒンドゥー軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_115": {
+      "h": "a976b3673a3aab22",
+      "ja": "ヒンドゥー象兵"
+    },
+    "IDS_CUSTOMUNITNAME_116": {
+      "h": "be2f8931b93c5003",
+      "ja": "アフガン軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_117": {
+      "h": "f24129f51ed766a8",
+      "ja": "ハルジー朝の象兵"
+    },
+    "IDS_CUSTOMUNITNAME_118": {
+      "h": "edd1ba9842b336a7",
+      "ja": "アフガン槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_119": {
+      "h": "76d25e915f9d04f5",
+      "ja": "アフガン弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_120": {
+      "h": "1cddeff3fea1d957",
+      "ja": "チャガタイ軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_121": {
+      "h": "80c444656410631f",
+      "ja": "チャガタイ騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_122": {
+      "h": "3c8e3cdc158e2778",
+      "ja": "チャガタイ歴戦騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_123": {
+      "h": "90997db0353e50b0",
+      "ja": "チャガタイ親衛騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_124": {
+      "h": "e526594101c304c4",
+      "ja": "タジク弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_125": {
+      "h": "addad59cb75ba6a1",
+      "ja": "タジク軽弓兵"
+    },
+    "IDS_CUSTOMGENERAL_72": {
+      "h": "fe40b1d355c51bd9",
+      "ja": "ヒンドゥーのライス"
+    },
+    "IDS_CUSTOMGENERAL_73": {
+      "h": "9a85867d05a49a51",
+      "ja": "キジャ"
+    },
+    "IDS_AUTO_MARKER_21": {
+      "h": "245de781ee226bcd",
+      "ja": "デリーへ"
+    },
+    "IDS_AUTO_MARKER_22": {
+      "h": "cec8a1d34d3c337e",
+      "ja": "ヤムナー川"
+    },
+    "IDS_SIDENAME_KILI_C_0": {
+      "h": "e38c4a2be1529f5a",
+      "ja": "チャガタイ・モンゴル"
+    },
+    "IDS_SIDENAME_KILI_C_1": {
+      "h": "d4213d188b10e628",
+      "ja": "デリー・スルタン朝"
+    },
+    "IDS_SIDENAME_KILI_D_0": {
+      "h": "d4213d188b10e628",
+      "ja": "デリー・スルタン朝"
+    },
+    "IDS_SIDENAME_KILI_D_1": {
+      "h": "e38c4a2be1529f5a",
+      "ja": "チャガタイ・モンゴル"
+    },
+    "IDS_SCN_KILI1_BP0TEXT": {
+      "h": "57b7edff5fa74684",
+      "ja": "スルタンの命令を無視して、ザファル・ハンはモンゴル軍に向かって猛然と進撃している。千人の側近が付き従っているが、師団の残りは取り残されている。"
+    },
+    "IDS_SCN_KILI2_BP0TEXT": {
+      "h": "6536046a9f3e4d5b",
+      "ja": "スルタンの命令を無視して、ザファル・ハンはモンゴル軍に向かって猛然と進撃している。千人の側近が付き従っており、動きは操作できないが、射撃は可能である。"
+    },
+    "IDS_SCN_KILI3_BP0TEXT": {
+      "h": "e59d993478320734",
+      "ja": "ザファル・ハンが命令を受けられるようになった！"
+    },
+    "IDS_AUTO_MARKER_23": {
+      "h": "1fe021038886c51b",
+      "ja": "ガザへ"
+    },
+    "IDS_AUTO_MARKER_24": {
+      "h": "268c21c0edae67d7",
+      "ja": "ヤッファへ"
+    },
+    "IDS_SIDENAME_900": {
+      "h": "c1ce6563770d3f7f",
+      "ja": "エルサレム王国"
+    },
+    "IDS_SIDENAME_901": {
+      "h": "f3964c0f72c0b324",
+      "ja": "イルハン朝モンゴル"
+    },
+    "IDS_SIDENAME_902": {
+      "h": "d4213d188b10e628",
+      "ja": "デリー・スルタン朝"
+    },
+    "IDS_SIDENAME_903": {
+      "h": "e38c4a2be1529f5a",
+      "ja": "チャガタイ・モンゴル"
+    }
+  }
+}

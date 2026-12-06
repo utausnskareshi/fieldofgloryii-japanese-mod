@@ -1,0 +1,4979 @@
+{
+  "source": "Data/Text/Text1.txt",
+  "entries": {
+    "IDS_10TURNS_REMAINING_BHead0Text": {
+      "h": "9883ced55f7eb999",
+      "ja": "残り10ターン！"
+    },
+    "IDS_15TURNS_REMAINING_BHead0Text": {
+      "h": "6e145e28e7985e24",
+      "ja": "残り15ターン！"
+    },
+    "IDS_5TURNS_REMAINING_BHead0Text": {
+      "h": "ebea85e990121070",
+      "ja": "残り5ターン！"
+    },
+    "IDS_ACHIEVEMENTS_HEADING": {
+      "h": "b5b44ea669620f74",
+      "ja": "* 実績 *"
+    },
+    "IDS_ADVANCEDUI": {
+      "h": "ea93d6a262ecb87a",
+      "ja": "ツール"
+    },
+    "IDS_ADVANTAGE": {
+      "h": "dad133551e0ada47",
+      "ja": "有利"
+    },
+    "IDS_ADVANTAGE_GREAT": {
+      "h": "2dd24f7e4d3f4d42",
+      "ja": "大幅に有利"
+    },
+    "IDS_ADVANTAGE_MASSIVE": {
+      "h": "52b0c37c57571735",
+      "ja": "圧倒的に有利"
+    },
+    "IDS_ADVANTAGE_SLIGHT": {
+      "h": "55683f8a59cb7b8e",
+      "ja": "やや有利"
+    },
+    "IDS_ALARM": {
+      "h": "b1b8739b01aae7c5",
+      "ja": "閣下、敵に発見されました！"
+    },
+    "IDS_ALARMLEVEL": {
+      "h": "6e15514fe44ff5c1",
+      "ja": "警戒レベル："
+    },
+    "IDS_ALARMRAISED": {
+      "h": "e7577126aa9d4d2e",
+      "ja": "警報発令！"
+    },
+    "IDS_ALTOOL_ARMOUR": {
+      "h": "b7d80e13e1b6da46",
+      "ja": "装甲と騎乗"
+    },
+    "IDS_ALTOOL_ATTACKSKILL": {
+      "h": "ce9467000e565c97",
+      "ja": "攻撃スキル"
+    },
+    "IDS_ALTOOL_BACK": {
+      "h": "76900f1bfd16c8d4",
+      "ja": "戻る"
+    },
+    "IDS_ALTOOL_DEFENCESKILL": {
+      "h": "3ba793c6602883c9",
+      "ja": "防御スキル"
+    },
+    "IDS_ALTOOL_DISBAND": {
+      "h": "f2a9142052ab7a95",
+      "ja": "解散"
+    },
+    "IDS_ALTOOL_GOLD": {
+      "h": "6249df4367d0a2e0",
+      "ja": "金貨"
+    },
+    "IDS_ALTOOL_MISCSKILL": {
+      "h": "e13430b17b55c337",
+      "ja": "一般スキル"
+    },
+    "IDS_ALTOOL_QUESTMAP": {
+      "h": "76900f1bfd16c8d4",
+      "ja": "戻る"
+    },
+    "IDS_ALTOOL_RECRUIT": {
+      "h": "3803d5d84b49f4d8",
+      "ja": "雇用"
+    },
+    "IDS_AL_BUY_EQUIPMENT": {
+      "h": "7f2465ac7cefab27",
+      "ja": "装備"
+    },
+    "IDS_AL_BUY_EQUIPMENT_TIP": {
+      "h": "7f2465ac7cefab27",
+      "ja": "装備"
+    },
+    "IDS_AL_BUY_SQUAD": {
+      "h": "3803d5d84b49f4d8",
+      "ja": "雇用"
+    },
+    "IDS_AL_CUSTOM": {
+      "h": "c5276e27afba47df",
+      "ja": "カスタマイズ"
+    },
+    "IDS_AL_DISBAND": {
+      "h": "f2a9142052ab7a95",
+      "ja": "解散"
+    },
+    "IDS_AL_MAINVIEW": {
+      "h": "040b2cb44aac73a0",
+      "ja": "左マウスボタンを押したままマウスを動かすと、部隊を回転できます"
+    },
+    "IDS_AL_NEW_ARMY": {
+      "h": "a1922368d2072255",
+      "ja": "新規軍を開始"
+    },
+    "IDS_AL_RENAME": {
+      "h": "3064d79a295cefe4",
+      "ja": "名前変更"
+    },
+    "IDS_AL_STAT_ATTACK": {
+      "h": "4cd548f3cc29cf9c",
+      "ja": "攻撃"
+    },
+    "IDS_ARMY_UNKNOWN": {
+      "h": "05d1f8a7ed62dcce",
+      "ja": "不明な軍"
+    },
+    "IDS_ATTACK": {
+      "h": "2ae1cd406b3c6f6c",
+      "ja": "攻撃！"
+    },
+    "IDS_ATT_COVERMOD": {
+      "h": "7209245ad0d8142e",
+      "ja": "遮蔽修正："
+    },
+    "IDS_ATT_COVERMOVE": {
+      "h": "8dac743ca2f4a141",
+      "ja": "移動中"
+    },
+    "IDS_ATT_COVERNOMOVE": {
+      "h": "52269de5a28be4c2",
+      "ja": "停止中"
+    },
+    "IDS_ATT_MAXIMUMRANGE": {
+      "h": "bbc92dbc7f55f712",
+      "ja": "最大射撃射程："
+    },
+    "IDS_ATT_MORALEMOD": {
+      "h": "6bb46902ffe7e7f3",
+      "ja": "士気／混乱修正："
+    },
+    "IDS_ATT_MOVEMOD": {
+      "h": "386ea41715069225",
+      "ja": "移動修正（移動済み）："
+    },
+    "IDS_ATT_NOMOVEMOD": {
+      "h": "3a97c704667cd895",
+      "ja": "移動修正（静止）："
+    },
+    "IDS_ATT_RANGETO": {
+      "h": "d4d6cc6d6c12af8f",
+      "ja": "目標までの距離："
+    },
+    "IDS_ATT_SHOOTING_FINAL": {
+      "h": "0066c5ba9ba76c9f",
+      "ja": "損害："
+    },
+    "IDS_ATT_TILEMOVECOST": {
+      "h": "98e943dd473279a7",
+      "ja": "マスの移動コスト："
+    },
+    "IDS_ATT_TILENOMOVE": {
+      "h": "dd66d739e7f06629",
+      "ja": "通行不可"
+    },
+    "IDS_ATT_VIEWRANGE": {
+      "h": "1a2b98fa621370ca",
+      "ja": "視界範囲："
+    },
+    "IDS_AUTOSAVE": {
+      "h": "97d14ff6a64eca7d",
+      "ja": "オートセーブ"
+    },
+    "IDS_AUTOSAVE_INFO": {
+      "h": "1fd3bd2b3eb5f323",
+      "ja": "オートセーブがあります。~~ゲームがバックグラウンド中にOSによって終了される場合、戦闘中であれば進行状況の保存を試みます。これはシングルプレイのみで行われます。マルチプレイでは、ゲームを終了する前に、必ずターンをサーバーへ保存してください。その時点から、後日、あるいは別のマシンからでも、ターンを再開できます。"
+    },
+    "IDS_BACK": {
+      "h": "76900f1bfd16c8d4",
+      "ja": "戻る"
+    },
+    "IDS_BAP_MAPPIN": {
+      "h": "fcf30104da2930aa",
+      "ja": "マップピンを追加"
+    },
+    "IDS_BAP_NEXT": {
+      "h": "c0e56a2b5fb2506c",
+      "ja": "次の部隊"
+    },
+    "IDS_BAP_NEXTMOVE": {
+      "h": "19554a04a8026ee8",
+      "ja": "次の未移動部隊"
+    },
+    "IDS_BAP_RESULTS": {
+      "h": "8787d18237588076",
+      "ja": "損害"
+    },
+    "IDS_BAP_TOPDOWN": {
+      "h": "e16814e3cd95efa2",
+      "ja": "真上視点の切り替え"
+    },
+    "IDS_BATTLELOST": {
+      "h": "37e994610958bf02",
+      "ja": "閣下、これは隠しようのない~敗北です"
+    },
+    "IDS_BATTLELOST_RESIGN": {
+      "h": "bf8a7e452a664b44",
+      "ja": "あなたは降伏しました。~敗北……"
+    },
+    "IDS_BATTLEPAUSED": {
+      "h": "cb5ed3d0f6744731",
+      "ja": "戦闘一時停止中"
+    },
+    "IDS_BATTLEWON": {
+      "h": "30a49268c649a16d",
+      "ja": "閣下、これは輝かしい~勝利と言えましょう"
+    },
+    "IDS_BATTLEWON_RESIGN": {
+      "h": "4fffc13aa1f21ad4",
+      "ja": "敵は降伏しました。~勝利！"
+    },
+    "IDS_BATTLE_CONFIRM_EXIT": {
+      "h": "920f91ede8e92179",
+      "ja": "この戦闘を投了してもよろしいですか？"
+    },
+    "IDS_BETA_DOWNLOAD_INFO": {
+      "h": "b970e0ce0f7f4809",
+      "ja": "ダウンロードしたい一覧ファイルのURLを入力してください。.LSTファイルへの完全なパスである必要があります。URLは大文字と小文字が区別される場合が多いのでご注意ください。"
+    },
+    "IDS_BETA_FEEDBACK_MSG": {
+      "h": "06899cc3caff12b0",
+      "ja": "このセッションについてのご意見をご入力ください。チームが提案に応答できるよう、ベータフォーラムに自動的に投稿されます。"
+    },
+    "IDS_BONUS_CANCEL_CHECK": {
+      "h": "a8276b2a8791a819",
+      "ja": "この操作を中止してもよろしいですか？"
+    },
+    "IDS_BONUS_TURNS": {
+      "h": "d60fc4e3d9848227",
+      "ja": " ターン"
+    },
+    "IDS_BTTOOL_CHARGE": {
+      "h": "ff9f88ce353a2228",
+      "ja": "突撃"
+    },
+    "IDS_BTTOOL_FASTFORWARDS": {
+      "h": "7d603f53b4e565a2",
+      "ja": "早送りの切り替え"
+    },
+    "IDS_BTTOOL_MINIMAP": {
+      "h": "f1a9d44768edd0be",
+      "ja": "ミニマップの切り替え"
+    },
+    "IDS_BTTOOL_Pause": {
+      "h": "1a3259a037315a17",
+      "ja": "一時停止の切り替え"
+    },
+    "IDS_BTTOOL_RALLY": {
+      "h": "debfff9aeb72f58e",
+      "ja": "立て直し"
+    },
+    "IDS_BTTOOL_RETREAT": {
+      "h": "e6e5c4f19dfe34b9",
+      "ja": "撤退"
+    },
+    "IDS_BUA_INFO": {
+      "h": "e23666690c5fd857",
+      "ja": "歩兵の守備側は、側面・背面からの突撃に対する防護を得ます。"
+    },
+    "IDS_BUY": {
+      "h": "64e3cb0e4960ba69",
+      "ja": "購入"
+    },
+    "IDS_CAMERA_LOADBATTLE": {
+      "h": "8d66eb9770d9b89b",
+      "ja": "戦闘再生をロード"
+    },
+    "IDS_CAMERA_LOADSAVE": {
+      "h": "cc0607237a0e3ced",
+      "ja": "カメラ経路のロード／セーブ"
+    },
+    "IDS_CAMERA_PLAY": {
+      "h": "18203a197537c8d9",
+      "ja": "動画を録画（Shiftを併用で再生のみ）"
+    },
+    "IDS_CAMERA_QUIT": {
+      "h": "67988e66554e48d2",
+      "ja": "カメラ操作を閉じる"
+    },
+    "IDS_CAMERA_RECORDBATTLE": {
+      "h": "5d5e78cf953febec",
+      "ja": "戦闘再生を記録"
+    },
+    "IDS_CAMERA_STEP": {
+      "h": "4ff3d24f15757c8b",
+      "ja": "戦闘再生をステップ送り"
+    },
+    "IDS_CAMP_LOCKED": {
+      "h": "b7da90d4d0941be9",
+      "ja": "西部砂漠キャンペーンの最初のミッションを完了するまでロックされています。"
+    },
+    "IDS_CANCEL": {
+      "h": "19766ed6ccb2f4a3",
+      "ja": "キャンセル"
+    },
+    "IDS_CANNOT_ENTER_TILE": {
+      "h": "72561d5d6ff78dec",
+      "ja": "このマスには進入できません"
+    },
+    "IDS_CAPABILITIES": {
+      "h": "9460f16ac9b5171e",
+      "ja": "特性"
+    },
+    "IDS_CAPABILITY0": {
+      "h": "920b64c2aebdab72",
+      "ja": "特性なし"
+    },
+    "IDS_CAPABILITY1": {
+      "h": "4714a1a29c6e482f",
+      "ja": "軽砲"
+    },
+    "IDS_CAPABILITY10": {
+      "h": "bc2d874a7256affd",
+      "ja": "重兵器"
+    },
+    "IDS_CAPABILITY11": {
+      "h": "1704806a39193825",
+      "ja": "衝撃歩兵"
+    },
+    "IDS_CAPABILITY13": {
+      "h": "389a6e9c97304b79",
+      "ja": "投槍"
+    },
+    "IDS_CAPABILITY14": {
+      "h": "8a9f0a7ebeb49db2",
+      "ja": "重槍騎兵"
+    },
+    "IDS_CAPABILITY15": {
+      "h": "e528d43b37617164",
+      "ja": "槍騎兵"
+    },
+    "IDS_CAPABILITY16": {
+      "h": "a0b3feb90d1364f4",
+      "ja": "軽槍"
+    },
+    "IDS_CAPABILITY18": {
+      "h": "d8e46d5900aa5710",
+      "ja": "長槍"
+    },
+    "IDS_CAPABILITY2": {
+      "h": "7561ad325ab08d40",
+      "ja": "中砲"
+    },
+    "IDS_CAPABILITY23": {
+      "h": "892b3e48247423ea",
+      "ja": "投石"
+    },
+    "IDS_CAPABILITY25": {
+      "h": "667989ad7d20566e",
+      "ja": "剣兵"
+    },
+    "IDS_CAPABILITY3": {
+      "h": "09eeedc2f5a02cdd",
+      "ja": "重砲"
+    },
+    "IDS_CAPABILITY6": {
+      "h": "0c081f92ac10a3f4",
+      "ja": "爆弾"
+    },
+    "IDS_CAPABILITY7": {
+      "h": "a01546128a8307bd",
+      "ja": "弓"
+    },
+    "IDS_CAPABILITY9": {
+      "h": "44f05d34905904b1",
+      "ja": "弩"
+    },
+    "IDS_CARD_CONFIRM": {
+      "h": "3ab087b7a2d208f4",
+      "ja": "このカードを購入してもよろしいですか？"
+    },
+    "IDS_CARRYOVER_START": {
+      "h": "421d26a92d7a1d24",
+      "ja": "新しいキャンペーンを開始"
+    },
+    "IDS_CARRYOVER_TEXT": {
+      "h": "fe1978d08e133963",
+      "ja": "新しいキャンペーンを開始しますか、それとも進行中のゲームをロードしますか？~~引き継ぎキャンペーンは順番にプレイする必要があり、部隊は次のミッションへ持ち越せます。~~新しいキャンペーンを開始すると、ミッション完了後に進行状況が自動セーブされます。戦闘中のセーブも可能です。"
+    },
+    "IDS_CARRYOVER_TITLE": {
+      "h": "3334525c1a2ff9a1",
+      "ja": "引き継ぎキャンペーン開始"
+    },
+    "IDS_CHANGE_LANG": {
+      "h": "453ece9f1ead4439",
+      "ja": "選択した言語に切り替えるには、ゲームを再起動する必要があります。OKを選ぶとゲームを終了します。"
+    },
+    "IDS_CONFIRM_NO": {
+      "h": "1ea442a134b2a184",
+      "ja": "いいえ"
+    },
+    "IDS_CONFIRM_YES": {
+      "h": "85a39ab345d672ff",
+      "ja": "はい"
+    },
+    "IDS_CONTROL_MODE0": {
+      "h": "ac2fea48691be7f5",
+      "ja": "左右ボタンUIモード"
+    },
+    "IDS_CONTROL_MODE1": {
+      "h": "d9ba0002940d78cb",
+      "ja": "左ボタンのみUIモード"
+    },
+    "IDS_COOP_CHAT_INSTRUCTION": {
+      "h": "8a4671b096d153cc",
+      "ja": "チームメイトにメッセージを送る"
+    },
+    "IDS_COOP_CONFIRM_SURRENDER": {
+      "h": "e3590bdbc7871947",
+      "ja": "この戦闘から離脱してもよろしいですか？チームメイトはAI相手に単独で続行できます。"
+    },
+    "IDS_COOP_ELIMINATED": {
+      "h": "0c25cc1512ecca99",
+      "ja": "あなたの部隊は残っていません。チームメイトのターンのリプレイを見たい場合は、そのままターンの交換を続けられます。そうでない場合は降伏し、チームメイトがAI相手に単独でゲームを続けられるようにできます。"
+    },
+    "IDS_COOP_RESIGNED": {
+      "h": "77513cca6a6fd202",
+      "ja": "チームメイトがこのゲームから投了しました。"
+    },
+    "IDS_COVER": {
+      "h": "fa8d84566676ee2e",
+      "ja": "遮蔽"
+    },
+    "IDS_COVER_DIRECTIONAL": {
+      "h": "09254a5a0efc75e3",
+      "ja": "方向性遮蔽：最大"
+    },
+    "IDS_COVER_RATING": {
+      "h": "c8de5adf4c5c2dd8",
+      "ja": "遮蔽値："
+    },
+    "IDS_CREDITS": {
+      "h": "2a6b24ad28722034",
+      "ja": "クレジット"
+    },
+    "IDS_CREDITS1": {
+      "h": "99c4a0971dfe1033",
+      "ja": "プログラミング~~Richard Bodley Scott、Philip Veale"
+    },
+    "IDS_CREDITS127": {
+      "h": "c83842290cf5efa7",
+      "ja": "TBD - さらにクレジットが追加される可能性があります"
+    },
+    "IDS_CREDITS2": {
+      "h": "866d9d5c163d5d89",
+      "ja": "アート~~Pat Ward"
+    },
+    "IDS_CREDITS3": {
+      "h": "a38759f4554c1bf0",
+      "ja": "デザイン~~Richard Bodley Scott"
+    },
+    "IDS_CREDITS4": {
+      "h": "5f8559257e9c1d15",
+      "ja": "事業管理~~JD McNeil"
+    },
+    "IDS_CREDITS5": {
+      "h": "46512dc627acd574",
+      "ja": "マーケティング責任者 - Marco Minoli"
+    },
+    "IDS_CURRENTLYEQUIPED": {
+      "h": "696aab6278b1b232",
+      "ja": "現在のアイテム"
+    },
+    "IDS_CUSTOMDOWNLOAD": {
+      "h": "9eb0c4ca804d3953",
+      "ja": "一覧ファイルのURLを入力"
+    },
+    "IDS_CUSTOMDOWNLOAD_ERROR": {
+      "h": "b6ff0394b887d970",
+      "ja": "URLが無効です。URLに不正な文字がないか確認してください。"
+    },
+    "IDS_CUSTOMDOWNLOAD_MP": {
+      "h": "780e5a6e17e8f50a",
+      "ja": "これはマルチプレイのキャンペーンですか？"
+    },
+    "IDS_DELETE": {
+      "h": "e1e5fe2043bd3003",
+      "ja": "ファイルを削除"
+    },
+    "IDS_DELETE_CONFIRM": {
+      "h": "6def46f0ec8b47cf",
+      "ja": "これをコンピューターから削除してもよろしいですか？"
+    },
+    "IDS_DEMO_BUY_NOW": {
+      "h": "40a55f364b951c5f",
+      "ja": "製品版を入手！"
+    },
+    "IDS_DEPLOYPHASETEXT": {
+      "h": "f3049f367febb896",
+      "ja": "配置フェーズ"
+    },
+    "IDS_DIFFICULTY_INCREASE": {
+      "h": "13ca290556584c43",
+      "ja": "難易度を上げて、さらに挑戦してみませんか？"
+    },
+    "IDS_DIFFICULTY_REDUCE": {
+      "h": "048d0de693fddc0c",
+      "ja": "難易度を下げてみてはいかがですか？"
+    },
+    "IDS_DIFFMODE_NOTE": {
+      "h": "7cc1b68c8b7110db",
+      "ja": "（設定を変更するにはオプション画面へ）"
+    },
+    "IDS_DIP_EXPERIENCE": {
+      "h": "8eab0f09df013b1b",
+      "ja": "経験"
+    },
+    "IDS_DIRECTX_MISSING": {
+      "h": "0e5e8d3cdf300f25",
+      "ja": "DirectX 9.0cを確認できません。~~このアプリケーションにはDirectX 9.0c以降が必要です。~~最新のDirectXはwww.microsoft.com/directxから入手できます。"
+    },
+    "IDS_DISABLE": {
+      "h": "b7e3e4aa4257b9a1",
+      "ja": "無効にする"
+    },
+    "IDS_DISABLE_HELPER": {
+      "h": "b739dd68b88be81d",
+      "ja": "イージーモードをオフ"
+    },
+    "IDS_DISABLE_POPUP": {
+      "h": "58f7993c17d42094",
+      "ja": "今後このメッセージを表示しない。"
+    },
+    "IDS_DISADVANTAGE": {
+      "h": "09a639f6e752ea8a",
+      "ja": "不利"
+    },
+    "IDS_DISADVANTAGE_GREAT": {
+      "h": "cd87ce2b1cbcf482",
+      "ja": "大幅に不利"
+    },
+    "IDS_DISADVANTAGE_MASSIVE": {
+      "h": "3a6f41561dacb8b4",
+      "ja": "圧倒的に不利"
+    },
+    "IDS_DISADVANTAGE_SLIGHT": {
+      "h": "de3934f8a0aa1aab",
+      "ja": "やや不利"
+    },
+    "IDS_DLG_FULLSCREEN": {
+      "h": "c461dbb2bab7d8bc",
+      "ja": "フルスクリーン"
+    },
+    "IDS_DLG_SHOWBLOOD": {
+      "h": "10f95ae887a61a1d",
+      "ja": "流血表現を表示"
+    },
+    "IDS_DONE": {
+      "h": "11a6767d5674c7e4",
+      "ja": "完了"
+    },
+    "IDS_DOWNLOADING_TITLE": {
+      "h": "fed28ec68bd54091",
+      "ja": "コンテンツをダウンロード中"
+    },
+    "IDS_DOWNLOAD_ERROR": {
+      "h": "b90ed4691e000c7e",
+      "ja": "ファイルのダウンロード中にエラーが発生しました"
+    },
+    "IDS_DOWNLOAD_HELP": {
+      "h": "970783ac5c91d883",
+      "ja": "自分だけのコンテンツを作ってみませんか？ 作品を世界に公開しませんか？ それならフォーラムをご覧ください！~~フォーラムには必要な情報がすべてそろっています。ミッション作成のコツから、他の人に遊んでもらえるようコンテンツを公開する方法まで載っています。~~これらのようにゲーム内で利用できるようにしたい場合は、開発チームの誰かにお知らせください。内容を確認し、審査に通れば、ここから入手できるようにホストします！"
+    },
+    "IDS_DOWNLOAD_LIST_PLAYER": {
+      "h": "dfd60b9aa5ca29f4",
+      "ja": "作成者"
+    },
+    "IDS_DOWNLOAD_LIST_SCENARIO": {
+      "h": "2fcb5d374697f5ff",
+      "ja": "シナリオ"
+    },
+    "IDS_DOWNLOAD_LIST_TYPE": {
+      "h": "baaddf70fb5d432b",
+      "ja": "種類"
+    },
+    "IDS_DOWNLOAD_STARTING": {
+      "h": "49b69e05fd5e8636",
+      "ja": "ダウンロードを開始しています..."
+    },
+    "IDS_DOWNLOAD_SUCCESS": {
+      "h": "9334df312aa32815",
+      "ja": "ダウンロードが完了しました"
+    },
+    "IDS_DOWNLOAD_TITLE": {
+      "h": "15b4582e2f585cea",
+      "ja": "ユーザーコンテンツのダウンロード"
+    },
+    "IDS_DOWNLOAD_TYPE0": {
+      "h": "441358b1b7a322d6",
+      "ja": "シングルプレイ"
+    },
+    "IDS_DOWNLOAD_TYPE1": {
+      "h": "563370a7b0ef8fea",
+      "ja": "マルチプレイ"
+    },
+    "IDS_DOWNLOAD_UNPACK_ERROR": {
+      "h": "2d7cc42562116ad4",
+      "ja": "キャンペーンの展開中にエラーが発生しました。"
+    },
+    "IDS_DPTOOL_FIGHT": {
+      "h": "aeb087b59a30966b",
+      "ja": "ターン終了"
+    },
+    "IDS_EDITOR": {
+      "h": "936a161c39314b05",
+      "ja": "エディター"
+    },
+    "IDS_EDITOR_FIRST_CAMP": {
+      "h": "3a28169b08323832",
+      "ja": "シナリオを配置する最初のキャンペーンを作成する必要があります。新しいキャンペーンは、エディターのファイルメニューからいつでも作成できます。"
+    },
+    "IDS_EDITOR_UNITS": {
+      "h": "9fb6669a77ea48bb",
+      "ja": "部隊"
+    },
+    "IDS_ED_COPY_CAMPAIGN": {
+      "h": "450f174bb2cbd7d3",
+      "ja": "コピー元："
+    },
+    "IDS_ED_COPY_NONE": {
+      "h": "a06007ebed5c3105",
+      "ja": "<なし>"
+    },
+    "IDS_ED_EXISTING_SCENARIO": {
+      "h": "8ac636b198e7e546",
+      "ja": "<既存のシナリオから開始>"
+    },
+    "IDS_ED_NEW_SCENARIO": {
+      "h": "3799b4f5883dc8ea",
+      "ja": "<新規シナリオ>"
+    },
+    "IDS_ELAN": {
+      "h": "8f66a253c5edd28c",
+      "ja": "戦意"
+    },
+    "IDS_ENDTURN": {
+      "h": "0ebd6459d6ad6802",
+      "ja": "ターン報告"
+    },
+    "IDS_ENDTURN_BP0TEXT": {
+      "h": "7eb024c4e8ef1c9a",
+      "ja": "ターン終了報告"
+    },
+    "IDS_END_CAMPAIGN_MSG": {
+      "h": "08eb110bf6509b18",
+      "ja": "勝利！~~今回は勝利を収めましたが、ほかの戦いが待っています……"
+    },
+    "IDS_ENEMY_TERRITORY": {
+      "h": "31c7136a64d6bf3d",
+      "ja": "敵~最前線"
+    },
+    "IDS_EQUAL_TERMS": {
+      "h": "1b7a73c9d9bd4886",
+      "ja": "ほぼ互角"
+    },
+    "IDS_ERROR_TITLE": {
+      "h": "54a0e8c17ebb21a1",
+      "ja": "エラー"
+    },
+    "IDS_EXITGAME_CONFIRM": {
+      "h": "2a8b34cc92be9fd3",
+      "ja": "ゲームを終了してもよろしいですか？"
+    },
+    "IDS_EXP_PACK_2": {
+      "h": "91f53f1b0d4859fe",
+      "ja": "新拡張パック、近日登場！"
+    },
+    "IDS_FAILED": {
+      "h": "031a8f0f659df890",
+      "ja": "失敗"
+    },
+    "IDS_FAILED_GAME_LOAD": {
+      "h": "1c183dbda4b6135c",
+      "ja": "ファイルのロードに失敗しました。~~キャンペーンがまだインストールされているか確認してください。"
+    },
+    "IDS_FALLBACK": {
+      "h": "2ef7529c4df1bcb1",
+      "ja": "後退"
+    },
+    "IDS_FONT_BATTLETEXTFONT": {
+      "h": "b6c3217b494a804a",
+      "ja": "戦闘テキストフォント"
+    },
+    "IDS_FONT_BRIEFINGFONT": {
+      "h": "843f2a1420f8723d",
+      "ja": "ブリーフィングフォント"
+    },
+    "IDS_FONT_BRIEFINGFONTF": {
+      "h": "e99b686f9090e4c6",
+      "ja": "ブリーフィングフォント（大）"
+    },
+    "IDS_FONT_DEFAULT": {
+      "h": "6ebb6fe7079cbb14",
+      "ja": "標準フォント"
+    },
+    "IDS_FONT_PASSWORDFONT": {
+      "h": "31d9a4e242b4f2ec",
+      "ja": "パスワードフォント"
+    },
+    "IDS_FONT_SMALLFONT": {
+      "h": "13dfc30c6584d7bf",
+      "ja": "小フォント"
+    },
+    "IDS_FONT_SMALLTOOLTIPFONT": {
+      "h": "e72e0c2cf335d380",
+      "ja": "小ツールチップフォント"
+    },
+    "IDS_FONT_SMOOTHFONT": {
+      "h": "29b602f118282908",
+      "ja": "スムーズフォント"
+    },
+    "IDS_FONT_SMOOTHFONTF": {
+      "h": "19e39682f687538c",
+      "ja": "スムーズフォント（大）"
+    },
+    "IDS_FONT_SQUADNAMEFONT": {
+      "h": "5542c01e92857668",
+      "ja": "部隊名フォント"
+    },
+    "IDS_FONT_SQUADSTATFONT": {
+      "h": "e9beaeed7c0c2d96",
+      "ja": "部隊ステータスフォント"
+    },
+    "IDS_FONT_TINYFONT": {
+      "h": "56eb79c68397ccf3",
+      "ja": "極小フォント"
+    },
+    "IDS_FONT_TOOLTIPFONT": {
+      "h": "44990ffd8e6621e9",
+      "ja": "ツールチップフォント"
+    },
+    "IDS_FONT_UIFONT": {
+      "h": "cd34bcf7b9644ee6",
+      "ja": "UIフォント"
+    },
+    "IDS_FONT_UIFONTF": {
+      "h": "e9b13186958c5259",
+      "ja": "UIフォント（大）"
+    },
+    "IDS_FONT_UNITFONT": {
+      "h": "c0be5c82a069358a",
+      "ja": "部隊フォント"
+    },
+    "IDS_FORCE_CHOOSE": {
+      "h": "a1531d2f0d67198c",
+      "ja": "兵力選択"
+    },
+    "IDS_FORCE_EXIT_CONFIRM": {
+      "h": "c13916a7f45cb3e3",
+      "ja": "購入可能な部隊がまだ残っています。本当に戦闘を開始しますか？~~キャンセルを押すと兵力選択を続けます。"
+    },
+    "IDS_FORCE_SELECT_UNIT": {
+      "h": "a64477e495417377",
+      "ja": "左クリックで部隊を追加、右クリックで部隊を削除"
+    },
+    "IDS_FORUM_LINK": {
+      "h": "ff1fef3bf2da8ec6",
+      "ja": "ゲームフォーラム"
+    },
+    "IDS_GAME": {
+      "h": "5c412a262086b970",
+      "ja": "ゲーム"
+    },
+    "IDS_GAMESPEED": {
+      "h": "08e7f4a9fcf6fe26",
+      "ja": "ゲーム速度"
+    },
+    "IDS_GINVITE_INTRO_0_BP0TEXT": {
+      "h": "bdf1becce8d0f718",
+      "ja": "あなたの兵力は二つの集団に分かれています。敵は北から接近しています。VPの旗を占領すれば勝利です。戦闘中、双方に増援が到着します。"
+    },
+    "IDS_GOTOFORUM": {
+      "h": "73b30f0dbf081ff6",
+      "ja": "ゲームを終了してゲームフォーラムへ移動"
+    },
+    "IDS_HEAD0_BHEAD0TEXT": {
+      "h": "ee42e922e8e80613",
+      "ja": "見出しタイトル"
+    },
+    "IDS_HEAD0_BHEAD1TEXT": {
+      "h": "f17f436808082624",
+      "ja": "見出しテキスト！"
+    },
+    "IDS_HELP_BATTLE_DEBUG": {
+      "h": "f38eafac49f1da29",
+      "ja": "F1 戦闘ヘルプを表示~F2 スクリーンショットを保存~F2＋CTRL 常時録画（ビデオ）の切り替え~F3 現在の部隊スクリプトをデバッグ~F4 AIスクリプトをデバッグ~F5 シナリオスクリプトをデバッグ~F6 スクリプトログウィンドウの切り替え~F7 全部隊表示のオン／オフ~SHIFT＋F7 AI追加情報モード~V プレイヤーとAIの視線表示の切り替え~M ムービーモード~Shift＋3 低視点~Shift＋4 真上視点~J ミニマップの切り替え"
+    },
+    "IDS_HELP_SHORTCUTS": {
+      "h": "00c4647d36b724ee",
+      "ja": "ESC - ロード／セーブとオプションを表示~WASD - マップをスクロール（テンキー8/4/6/2も可）~QE - 視点を回転（テンキー7/9、または左右キーも可）~上下 - ズームアウト／イン~J - ミニマップ表示を切り替え~M - 真上視点の切り替え~F1 - ヘルプを表示~F2 - スクリーンショットを撮影~Shift-3 - 低いカメラ角度"
+    },
+    "IDS_HELP_SHORTCUTS_DEBUG": {
+      "h": "3c3042d8a59ae3e1",
+      "ja": "Shift - タイル上のオブジェクトを一覧表示~U - UIを隠す~V - プレイヤーとAIの視線表示を切り替え~F2+CTRL - 常時録画（ビデオ）の切り替え~SHIFT+F7 - AI追加情報モード~Shift-Tab - タイルごとのデバッグ情報を順に切り替え"
+    },
+    "IDS_HELP_SHORTCUTS_EDITOR0": {
+      "h": "4cbf765b57b8defc",
+      "ja": "G - グリッド切り替え~H - 戦場の霧切り替え~Y - 選択モードに入る（クリックで角を指定）~Ctrl-C - コピー（Ctrl-Shift-Cでコピー／ペーストウィンドウを開く）~Ctrl-V - 貼り付け開始（Ctrl-Shift-Vでキャンセル）~Ctrl-S - 保存"
+    },
+    "IDS_HELP_SHORTCUTS_EDITOR1": {
+      "h": "fac963e51671a309",
+      "ja": "~~タイルモード~~R - 現在のタイルを90度回転~Delete - ポインター下の最上位オーバーレイタイルを削除（Macでは Back キー）~Ctrl-クリック - 丘を隆起~Shift-Ctrl-クリック - 丘を低くする（Ctrl-右クリックも可）"
+    },
+    "IDS_HELP_SHORTCUTS_EDITOR2": {
+      "h": "439205f0f8470cc8",
+      "ja": "~~オブジェクトモード~~O - 現在のオブジェクトのダメージ表示の切り替え~R - 現在のオブジェクトを90度回転~L - 端のオブジェクトの回転ロックの切り替え~PgUp/PgDn - 現在のオブジェクトを回転（［と］も可）。Shiftを押すとゆっくり回転~Home/End - 現在のオブジェクトのサイズを変更（＜と＞も可）。Shiftを押すとゆっくり変更~Insert - 現在のオブジェクトの拡大率をリセット（Pも可）~Delete - ポインター下のすべてのオブジェクトを削除（MacではBackキー）~Shift＋ドラッグ - タイル上のすべてのオブジェクトを移動~Ctrl（押し続ける）- 現在のオブジェクトの配置制限を無視"
+    },
+    "IDS_HELP_SHORTCUTS_EDITOR3": {
+      "h": "c5f576740b386769",
+      "ja": "~~ユニットモード~~R - ポインター下の部隊を90度回転~F - ポインター下の部隊の固定配置の切り替え~C - ポインター下の部隊の持ち越しの切り替え~1 - ポインター下の部隊を1列目に設定~2 - ポインター下の部隊を2列目に設定~3 - ポインター下の部隊を3列目に設定~Delete＋クリック - ポインター下の部隊を削除（MacではBackキー）~Shift＋ドラッグ - ポインター下の部隊を移動"
+    },
+    "IDS_HELP_SHORTCUTS_GAME": {
+      "h": "9827c4daaa84976c",
+      "ja": "TAB - 次の未移動部隊~N - 次の部隊~space - 部隊の選択解除~ENTER/RETURN - ターン終了~R/F - ズームイン／アウト~K - 結果（Insertまたはテンキーの0も可）~1 - 現在の部隊の視線を表示~Ctrl-クリック - 部隊の詳細情報を表示"
+    },
+    "IDS_HELP_SHORTCUTS_GAME_DEBUG": {
+      "h": "ec62fdfdb707a04c",
+      "ja": "F3 - 現在の部隊のスクリプトをデバッグ~F4 - AIスクリプトをデバッグ~F5 - シナリオスクリプトをデバッグ~F6 - スクリプトログウィンドウの切り替え~F7 - 全部隊の表示のオン／オフ~7 - VizQ情報をerror.logに書き出し~Ctrl-E - エディター操作の切り替え"
+    },
+    "IDS_HISTORICAL": {
+      "h": "7be303f8f3cb5566",
+      "ja": "史実"
+    },
+    "IDS_HOLD": {
+      "h": "25732ebadd649474",
+      "ja": "保持するVP："
+    },
+    "IDS_HOLD_FORENEMY": {
+      "h": "4d3c9e554a7e96b2",
+      "ja": "敗北を避けるために敵が守るべきVP："
+    },
+    "IDS_HOLD_FORME": {
+      "h": "82f24eaf4618716f",
+      "ja": "敗北を避けるために保持すべきVP："
+    },
+    "IDS_HOTSEAT_WARNING": {
+      "h": "4fb099812381aad5",
+      "ja": "自分の挑戦を選択しています。自分のゲームを受諾すると、1台の端末で両陣営をプレイできる「ホットシート」ゲームを作成できます。"
+    },
+    "IDS_INVHELP_1_BP0TEXT": {
+      "h": "3011871b73089d28",
+      "ja": "装甲部隊は通常、遮蔽の中を見通せません。歩兵で装甲部隊を護衛し、待ち伏せされないようにしてください。"
+    },
+    "IDS_INVHELP_2_BP0TEXT": {
+      "h": "4af18a6808c9708c",
+      "ja": "狩猟ではなく高速で移動する部隊は発見されやすくなります。また、高速移動後に射撃すると命中精度が低下します。"
+    },
+    "IDS_INVHELP_3_BP0TEXT": {
+      "h": "dff38e2e6af7d318",
+      "ja": "命令のツールチップには、命中率や射撃の効果など役立つ情報が表示されることがよくあります。~~オプション→詳細オプションメニューで詳細ツールチップを有効にすると、これらの計算に使われる数値をすべて確認できます。"
+    },
+    "IDS_INVHELP_4_BP0TEXT": {
+      "h": "319b4b117d069038",
+      "ja": "部隊が敵を倒すと、移動速度の向上、追加射撃、狙撃などの新能力といった、さまざまな古参兵の強化を得られます。部下を大切にしましょう！"
+    },
+    "IDS_INVITE_BONUS_BP0TEXT": {
+      "h": "d6ef9bd8e484b4ad",
+      "ja": "ボーナス能力を活用しましょう。画面左下のボタンです。"
+    },
+    "IDS_INVITE_INFO": {
+      "h": "a88f48dd36288ff4",
+      "ja": "友達を無料プレイに招待しましょう！~~マルチプレイで対戦するための招待を友達に作成できます。友達はデモ版をダウンロードするだけで遊べます。アカウントを作成して招待を承諾すると、デモ版で招待された対戦を確認してプレイできます。~~招待ミッションは、招待された側が有利になるよう、また役立つプレイのヒントを得られるように作られています。初めての一手を指す友達に、あなた自身のヒントも送って手助けしてみませんか？~~友達を招待するには、ゲーム内の招待ボタンからリンクされたウェブページを使って、友達に送る専用リンクを生成します。友達はそのリンクから挑戦を受け、必要ならデモ版をダウンロードします。その後、通常のマルチプレイ戦と同じように、新しく作られたマルチプレイ対戦が双方のマイゲームに表示されます。"
+    },
+    "IDS_INVITE_REINF_BP0TEXT": {
+      "h": "4715d9687f3f2131",
+      "ja": "戦闘を助ける増援が到着しました！"
+    },
+    "IDS_KILLED": {
+      "h": "b3ce8f082c5333a5",
+      "ja": "戦死"
+    },
+    "IDS_KILLS": {
+      "h": "0bc877a148be44cb",
+      "ja": " 撃破"
+    },
+    "IDS_LANGUAGE": {
+      "h": "a4fe65264ef7dbb3",
+      "ja": "言語"
+    },
+    "IDS_LANG_ENG": {
+      "h": "ba118bf7fc9c1aed",
+      "ja": "英語",
+      "ctx": true
+    },
+    "IDS_LANG_FRE": {
+      "h": "7458199fe97a1840",
+      "ja": "フランス語",
+      "ctx": true
+    },
+    "IDS_LANG_GER": {
+      "h": "a659b60d246dce8d",
+      "ja": "ドイツ語",
+      "ctx": true
+    },
+    "IDS_LANG_ITA": {
+      "h": "fe1d9c7db3762da6",
+      "ja": "イタリア語",
+      "ctx": true
+    },
+    "IDS_LANG_RUS": {
+      "h": "5bcc40adf6e0a2a9",
+      "ja": "ロシア語",
+      "ctx": true
+    },
+    "IDS_LANG_SPA": {
+      "h": "3411059cb8e0660e",
+      "ja": "スペイン語",
+      "ctx": true
+    },
+    "IDS_LAUNCHER_CANCEL": {
+      "h": "19766ed6ccb2f4a3",
+      "ja": "キャンセル"
+    },
+    "IDS_LAUNCHER_CHECKING": {
+      "h": "3bbfc1bb9d7ad7dd",
+      "ja": "更新を確認中"
+    },
+    "IDS_LAUNCHER_CUSTOM": {
+      "h": "edcfa0ea0895e854",
+      "ja": "拡張をアンロック"
+    },
+    "IDS_LAUNCHER_ENABLESOUND": {
+      "h": "04c73e2411c43252",
+      "ja": "サウンドを有効化"
+    },
+    "IDS_LAUNCHER_FULLSCREEN": {
+      "h": "c461dbb2bab7d8bc",
+      "ja": "フルスクリーン"
+    },
+    "IDS_LAUNCHER_REGISTER": {
+      "h": "bb7234ec12451361",
+      "ja": "登録"
+    },
+    "IDS_LAUNCHER_SHA0": {
+      "h": "fcc8647965cd079c",
+      "ja": "影なし"
+    },
+    "IDS_LAUNCHER_SHA1": {
+      "h": "7d8ed8a58ec4d154",
+      "ja": "低品質の影"
+    },
+    "IDS_LAUNCHER_SHA2": {
+      "h": "631ab9fefa924dc6",
+      "ja": "高品質の影"
+    },
+    "IDS_LEVEL": {
+      "h": "1709305c9fa966d1",
+      "ja": "レベル"
+    },
+    "IDS_LIGHTING_DEFAULT": {
+      "h": "92d48c9ecd895a7b",
+      "ja": "標準ライティング"
+    },
+    "IDS_LIGHTING_DEFAULT_NIGHT": {
+      "h": "2a39a12f98c83c52",
+      "ja": "標準夜間ライティング"
+    },
+    "IDS_LIGHTING_DEFAULT_TWILIGHT": {
+      "h": "c8efab34ab2601ea",
+      "ja": "標準薄暮ライティング"
+    },
+    "IDS_LIMBERED": {
+      "h": "e7f7213b2346953e",
+      "ja": "（移動隊形）"
+    },
+    "IDS_LOAD": {
+      "h": "8a6bdb6b18da586f",
+      "ja": "ロード"
+    },
+    "IDS_LOADSAVE": {
+      "h": "7e51bf7fa1536b0a",
+      "ja": "ロード／セーブ"
+    },
+    "IDS_LOAD_BETA": {
+      "h": "26271033cacf95a1",
+      "ja": "~ビルド"
+    },
+    "IDS_LOAD_GAME": {
+      "h": "d84df98c11dfc4bb",
+      "ja": "保存済みのシングルプレイゲームをロード"
+    },
+    "IDS_LOBBY_ISSUE_INSTRUCTION": {
+      "h": "5651443fd6311f96",
+      "ja": "現在発行中の挑戦"
+    },
+    "IDS_LOBBY_MYGAMES_INSTRUCTION": {
+      "h": "2ab52acc99ee65c8",
+      "ja": "現在進行中のゲーム"
+    },
+    "IDS_LOCKED_EXP_DOWNLOAD": {
+      "h": "d788b69b7e218b3c",
+      "ja": "OKを選ぶとオンラインに接続し、必要なパックをインストールします。"
+    },
+    "IDS_LOGIN_ERROR-3": {
+      "h": "8e94a53e23100d4e",
+      "ja": "サーバーからの応答が破損しているか無効です。"
+    },
+    "IDS_LOGIN_ERROR1": {
+      "h": "e506efeb0d085bb0",
+      "ja": "無効なパラメーターが渡されました。"
+    },
+    "IDS_LOGIN_ERROR10": {
+      "h": "a98d878df8c1d283",
+      "ja": "シリアル番号に対するログイン名またはパスワードが誤っています。認証に失敗しました。"
+    },
+    "IDS_LOGIN_ERROR11": {
+      "h": "73459456a0897b6b",
+      "ja": "ユーザーは1つ以上のシリアルを持っています。"
+    },
+    "IDS_LOGIN_ERROR12": {
+      "h": "e8d11e6808510050",
+      "ja": "メールアドレスはすでにデータベースに存在します。"
+    },
+    "IDS_LOGIN_ERROR13": {
+      "h": "008d4b9f05282cc9",
+      "ja": "メールアドレスが正しくありません。"
+    },
+    "IDS_LOGIN_ERROR14": {
+      "h": "08676a0b3b5d579d",
+      "ja": "パスワードが短すぎます（4文字より長く16文字未満にしてください）。"
+    },
+    "IDS_LOGIN_ERROR15": {
+      "h": "27c2ccd962c2b8dc",
+      "ja": "不明なエラー"
+    },
+    "IDS_LOGIN_ERROR2": {
+      "h": "5ba0f21efb9fe4bd",
+      "ja": "シリアル番号はブラックリストに登録されています。"
+    },
+    "IDS_LOGIN_ERROR20": {
+      "h": "e15c4991d2b53508",
+      "ja": "ゲームフォルダーが未定義です。"
+    },
+    "IDS_LOGIN_ERROR21": {
+      "h": "33be709234117ecf",
+      "ja": "ゲームフォルダーが存在しません。"
+    },
+    "IDS_LOGIN_ERROR22": {
+      "h": "b0547f814ff974d4",
+      "ja": "このゲームはシリアル交換が有効ではありません。"
+    },
+    "IDS_LOGIN_ERROR23": {
+      "h": "49b40c59c2835bf2",
+      "ja": "ターンが正しくありません。"
+    },
+    "IDS_LOGIN_ERROR24": {
+      "h": "1519a22ad08f13bf",
+      "ja": "IPアドレスが10分間ロックされています。"
+    },
+    "IDS_LOGIN_ERROR25": {
+      "h": "8e0ccf62b8e5cc05",
+      "ja": "発行した挑戦が多すぎます。"
+    },
+    "IDS_LOGIN_ERROR26": {
+      "h": "5d73fb54e12f7a41",
+      "ja": "本日受諾した挑戦が多すぎます。"
+    },
+    "IDS_LOGIN_ERROR27": {
+      "h": "0340884384bcb604",
+      "ja": "進行中のゲームまたは挑戦の合計が多すぎます。"
+    },
+    "IDS_LOGIN_ERROR28": {
+      "h": "c359f9c3bc4b309d",
+      "ja": "ゲームはすでに受諾されています。"
+    },
+    "IDS_LOGIN_ERROR29": {
+      "h": "224e2081a30f7778",
+      "ja": "あなたはこのゲームに参加していません。"
+    },
+    "IDS_LOGIN_ERROR3": {
+      "h": "d2508c2cd6cc5431",
+      "ja": "シリアル番号が存在しません。"
+    },
+    "IDS_LOGIN_ERROR30": {
+      "h": "07649e0c32f145f8",
+      "ja": "ゲームはすでに終了しています。"
+    },
+    "IDS_LOGIN_ERROR31": {
+      "h": "e2f67c23d2c1cb1e",
+      "ja": "過去7日以内に更新されているため、このゲームを請求できません。"
+    },
+    "IDS_LOGIN_ERROR32": {
+      "h": "621381acfe847376",
+      "ja": "ゲームはまだ終了していません。"
+    },
+    "IDS_LOGIN_ERROR33": {
+      "h": "b4773a957eba51ca",
+      "ja": "メールを送信できませんでした。"
+    },
+    "IDS_LOGIN_ERROR34": {
+      "h": "ad452386fb2a549a",
+      "ja": "挑戦のパスワードが無効です。"
+    },
+    "IDS_LOGIN_ERROR35": {
+      "h": "79d1812e6c54b264",
+      "ja": "パスワードが長すぎます（4文字より長く16文字未満にしてください）。"
+    },
+    "IDS_LOGIN_ERROR36": {
+      "h": "aebafbf1d5125a10",
+      "ja": "ファイルサイズがクライアントからサーバーに送信された値と異なります。"
+    },
+    "IDS_LOGIN_ERROR37": {
+      "h": "5750bc081abab519",
+      "ja": "クッキーが破損しています。ログアウトしてから再度ログインしてください。"
+    },
+    "IDS_LOGIN_ERROR38": {
+      "h": "e3ed3dc127985fd8",
+      "ja": "サーバーがファイルの書き込みに失敗しました。"
+    },
+    "IDS_LOGIN_ERROR39": {
+      "h": "5e6eeafaeda3150d",
+      "ja": "ファイルが大きすぎます。開発者がセーブデータのファイルサイズを小さくする必要があります。"
+    },
+    "IDS_LOGIN_ERROR4": {
+      "h": "cf8aa05a9ffd35e5",
+      "ja": "シリアル番号は登録済みです"
+    },
+    "IDS_LOGIN_ERROR40": {
+      "h": "ac6f2d7c1cc534cd",
+      "ja": "個人領域に、このデータをアップロードするための空き容量が足りません。"
+    },
+    "IDS_LOGIN_ERROR41": {
+      "h": "8334bdff1f18bef5",
+      "ja": "アップロードに失敗しました - CRCチェックでデータを検証できませんでした。再試行してください。"
+    },
+    "IDS_LOGIN_ERROR42": {
+      "h": "90cf0082f2f4906d",
+      "ja": "サーバーの書き込みに失敗しました - CRCチェックでデータを検証できませんでした。再試行してください。"
+    },
+    "IDS_LOGIN_ERROR43": {
+      "h": "e3ed3dc127985fd8",
+      "ja": "サーバーがファイルの書き込みに失敗しました。"
+    },
+    "IDS_LOGIN_ERROR44": {
+      "h": "90cf0082f2f4906d",
+      "ja": "サーバーの書き込みに失敗しました - CRCチェックでデータを検証できませんでした。再試行してください。"
+    },
+    "IDS_LOGIN_ERROR45": {
+      "h": "b909e75739b5088e",
+      "ja": "これは、あなたがアクセス権を持つ非公開メッセージです。"
+    },
+    "IDS_LOGIN_ERROR46": {
+      "h": "68651613af03b370",
+      "ja": "認証クッキーがありません。再試行してください。"
+    },
+    "IDS_LOGIN_ERROR47": {
+      "h": "76048e784afc7138",
+      "ja": "カスタムパラメーターが多すぎます。"
+    },
+    "IDS_LOGIN_ERROR48": {
+      "h": "9a99749ab266a424",
+      "ja": "JSON配列の要素にエラーがあります。配列の最初のキー要素は数値です。"
+    },
+    "IDS_LOGIN_ERROR49": {
+      "h": "828c180296fe44d2",
+      "ja": "このゲームはすでに満員です。"
+    },
+    "IDS_LOGIN_ERROR5": {
+      "h": "3d4269318c304fd8",
+      "ja": "シリアル番号は登録されていません"
+    },
+    "IDS_LOGIN_ERROR50": {
+      "h": "7b80dd86cd000f3c",
+      "ja": "陣営番号が正しくありません。［無効なエラーコード］"
+    },
+    "IDS_LOGIN_ERROR51": {
+      "h": "dd665f58593a21e1",
+      "ja": "インスタンスはロックされています。"
+    },
+    "IDS_LOGIN_ERROR6": {
+      "h": "0ddedf905779bc0b",
+      "ja": "認証に失敗しました。"
+    },
+    "IDS_LOGIN_ERROR7": {
+      "h": "4502abf00770a23e",
+      "ja": "ログイン名はすでに存在します。"
+    },
+    "IDS_LOGIN_ERROR8": {
+      "h": "0ddedf905779bc0b",
+      "ja": "認証に失敗しました。"
+    },
+    "IDS_LOGIN_ERROR9": {
+      "h": "b63e9f53b23a8800",
+      "ja": "ログインは有効化されていません。"
+    },
+    "IDS_LOSSES": {
+      "h": "9055290e8a430203",
+      "ja": " 損失"
+    },
+    "IDS_LTIP0": {
+      "h": "ba1dbeb95f49595f",
+      "ja": "ヒント：側面・背面からの攻撃は非常に危険です。部隊が無防備にならないようにしましょう。"
+    },
+    "IDS_LTIP1": {
+      "h": "2c2fbca31db38173",
+      "ja": "ヒント：歩兵は建物や森などの地形に隠れることができます。近くの敵か、自分が射撃したときにしか発見されません。"
+    },
+    "IDS_LTIP11": {
+      "h": "0d04602f5d2c704d",
+      "ja": "ヒント：軽装部隊は敵の突撃を回避できますが、特に突撃側が近くから動き出した場合は捕まることがあります。"
+    },
+    "IDS_LTIP12": {
+      "h": "b4ffe10a7960e682",
+      "ja": "ヒント：SlitherineのPBEMサーバーを使えば、世界中のどの時間帯のどんな相手ともマルチプレイができます。あまりに簡単で、試すまで信じられないほどです！"
+    },
+    "IDS_LTIP13": {
+      "h": "472a80fe819db482",
+      "ja": "ヒント：一部の地形は部隊、特に騎乗部隊や密集歩兵を混乱させます。混乱がひどいほど、部隊の戦闘力に大きく影響します。"
+    },
+    "IDS_LTIP16": {
+      "h": "927310c681a11afa",
+      "ja": "ヒント：障害物や築城の背後にいる部隊は、攻撃してくる敵に対してさまざまな有利を得ます。自分が突撃するとそれを失います。"
+    },
+    "IDS_LTIP17": {
+      "h": "1f2d07d2f8b4fae0",
+      "ja": "ヒント：混乱を生む地形にいる敵を攻撃する部隊は、自分もその地形にいるかのように混乱します。"
+    },
+    "IDS_LTIP18": {
+      "h": "d95cf22f96a22c2a",
+      "ja": "ヒント：混乱を生む地形にいる部隊に攻撃された開けた地形の部隊は、地形による混乱を受けません。"
+    },
+    "IDS_LTIP19": {
+      "h": "9aa52f3c4c19342a",
+      "ja": "ヒント：障害物（築城を除く）の背後にいる部隊は、移動または旋回すると、その障害物による遮蔽を失います。"
+    },
+    "IDS_LTIP2": {
+      "h": "0405484d43a12e99",
+      "ja": "ヒント：部隊は静止しているときのほうが射撃が上手です。移動や旋回をすると射撃の効果が下がります。"
+    },
+    "IDS_LTIP20": {
+      "h": "e0c8294443d4c8f4",
+      "ja": "ヒント：動揺または崩壊寸前の部隊は戦闘力が落ちます。崩壊寸前の部隊は、ほかに何か不利なことが起きたり突撃されたりすると敗走しやすくなります。"
+    },
+    "IDS_LTIP21": {
+      "h": "c534187557a9ed5f",
+      "ja": "ヒント：崩壊寸前の部隊は突撃できず、遠くまで移動できません。"
+    },
+    "IDS_LTIP22": {
+      "h": "a506e16d36545692",
+      "ja": "ヒント：追撃中の部隊には、追撃をやめるまで命令を出せません。"
+    },
+    "IDS_LTIP23": {
+      "h": "2cdd3091c6375ff8",
+      "ja": "ヒント：戦闘によっては、事前に部隊を配置できます。地形をうまく利用できる位置に部隊を置きましょう。"
+    },
+    "IDS_LTIP24": {
+      "h": "b9c373f6f421669f",
+      "ja": "ヒント：1ターンに受ける射撃ダメージが大きいほど、部隊は結束を失いやすくなります。"
+    },
+    "IDS_LTIP25": {
+      "h": "5c9fc7077f8289ad",
+      "ja": "ヒント：敗走中の部隊には命令を出せません。"
+    },
+    "IDS_LTIP28": {
+      "h": "bab143a1d7b9c2ab",
+      "ja": "ヒント：白兵戦に入った部隊は、どちらかが敗走または離脱するまで、各白兵戦フェーズで戦い続けます。"
+    },
+    "IDS_LTIP29": {
+      "h": "516c0ea3bb39bfb5",
+      "ja": "ヒント：敵の個々の部隊に射撃を集中させるのが、士気を崩す最良の方法です。"
+    },
+    "IDS_LTIP4": {
+      "h": "1aeca867669122ae",
+      "ja": "ヒント：遮蔽内の部隊は、特に静止しているとき、射撃によるダメージが減少します。"
+    },
+    "IDS_LTIP5": {
+      "h": "4c46bccd013562e0",
+      "ja": "ヒント：複数の敵部隊と白兵戦をしている部隊は、それぞれに対する戦闘力が落ちます。"
+    },
+    "IDS_LTIP6": {
+      "h": "a2fe166ee239bfbe",
+      "ja": "ヒント：1つの敵部隊に複数の部隊で白兵戦を挑むと、撃破できる可能性が高まります。"
+    },
+    "IDS_LTIP7": {
+      "h": "0c31e90271ee0981",
+      "ja": "ヒント：白兵戦では、敵より高い地形にいる部隊が有利です。"
+    },
+    "IDS_LTIP8": {
+      "h": "3f40a5446c682acd",
+      "ja": "ヒント：高品質の部隊ほど戦闘力が高く、粘り強くなります。"
+    },
+    "IDS_LTIP9": {
+      "h": "e4041fbadb3d07d9",
+      "ja": "ヒント：戦場の外へ追撃または回避した部隊は、後で戻ることがあります。敗走兵は戻りません。"
+    },
+    "IDS_Lobby_list_date": {
+      "h": "bc837485ac4b17e0",
+      "ja": "更新日時"
+    },
+    "IDS_Lobby_list_player": {
+      "h": "64aee8c6cbd026d9",
+      "ja": "プレイヤー"
+    },
+    "IDS_Lobby_list_scenario": {
+      "h": "2fcb5d374697f5ff",
+      "ja": "シナリオ"
+    },
+    "IDS_MAINMENUQUIT": {
+      "h": "448ac4493d7221b2",
+      "ja": "ゲーム~終了"
+    },
+    "IDS_MAPPIN_ADD": {
+      "h": "eeabddb6365509c6",
+      "ja": "ピンを追加"
+    },
+    "IDS_MAPPIN_EDIT": {
+      "h": "c1c1009d3f37ec05",
+      "ja": "更新"
+    },
+    "IDS_MAPPIN_FULL": {
+      "h": "bf6700578d4801f7",
+      "ja": "マップピンはすべて使用中です。既存のピンを選択して編集または削除してください。"
+    },
+    "IDS_MAPPIN_NORMAL": {
+      "h": "6cade9fb0f0fd59e",
+      "ja": "マスを選択してマップピンを置きます。既存のピンを選択して編集または削除できます。"
+    },
+    "IDS_MAPPIN_REMOVE": {
+      "h": "407a881187e094f7",
+      "ja": "ピンを削除"
+    },
+    "IDS_MARKER_ATTACK": {
+      "h": "4cd548f3cc29cf9c",
+      "ja": "攻撃"
+    },
+    "IDS_MARKER_BRIDGE": {
+      "h": "3892e10346fd2012",
+      "ja": "橋"
+    },
+    "IDS_MARKER_DEFEND": {
+      "h": "8e2b77617882e022",
+      "ja": "防衛"
+    },
+    "IDS_MARKER_VILLAGE": {
+      "h": "9b98e9b9ff1e6d43",
+      "ja": "村"
+    },
+    "IDS_MEN": {
+      "h": "d66f151aaeaf3888",
+      "ja": "兵数"
+    },
+    "IDS_MENLOST": {
+      "h": "51e1357de85bd272",
+      "ja": "損失"
+    },
+    "IDS_MISSION_LOCKED": {
+      "h": "0356ea6db7a405f1",
+      "ja": "ロック中 - 引き継ぎキャンペーンでは、ミッションを順番に完了する必要があります"
+    },
+    "IDS_MONTH0": {
+      "h": "5c5db120cb11bee1",
+      "ja": "1月"
+    },
+    "IDS_MONTH1": {
+      "h": "caf71b3f582dbfc3",
+      "ja": "2月"
+    },
+    "IDS_MONTH10": {
+      "h": "3e630d2964a04610",
+      "ja": "11月"
+    },
+    "IDS_MONTH11": {
+      "h": "f2a0cfbcf1910783",
+      "ja": "12月"
+    },
+    "IDS_MONTH2": {
+      "h": "b4b7d3818dbf673e",
+      "ja": "3月"
+    },
+    "IDS_MONTH3": {
+      "h": "617531b4fec3488c",
+      "ja": "4月"
+    },
+    "IDS_MONTH4": {
+      "h": "8c78fe5b9936488c",
+      "ja": "5月"
+    },
+    "IDS_MONTH5": {
+      "h": "b27fd46ed1b69490",
+      "ja": "6月"
+    },
+    "IDS_MONTH6": {
+      "h": "c43f56b9807e6ed7",
+      "ja": "7月"
+    },
+    "IDS_MONTH7": {
+      "h": "41e1d82aa990ee7b",
+      "ja": "8月"
+    },
+    "IDS_MONTH8": {
+      "h": "451e2b719061fdae",
+      "ja": "9月"
+    },
+    "IDS_MONTH9": {
+      "h": "6877e8494c3adc69",
+      "ja": "10月"
+    },
+    "IDS_MORALESTATE0": {
+      "h": "b3ee96c93ce5de1c",
+      "ja": "安定"
+    },
+    "IDS_MORALESTATE1": {
+      "h": "db58b4077d62e445",
+      "ja": "動揺"
+    },
+    "IDS_MORALESTATE2": {
+      "h": "4e8f5d1878b6da0f",
+      "ja": "崩壊寸前"
+    },
+    "IDS_MORALESTATE3": {
+      "h": "c6016c1cf2ba714e",
+      "ja": "敗走"
+    },
+    "IDS_MORALESTATE4": {
+      "h": "6dd6cc468f6b1686",
+      "ja": "降伏"
+    },
+    "IDS_MORALESTATE5": {
+      "h": "db88c79107531a5d",
+      "ja": "四散"
+    },
+    "IDS_MOVIE_ERROR": {
+      "h": "bfb5fd9a8fe5acce",
+      "ja": "フルスクリーンモードで、SCREENCAPTURE調整を設定している場合のみ動画を録画できます……"
+    },
+    "IDS_MPCHAT_INSTRUCTION": {
+      "h": "dec8c1568425b01f",
+      "ja": "対戦相手にメッセージを送る"
+    },
+    "IDS_MPCHAT_SHOW": {
+      "h": "00958fbd821e3671",
+      "ja": "現在のチャット"
+    },
+    "IDS_MPNEWGAME_COOP_TEXT": {
+      "h": "5bf84b2f3f817bf6",
+      "ja": "協力戦："
+    },
+    "IDS_MPNEWGAME_COOP_TOGGLE": {
+      "h": "cfedccdee9e84929",
+      "ja": "PVPを表示"
+    },
+    "IDS_MPNEWGAME_INSTRUCTION": {
+      "h": "71deb627c514d393",
+      "ja": "新しい挑戦のシナリオを選択してください"
+    },
+    "IDS_MPNEWGAME_PVP_TEXT": {
+      "h": "f842036597e9baaf",
+      "ja": "プレイヤー対戦："
+    },
+    "IDS_MPNEWGAME_PVP_TOGGLE": {
+      "h": "45c97656187d130f",
+      "ja": "協力戦を表示"
+    },
+    "IDS_MPNEWGAME_SKIRMISH_CANCEL": {
+      "h": "f3a384ebe21abfdb",
+      "ja": "スカーミッシュを中止"
+    },
+    "IDS_MPNEWGAME_SKIRMISH_CREATE": {
+      "h": "ff198ae42386b92e",
+      "ja": "スカーミッシュを作成"
+    },
+    "IDS_MP_ACCEPT": {
+      "h": "32904530b79699ea",
+      "ja": "挑戦を受諾"
+    },
+    "IDS_MP_ACCEPT2": {
+      "h": "32904530b79699ea",
+      "ja": "挑戦を受諾"
+    },
+    "IDS_MP_ACCEPTCONFIRM": {
+      "h": "bb37635e934b7427",
+      "ja": "この挑戦を受諾してもよろしいですか？"
+    },
+    "IDS_MP_BADPASSWORD": {
+      "h": "46fc800bb7a8b87f",
+      "ja": "パスワードは4文字以上16文字以内にしてください。"
+    },
+    "IDS_MP_CAM_WAIT": {
+      "h": "d8307c3f8f42b621",
+      "ja": "ほかのプレイヤーの参加を待っています。"
+    },
+    "IDS_MP_CANCELCHALLENGE": {
+      "h": "b27be9b27b6a08f9",
+      "ja": "挑戦を取り消し"
+    },
+    "IDS_MP_COMMENT": {
+      "h": "2edf06ba375d9e66",
+      "ja": "コメント："
+    },
+    "IDS_MP_COMPLETED": {
+      "h": "22a970d2e5b1cc23",
+      "ja": "完了"
+    },
+    "IDS_MP_CONFIRM_SAVE": {
+      "h": "d4cd4279513923a9",
+      "ja": "ターンをサーバーに保存して、後で続けますか？"
+    },
+    "IDS_MP_CONFIRM_SURRENDER": {
+      "h": "446cbd05e9c0d25d",
+      "ja": "このゲームを対戦相手に投了してもよろしいですか？"
+    },
+    "IDS_MP_CONNECTED": {
+      "h": "9b71644076ede9f6",
+      "ja": "オンラインサーバーに接続しました。"
+    },
+    "IDS_MP_CONNECTION_FAILED": {
+      "h": "e94cae2d82aee27c",
+      "ja": "インターネットへの接続に失敗しました。"
+    },
+    "IDS_MP_CUSTOM_POINTS_WARN": {
+      "h": "f8a55e61b4eb0520",
+      "ja": "カスタムポイントのスカーミッシュゲームは、非公開（パスワード保護）ゲームにする必要があります。"
+    },
+    "IDS_MP_EMAILINUSE": {
+      "h": "7adaa72424c1a5db",
+      "ja": "~このメールアドレスに紐づくユーザー名：~~"
+    },
+    "IDS_MP_ENDTURN_CONF": {
+      "h": "39253567a1858e20",
+      "ja": "このターンを終了してサーバーにアップロードしてもよろしいですか？"
+    },
+    "IDS_MP_ENEMYTURN": {
+      "h": "59f10d99f0a6dae6",
+      "ja": "敵のターン"
+    },
+    "IDS_MP_ENTERPASSWORD": {
+      "h": "581862f51b946bde",
+      "ja": "挑戦者から提供されたパスワードを入力してください"
+    },
+    "IDS_MP_ERROR": {
+      "h": "f1aa78ffad925f68",
+      "ja": "サーバーがエラーを返しました"
+    },
+    "IDS_MP_FAILEDCANCEL": {
+      "h": "02ef4581ea13867a",
+      "ja": "本当にこのターンを破棄してもよろしいですか？"
+    },
+    "IDS_MP_FAILEDLOAD": {
+      "h": "f396f009b8fd0595",
+      "ja": "ターンを正しくロードできませんでした。接続を確認して、もう一度お試しください。"
+    },
+    "IDS_MP_FAILEDSAVESEND": {
+      "h": "25951d5bd0009638",
+      "ja": "送信用のゲームの保存に失敗しました。"
+    },
+    "IDS_MP_FAILEDSEND": {
+      "h": "3ca143001567d0bd",
+      "ja": "ゲームをサーバーに送信できませんでした。接続を確認して、もう一度お試しください。"
+    },
+    "IDS_MP_FAILEDSENDCANCEL": {
+      "h": "b9a17fd792881bf8",
+      "ja": "ゲームの送信が複数回失敗しました。ターンを送信できない場合は、キャンセルを押してミッションを終了し、このターンを破棄できます。サーバーには、このターンが再試行されたことが記録されます。"
+    },
+    "IDS_MP_GAME": {
+      "h": "5de63afca25f175f",
+      "ja": "ゲーム："
+    },
+    "IDS_MP_HELP_DEMO_ACCEPT": {
+      "h": "e56f5b58cc0c03be",
+      "ja": "体験版では招待ゲームのみプレイできます。製品版では、掲示された挑戦を受諾できます。"
+    },
+    "IDS_MP_HELP_DEMO_ISSUE": {
+      "h": "b30b75abb09dfdcb",
+      "ja": "体験版では新しい挑戦を発行できません。製品版では、ほかのプレイヤーに挑戦を発行できます。"
+    },
+    "IDS_MP_HELP_ISSUED": {
+      "h": "bdf3f0bd92302a33",
+      "ja": "新しい挑戦を作成しました。ほかのプレイヤーが受諾すると、どちらが先に動くかに応じて「マイゲーム」リストに表示されます。"
+    },
+    "IDS_MP_HELP_NOMYGAMES": {
+      "h": "c5cee20f22055ba1",
+      "ja": "現在進行中のゲームはありません。既存の挑戦を受諾するか、自分で挑戦を発行してください。"
+    },
+    "IDS_MP_HELP_SKIRMISHSCENARIORESET": {
+      "h": "db58ff23af8fed5a",
+      "ja": "ゲームタイプを変更したため、このスカーミッシュで選択したシナリオがリセットされました。"
+    },
+    "IDS_MP_HELP_STARTAGAME": {
+      "h": "1792e00aaccc3c38",
+      "ja": "参加できるゲームがありません。プレイヤーは挑戦を発行するより受諾する傾向が強いため、公開中の挑戦はすぐになくなります。「マイ挑戦」タブで新しいゲームを作成し、ほかの人に参加してもらってはいかがですか。"
+    },
+    "IDS_MP_HIDEOFFICIAL": {
+      "h": "f305c577b003611d",
+      "ja": "公式シナリオ"
+    },
+    "IDS_MP_HIDEPRIVATE": {
+      "h": "2d424010abd06bb6",
+      "ja": "非公開マッチ"
+    },
+    "IDS_MP_HIDEPUBLIC": {
+      "h": "b79ea4c7e44424b4",
+      "ja": "公開マッチ"
+    },
+    "IDS_MP_HIDEUSER": {
+      "h": "cc531970654f9988",
+      "ja": "ユーザーシナリオ"
+    },
+    "IDS_MP_INFO": {
+      "h": "4f6ee4f0258bc82e",
+      "ja": "マルチプレイへようこそ。マルチプレイでは、対戦相手とのゲームの各ターンをサーバーに保存するため、同時にオンラインである必要はありません。~~挑戦を出すと、相手がサーバーからその挑戦を受けます。すでに出されている挑戦を受けることもできます。挑戦が受諾されるとゲームが始まります。~~相手のターンのリプレイが表示され、その後は好きなだけ時間をかけて戦術を決め、ボタンひとつでターンを終えてアップロードできます。~~このメッセージは、初めてオンラインプレイを選んだときにのみ表示されます。"
+    },
+    "IDS_MP_INTRO_BP0TEXT": {
+      "h": "4bc2869e8cb23bfc",
+      "ja": "このマルチプレイ戦では、敵軍を完全に殲滅するか、制限時間終了時に左上に表示されたVP数を確保する必要があります。必要なVP数はx / yで表示され、xは確保している数、yは必要な数です。"
+    },
+    "IDS_MP_INTRO_NEUTRAL_BP0TEXT": {
+      "h": "69ba1bbbc8b11281",
+      "ja": "このマルチプレイ戦では、敵軍を敗走させる必要があります。"
+    },
+    "IDS_MP_INTRO_STRONGER_BP0TEXT": {
+      "h": "79b1659251a04fa7",
+      "ja": "このマルチプレイ戦では、過大な損害を出さずに敵軍を敗走させる必要があります。"
+    },
+    "IDS_MP_INTRO_VPCOUNT_BP0TEXT": {
+      "h": "83f28ab67eb2bc7c",
+      "ja": "VPポイント - このタイプのマルチプレイでは、勝利ポイントを支配すると毎ターン得点が入ります。長く保持するほど多く得点できます。時間切れの時点で勝利ポイントが最も多い側の勝利です。引き分けの場合は、どちらかが上回るまでプレイが続きます。"
+    },
+    "IDS_MP_INTRO_WEAKER_BP0TEXT": {
+      "h": "1698237154daf9f4",
+      "ja": "このマルチプレイ戦では、敵軍を敗走させるか、許容できない損害を与える必要があります。"
+    },
+    "IDS_MP_INVALIDPASSWORD": {
+      "h": "12a8090fc0163231",
+      "ja": "ゲームのパスワードが正しくありません。"
+    },
+    "IDS_MP_ISSUE": {
+      "h": "5589ba6c20c2929a",
+      "ja": "マイ挑戦"
+    },
+    "IDS_MP_KICKED": {
+      "h": "d10b3abfb4ada1e4",
+      "ja": "プレイヤーがゲームから排除されました："
+    },
+    "IDS_MP_LAN_NAME": {
+      "h": "ddcd5c90245e5c29",
+      "ja": "ローカルネットワークプレイ用の名前を入力してください。"
+    },
+    "IDS_MP_LOBBY": {
+      "h": "919f9e17c4a266b2",
+      "ja": "マルチプレイロビー"
+    },
+    "IDS_MP_LOGIN_EXISTS": {
+      "h": "f5e4aaf04f7da69d",
+      "ja": "シリアルは登録済みです。アカウントにログインしてください"
+    },
+    "IDS_MP_LOGIN_NONE": {
+      "h": "36b1e139b1ae8e29",
+      "ja": "ゲームがアカウントに登録されていません。Slitherineアカウントをお持ちの場合は、ここに情報を入力してください。"
+    },
+    "IDS_MP_LOGIN_REG": {
+      "h": "2ee166fd0e5dc235",
+      "ja": "新しいアカウントのログイン名とパスワードを入力してください。アカウントの確定と有効化を助けるメールがSlitherineのウェブサイトから送信されます"
+    },
+    "IDS_MP_MISSING_SCENARIO": {
+      "h": "180d65275efa5ac7",
+      "ja": "カスタムシナリオが見つかりません。プレイするには、この無料のユーザーコンテンツをダウンロードしてインストールする必要があります。詳細はフォーラムをご確認ください。~必要なキャンペーン："
+    },
+    "IDS_MP_MISSING_SCENARIO2": {
+      "h": "58e1cff13fd0ca05",
+      "ja": "~必要なシナリオ："
+    },
+    "IDS_MP_MISSING_SCEN_TAG": {
+      "h": "6e1b389972ade5c1",
+      "ja": "（不明なカスタムシナリオ）"
+    },
+    "IDS_MP_MYGAMES": {
+      "h": "a8bc5a6f383da3c0",
+      "ja": "マイゲーム"
+    },
+    "IDS_MP_MYTURN": {
+      "h": "916feffa5dd97134",
+      "ja": "自分のターン"
+    },
+    "IDS_MP_NEWCHALLENGE": {
+      "h": "248540fb56b7a601",
+      "ja": "新しい挑戦"
+    },
+    "IDS_MP_OFFLINE": {
+      "h": "5822ddd192e98600",
+      "ja": "サーバーに接続されていません。オンラインプレイは無効です。"
+    },
+    "IDS_MP_PLAYGAME": {
+      "h": "436e61016e26fcb7",
+      "ja": "プレイ"
+    },
+    "IDS_MP_REFRESH": {
+      "h": "0e91610117029a62",
+      "ja": "更新"
+    },
+    "IDS_MP_REGISTER": {
+      "h": "9559ed25e3f5444d",
+      "ja": "新規~アカウント"
+    },
+    "IDS_MP_REGISTER_HELP": {
+      "h": "e00ae4a8fa32eeb2",
+      "ja": "Slitherineアカウントをお持ちではありませんか？このボタンを選べば、ゲーム内からすぐに作成できます！"
+    },
+    "IDS_MP_SAVE": {
+      "h": "1281d24921580c68",
+      "ja": "画面上部のターン保存ボタンを使うと、ターンの進行状況をサーバーに保存して後で再開できます。ターン終了を使うと、自分のターンを終えて相手のターンを開始します。"
+    },
+    "IDS_MP_SAVEANDEXIT": {
+      "h": "a5ca802c0dc6615f",
+      "ja": "保存して終了"
+    },
+    "IDS_MP_SAVE_TT": {
+      "h": "f3df7375930a65ef",
+      "ja": "ターンをサーバーに保存"
+    },
+    "IDS_MP_SCRIPT_ERROR": {
+      "h": "6c94c02c654228ef",
+      "ja": "対戦相手が使用しているスクリプトなどのデータが、こちらのものと一致しません。相手プレイヤーに連絡し、データが異なる理由を確認してください。"
+    },
+    "IDS_MP_SCRIPT_ERROR_END": {
+      "h": "57a86146285d4499",
+      "ja": "ゲームを中止し、フォーラムで問題を報告することをお勧めします。"
+    },
+    "IDS_MP_SERVER_WAIT": {
+      "h": "de3a980abb8af97e",
+      "ja": "ゲームサーバーに接続中です。選択するとキャンセルし、オンラインプレイを無効にします。"
+    },
+    "IDS_MP_START": {
+      "h": "e4bb9f1ece9af926",
+      "ja": "開始"
+    },
+    "IDS_MP_SURRENDER": {
+      "h": "a64b4a8982e749ba",
+      "ja": "敗北を認める"
+    },
+    "IDS_MP_TAG_EMAIL": {
+      "h": "907b92fd80d28f71",
+      "ja": "認証用メールアドレス"
+    },
+    "IDS_MP_TAG_LOGIN": {
+      "h": "a969d04ec2d00329",
+      "ja": "ユーザー名"
+    },
+    "IDS_MP_TAG_PW": {
+      "h": "e7cf3ef4f17c3999",
+      "ja": "パスワード"
+    },
+    "IDS_MP_TAG_PWCONF": {
+      "h": "5ac265f396a2c586",
+      "ja": "パスワード（確認）"
+    },
+    "IDS_MP_TOGGLECOOP": {
+      "h": "2a1b3d131443e453",
+      "ja": "協力戦"
+    },
+    "IDS_MP_TOGGLEPVP": {
+      "h": "0dcb2871c6c56768",
+      "ja": "対戦"
+    },
+    "IDS_MP_TT_PASSWORD": {
+      "h": "1aa31b1db3c97b15",
+      "ja": "パスワードを入力すると、パスワードを知っているプレイヤーだけが挑戦を受けられます"
+    },
+    "IDS_MP_UNKNOWN": {
+      "h": "b764cdc0eab71374",
+      "ja": "不明"
+    },
+    "IDS_MP_VALIDATION_FAILED": {
+      "h": "0524c2d50b416540",
+      "ja": "サーバーで登録情報を確認できませんでした。サポートフォーラムまでお問い合わせください。~~www.slitherine.com"
+    },
+    "IDS_MP_VERSIONWARNING": {
+      "h": "beb988ee22692b03",
+      "ja": "アップデート処理の影響で、対戦相手と結果が異なる場合があります。発生するのはこのターンのみです。"
+    },
+    "IDS_MP_VERSION_ERROR": {
+      "h": "110336af29802f16",
+      "ja": "オンラインでプレイするには、最新バージョンへの更新が必要です。~~ゲームを終了し、ランチャーから更新してください。"
+    },
+    "IDS_MULTIPLAYER": {
+      "h": "563370a7b0ef8fea",
+      "ja": "マルチプレイ"
+    },
+    "IDS_NEWCAMP_CARRYOVER": {
+      "h": "927c49cc2be2103b",
+      "ja": "このキャンペーンを引き継ぎ型にする"
+    },
+    "IDS_NEWCAMP_COPYLESS": {
+      "h": "955e4d38914628e6",
+      "ja": "シナリオを除外"
+    },
+    "IDS_NEWCAMP_DESC": {
+      "h": "a1a729c4f3f913aa",
+      "ja": "キャンペーン名（キャンペーン一覧に表示したい名前）"
+    },
+    "IDS_NEWCAMP_MULTIPLAYER": {
+      "h": "faecde14b7ffca6c",
+      "ja": "マルチプレイフォルダーに作成"
+    },
+    "IDS_NEWCAMP_NAME": {
+      "h": "7e4a82fefbd46479",
+      "ja": "キャンペーンのフォルダー名（スペース不可）"
+    },
+    "IDS_NEWCAMP_NOSTRING": {
+      "h": "cb6e1079a47afccb",
+      "ja": "フォルダー名と説明の両方を入力してください。"
+    },
+    "IDS_NEWCLIPBOARD": {
+      "h": "e39fa8358766a554",
+      "ja": "新規クリップボード"
+    },
+    "IDS_NEWSAVEGAME": {
+      "h": "7fa98906d5560f7f",
+      "ja": "新規セーブ"
+    },
+    "IDS_NEW_VERSION": {
+      "h": "82f5fe35120d26c1",
+      "ja": "ゲームの新バージョンがあります。自動的に更新しますか？"
+    },
+    "IDS_NEW_VERSION_MSG": {
+      "h": "146bcb541725a979",
+      "ja": "ゲームの新しいバージョンがあります。~~OKを押すと、更新のダウンロードページへ移動します。"
+    },
+    "IDS_NEXT": {
+      "h": "1ff57a29d7c9d11b",
+      "ja": "次へ"
+    },
+    "IDS_NOAMMO": {
+      "h": "6daacc9f82d03f9d",
+      "ja": "弾切れ"
+    },
+    "IDS_NOLOS": {
+      "h": "54905d9d1e05a7bc",
+      "ja": "視線なし"
+    },
+    "IDS_NUMSHOTS": {
+      "h": "94db7b36298798df",
+      "ja": " 発"
+    },
+    "IDS_OBJ1": {
+      "h": "2c06176061ce10e4",
+      "ja": "主要目標"
+    },
+    "IDS_OBJ2": {
+      "h": "21b987742b311067",
+      "ja": "* 実績 *"
+    },
+    "IDS_OBSTACLE": {
+      "h": "4cf36de91470391f",
+      "ja": "障害物"
+    },
+    "IDS_OBSTACLETYPE2": {
+      "h": "1742c7cec891bd88",
+      "ja": "歩兵の守備側は遮蔽を得るほか、側面・背面からの突撃、回り込み部隊、騎兵に対する防護と、戦闘上の優位を得ます。"
+    },
+    "IDS_OBSTACLETYPE3": {
+      "h": "f337a85b0dc9e484",
+      "ja": "通行不能な障害物：移動と射撃を妨げます。"
+    },
+    "IDS_OK": {
+      "h": "f01847dfc9412642",
+      "ja": "続行"
+    },
+    "IDS_ONLINE_HELP": {
+      "h": "df810b7ea61d904c",
+      "ja": "オンラインヘルプ"
+    },
+    "IDS_OPTIONS": {
+      "h": "d0b1a869600d2107",
+      "ja": "オプション"
+    },
+    "IDS_OPTIONSTITLE": {
+      "h": "e83c226cb32331e7",
+      "ja": "ロード/セーブ/オプション"
+    },
+    "IDS_OPTIONS_ADVANCED_EXIT": {
+      "h": "3a763bc015a623f2",
+      "ja": "詳細オプションを閉じる"
+    },
+    "IDS_OPTIONS_EXIT": {
+      "h": "dacfdefd815bb8fe",
+      "ja": "ロード/セーブ/オプションを閉じる"
+    },
+    "IDS_OPTIONS_MUSICVOL": {
+      "h": "b3f848c2a09aa9ed",
+      "ja": "音楽音量"
+    },
+    "IDS_OPTIONS_ONLY_EXIT": {
+      "h": "ea755f5582d3feab",
+      "ja": "オプションを閉じる"
+    },
+    "IDS_OPTIONS_SFXVOL": {
+      "h": "fe7a222aa9556f91",
+      "ja": "効果音音量"
+    },
+    "IDS_OPTION_ADVANCED": {
+      "h": "dfa2817fb2221c8b",
+      "ja": "詳細オプション"
+    },
+    "IDS_OPTION_ADV_COMPASS_HIDE": {
+      "h": "8ed0fecac36f97de",
+      "ja": "コンパス：オフ"
+    },
+    "IDS_OPTION_ADV_COMPASS_SHOW": {
+      "h": "437c2d343029d604",
+      "ja": "コンパス：オン"
+    },
+    "IDS_OPTION_ADV_FACING_MARKERS_OFF": {
+      "h": "c725f17fd9e8959a",
+      "ja": "向きマーカー：オフ"
+    },
+    "IDS_OPTION_ADV_FACING_MARKERS_ON": {
+      "h": "8a590fcfce559fe7",
+      "ja": "向きマーカー：オン"
+    },
+    "IDS_OPTION_ADV_TUTORIAL_MODE_OFF": {
+      "h": "a7d41030c0d4ea5f",
+      "ja": "ヘルパーモード：オフ"
+    },
+    "IDS_OPTION_ADV_TUTORIAL_MODE_ON": {
+      "h": "085bb13bb83f0615",
+      "ja": "ヘルパーモード：オン"
+    },
+    "IDS_OPTION_ADV_UI_MINIMIZED": {
+      "h": "95966f3920b0bc98",
+      "ja": "ツールチップ：最小"
+    },
+    "IDS_OPTION_ADV_UI_OFF": {
+      "h": "a2f96af1f2c35fea",
+      "ja": "ツールチップ：簡易"
+    },
+    "IDS_OPTION_ADV_UI_ON": {
+      "h": "cd88c1ba95c5993e",
+      "ja": "ツールチップ：詳細"
+    },
+    "IDS_OPTION_ADV_YELLOW_QUESTION_MARKS_OFF": {
+      "h": "9ca37f7aea069d3c",
+      "ja": "黄色の？マーク：オフ"
+    },
+    "IDS_OPTION_ADV_YELLOW_QUESTION_MARKS_ON": {
+      "h": "54644b2e025048e6",
+      "ja": "黄色の？マーク：オン"
+    },
+    "IDS_OPT_FULLSCREEN_OFF": {
+      "h": "3f26603a2748fed3",
+      "ja": "ウィンドウ表示"
+    },
+    "IDS_OPT_FULLSCREEN_ON": {
+      "h": "c461dbb2bab7d8bc",
+      "ja": "フルスクリーン"
+    },
+    "IDS_OPT_NEXTBATTLE": {
+      "h": "c76c7cfcbcf6694b",
+      "ja": "新しい戦闘を開始するまで反映されない場合があります"
+    },
+    "IDS_OPT_RESTART": {
+      "h": "93eb03a688ad8fac",
+      "ja": "変更を反映するにはゲームの再起動が必要です"
+    },
+    "IDS_OPT_SHADOW_0": {
+      "h": "4f29973a437463d1",
+      "ja": "影：オフ"
+    },
+    "IDS_OPT_SHADOW_1": {
+      "h": "1f287d5721857524",
+      "ja": "影：低"
+    },
+    "IDS_OPT_SHADOW_2": {
+      "h": "c17ceb6bcb7cafee",
+      "ja": "影：標準"
+    },
+    "IDS_OPT_SHADOW_3": {
+      "h": "91f80d4c0d02b1aa",
+      "ja": "影：高"
+    },
+    "IDS_OPT_SOUND_OFF": {
+      "h": "6a35346ba732f523",
+      "ja": "サウンド無効"
+    },
+    "IDS_OPT_SOUND_ON": {
+      "h": "a5da7834cd665172",
+      "ja": "サウンド有効"
+    },
+    "IDS_OUTOFARC": {
+      "h": "2f6835e97e42e711",
+      "ja": "射界外"
+    },
+    "IDS_OUTOFRANGE": {
+      "h": "ac4a2d133192be93",
+      "ja": "射程外"
+    },
+    "IDS_OUT_OF_BOUNDS": {
+      "h": "2b4780c9bc0cd9ee",
+      "ja": "範囲外"
+    },
+    "IDS_OVERWRITE_CHECK": {
+      "h": "8415f1ac26644fc6",
+      "ja": "このファイルを上書きしてもよろしいですか？"
+    },
+    "IDS_O_NORTHERNEUROPE_BushesEdgeDense": {
+      "h": "6fb48ddc2c858ea5",
+      "ja": "BushesEdgeDense（畑の縁）"
+    },
+    "IDS_O_NORTHERNEUROPE_BushesEdgeDenseHalf": {
+      "h": "0f13223f6ee43a43",
+      "ja": "BushesEdgeDenseHalf（畑の縁）"
+    },
+    "IDS_O_NORTHERNEUROPE_ShrubsEdgeDense": {
+      "h": "155772754ba28656",
+      "ja": "ShrubsEdgeDense（生け垣）"
+    },
+    "IDS_O_NORTHERNEUROPE_ShrubsEdgeDenseHalf": {
+      "h": "7144cff2f0710a8c",
+      "ja": "ShrubsEdgeDenseHalf（生け垣）"
+    },
+    "IDS_O_NORTHERNEUROPE_ShrubsRoadBend": {
+      "h": "7c5fae591e9d47bf",
+      "ja": "ShrubsRoadBend（生け垣）"
+    },
+    "IDS_O_NORTHERNEUROPE_ShrubsRoadCrossroads": {
+      "h": "73215e2928883068",
+      "ja": "ShrubsRoadCrossroads（生け垣）"
+    },
+    "IDS_O_NORTHERNEUROPE_ShrubsRoadStraight": {
+      "h": "4e8e17e9f4248855",
+      "ja": "ShrubsRoadStraight（生け垣）"
+    },
+    "IDS_O_NORTHERNEUROPE_ShrubsRoadTSection": {
+      "h": "a598b56bde3b3156",
+      "ja": "ShrubsRoadTSection（生け垣）"
+    },
+    "IDS_O_SOUTHERNEUROPE_BushesEdgeDense": {
+      "h": "6fb48ddc2c858ea5",
+      "ja": "BushesEdgeDense（畑の縁）"
+    },
+    "IDS_O_SOUTHERNEUROPE_BushesEdgeDenseHalf": {
+      "h": "0f13223f6ee43a43",
+      "ja": "BushesEdgeDenseHalf（畑の縁）"
+    },
+    "IDS_O_SOUTHERNEUROPE_ShrubsEdgeDense": {
+      "h": "155772754ba28656",
+      "ja": "ShrubsEdgeDense（生け垣）"
+    },
+    "IDS_O_SOUTHERNEUROPE_ShrubsEdgeDenseHalf": {
+      "h": "7144cff2f0710a8c",
+      "ja": "ShrubsEdgeDenseHalf（生け垣）"
+    },
+    "IDS_O_SOUTHERNEUROPE_ShrubsRoadBend": {
+      "h": "7c5fae591e9d47bf",
+      "ja": "ShrubsRoadBend（生け垣）"
+    },
+    "IDS_O_SOUTHERNEUROPE_ShrubsRoadCrossroads": {
+      "h": "73215e2928883068",
+      "ja": "ShrubsRoadCrossroads（生け垣）"
+    },
+    "IDS_O_SOUTHERNEUROPE_ShrubsRoadStraight": {
+      "h": "4e8e17e9f4248855",
+      "ja": "ShrubsRoadStraight（生け垣）"
+    },
+    "IDS_O_SOUTHERNEUROPE_ShrubsRoadTSection": {
+      "h": "a598b56bde3b3156",
+      "ja": "ShrubsRoadTSection（生け垣）"
+    },
+    "IDS_PERCENT_REMAINING": {
+      "h": "9bc9de3c5a7d99d5",
+      "ja": "無傷の兵："
+    },
+    "IDS_PHASE_ENEMY1": {
+      "h": "d1cfe7df6acd4f21",
+      "ja": "敵が部隊を移動・射撃させます。"
+    },
+    "IDS_PHASE_HOUSEKEEPING_SHOOTING0": {
+      "h": "bebe1e390739da39",
+      "ja": "残存射撃フェーズ"
+    },
+    "IDS_PHASE_HOUSEKEEPING_SHOOTING1": {
+      "h": "2dbc58bc4a455809",
+      "ja": "このターンまだ射撃していない部隊は、目標があれば射撃します。"
+    },
+    "IDS_PHASE_MELEE0": {
+      "h": "cea2e67fda6af02d",
+      "ja": "白兵戦フェーズ"
+    },
+    "IDS_PHASE_MELEE1": {
+      "h": "04aa570a840f928b",
+      "ja": "継続中の接近戦が続行されます。敗走兵と追撃部隊が移動します。追撃部隊は、進路上の無傷の敵に突撃することがあります。"
+    },
+    "IDS_PHASE_PLAYER1": {
+      "h": "4fbc66c7fdb28cf2",
+      "ja": "部隊に命令を出せます。"
+    },
+    "IDS_PHASE_TURN": {
+      "h": "b823d5f9d1ce690c",
+      "ja": "ターン"
+    },
+    "IDS_PIP_EDITOR": {
+      "h": "936a161c39314b05",
+      "ja": "エディター"
+    },
+    "IDS_PIP_NEWAREA": {
+      "h": "2210d154d0468081",
+      "ja": "新規~エリア"
+    },
+    "IDS_PIP_QUEST": {
+      "h": "76900f1bfd16c8d4",
+      "ja": "戻る"
+    },
+    "IDS_PIP_START": {
+      "h": "8a6bdb6b18da586f",
+      "ja": "ロード"
+    },
+    "IDS_PLAY": {
+      "h": "436e61016e26fcb7",
+      "ja": "プレイ"
+    },
+    "IDS_PLAYON": {
+      "h": "bb60eaf211e75d2c",
+      "ja": "敵は敗れました。~~潔く勝利を受け入れ、これ以上の流血なしに敵の撤退を許しますか？"
+    },
+    "IDS_PLUGIN_TOOLTIP": {
+      "h": "e1f5307f37b028da",
+      "ja": "プラグインツール"
+    },
+    "IDS_POINTS": {
+      "h": "77deabe238de2f6d",
+      "ja": "ポイント"
+    },
+    "IDS_PREVIOUS": {
+      "h": "a57b08a480b822a0",
+      "ja": "前へ"
+    },
+    "IDS_QMTOOL_ARMYLIST": {
+      "h": "b51b60c1295aa99c",
+      "ja": "軍管理"
+    },
+    "IDS_QMTOOL_CARDSCREEN": {
+      "h": "4ee8f8924c499687",
+      "ja": "カード選択"
+    },
+    "IDS_QMTOOL_QUIT": {
+      "h": "634480b9fc8573a6",
+      "ja": "ゲーム終了"
+    },
+    "IDS_QUIT": {
+      "h": "b3eb37acb66ba4bb",
+      "ja": "終了"
+    },
+    "IDS_RATE_ME": {
+      "h": "c93e3326b64c35d5",
+      "ja": "ゲームを楽しんでいただけましたら、評価やレビューをお寄せください。~~OKを押すとレビューページへ移動します。"
+    },
+    "IDS_REGIMENTAL_GUNS": {
+      "h": "104fd95630d81e44",
+      "ja": "軽砲"
+    },
+    "IDS_REGISTERED": {
+      "h": "e7820e842b6be1e9",
+      "ja": "登録先："
+    },
+    "IDS_REGISTER_BOX": {
+      "h": "33784e4480be8d82",
+      "ja": "このゲームはSlitherineアカウントに登録されていません。他のプレイヤーとの対戦や、シリアルの記録のために、登録ボタンを使用してください。アカウントをお持ちでない場合も、作成にはわずかな時間しかかかりません。"
+    },
+    "IDS_REINFORCEMENTS_BP0TEXT": {
+      "h": "ad38704141394934",
+      "ja": "援軍が到着しました！"
+    },
+    "IDS_REINFTIME": {
+      "h": "755ca5df6624fd17",
+      "ja": "援軍到着まで："
+    },
+    "IDS_REINF_BHead0TEXT": {
+      "h": "ad38704141394934",
+      "ja": "援軍が到着しました！"
+    },
+    "IDS_REPLAY": {
+      "h": "c8dae6371b33b8d6",
+      "ja": "リプレイ"
+    },
+    "IDS_REPLAY_MP": {
+      "h": "4b36c2a5a5bec4ab",
+      "ja": "前のターンを確認"
+    },
+    "IDS_RESOURCE0": {
+      "h": "295d9f6a0309dcd2",
+      "ja": "フローリン"
+    },
+    "IDS_RESOURCE8": {
+      "h": "bf93e917571634a3",
+      "ja": "名声"
+    },
+    "IDS_RESPOP_LOST": {
+      "h": "b2061226c55afddf",
+      "ja": "あなたは敗北しました……"
+    },
+    "IDS_RESPOP_WON": {
+      "h": "5314116fce5bab17",
+      "ja": "あなたの勝利です！"
+    },
+    "IDS_RESULTS_CAPTURED_DESERTED": {
+      "h": "a83c820045fb7d29",
+      "ja": "捕虜/脱走"
+    },
+    "IDS_RESULTS_ELEPHANTS_LOST": {
+      "h": "8073abd3f3080143",
+      "ja": "失った象"
+    },
+    "IDS_RESULTS_FINAL_LOSSES": {
+      "h": "5639bc084a12b156",
+      "ja": "最終損害"
+    },
+    "IDS_RESULTS_KILLED": {
+      "h": "b3ce8f082c5333a5",
+      "ja": "戦死"
+    },
+    "IDS_RESULTS_LOSSES": {
+      "h": "5bf03f14da6833b9",
+      "ja": "損害"
+    },
+    "IDS_RESULTS_ROUTING": {
+      "h": "bcba696f3eb10053",
+      "ja": "敗走中"
+    },
+    "IDS_RESULTS_TOTAL": {
+      "h": "c9b3c38247f744e1",
+      "ja": "合計"
+    },
+    "IDS_RESULTS_WOUNDED": {
+      "h": "cb7d16c1f9d5c8ef",
+      "ja": "負傷"
+    },
+    "IDS_RESULT_CAS": {
+      "h": "8787d18237588076",
+      "ja": "損害"
+    },
+    "IDS_RESULT_KILLS": {
+      "h": "df57f07aa13f7fca",
+      "ja": "撃破数"
+    },
+    "IDS_SAVE": {
+      "h": "1509f561f2416598",
+      "ja": "セーブ"
+    },
+    "IDS_SCENARIO_COOP_SKIRMISH": {
+      "h": "205c3dbd07041255",
+      "ja": "協力スカーミッシュ"
+    },
+    "IDS_SCENARIO_EDITOR": {
+      "h": "e0f75c8993c94e2c",
+      "ja": "シナリオエディター"
+    },
+    "IDS_SCENARIO_SKIRMISH": {
+      "h": "19e7ffec43cb9944",
+      "ja": "ランダムマップ戦闘"
+    },
+    "IDS_SCENUI_ROUTED": {
+      "h": "bab78547f4c6f1ee",
+      "ja": "敗走した兵："
+    },
+    "IDS_SCEN_AIPOINTPLACE": {
+      "h": "350971b0b56bc99c",
+      "ja": "AIポイントを配置"
+    },
+    "IDS_SCEN_AI_AGGR": {
+      "h": "ec094175e671d8f1",
+      "ja": "攻撃性"
+    },
+    "IDS_SCEN_AI_NONE": {
+      "h": "dc937b59892604f5",
+      "ja": "なし"
+    },
+    "IDS_SCEN_AI_POINT": {
+      "h": "6c4c2f65979fd3a1",
+      "ja": "AIポイント"
+    },
+    "IDS_SCEN_AI_TARGET": {
+      "h": "71a33781106aee29",
+      "ja": "目標AIポイント"
+    },
+    "IDS_SCEN_AI_TEAM": {
+      "h": "d8c3c3a3a78517c6",
+      "ja": "AIチーム"
+    },
+    "IDS_SCEN_CARRYOVER": {
+      "h": "b695260acac42286",
+      "ja": "引き継ぎ元："
+    },
+    "IDS_SCEN_CARRYOVER_PLACE": {
+      "h": "f0d1208daf423e3b",
+      "ja": "選択したミッションから引き継ぐ部隊の配置先タイルを置く"
+    },
+    "IDS_SCEN_CARRYOVER_UNIT": {
+      "h": "816b41d477f96c64",
+      "ja": "引き継ぎ："
+    },
+    "IDS_SCEN_CONFIRM_EXIT": {
+      "h": "69ecd171751cfe39",
+      "ja": "本当に終了しますか？保存していない変更は失われます。"
+    },
+    "IDS_SCEN_CONFIRM_RESIZE": {
+      "h": "415b8f4eae6b3394",
+      "ja": "本当にマップのサイズを変更しますか？新しいマップに収まらない要素は失われます。"
+    },
+    "IDS_SCEN_ED_ACH_DELETE_BUTTON": {
+      "h": "90efdb162225164d",
+      "ja": "実績を削除"
+    },
+    "IDS_SCEN_ED_ACH_HELP": {
+      "h": "9d0a0ceedae095fb",
+      "ja": "実績を作成するには、「新規実績」ボタンをクリックします。1つのシナリオには最大5つの実績を設定できます。タイプボタンをクリックして、一覧から作成する実績のタイプを選択します。VP関連の実績では、VPの配置に「Slith Victory Points Plugin」が必要です。~~実績のタイプによって入力項目が異なり、ボタンを選んで一覧から値を選ぶか、テキスト欄に入力します。一部の実績では、達成時にメッセージも表示され、必要に応じてウィンドウ下部で入力できます。~~実績エディターは、シナリオの保存時に、<SCENARIO>_AUTOACH.BSF というスクリプトにデータを書き込みます。このスクリプトは手動で編集しないことをお勧めします。実績の合計が5つを超えない限り、メインのシナリオスクリプトで実績を定義することもできます。"
+    },
+    "IDS_SCEN_ED_ACH_LABEL": {
+      "h": "74cf2bc63fe12220",
+      "ja": "実績"
+    },
+    "IDS_SCEN_ED_ACH_MESSAGE_SUCCESS_LABEL": {
+      "h": "f443e7b66db22154",
+      "ja": "成功メッセージ："
+    },
+    "IDS_SCEN_ED_ACH_NEW_BUTTON": {
+      "h": "aac6a6b6f63b16d1",
+      "ja": "新規実績"
+    },
+    "IDS_SCEN_ED_ACH_NOVP": {
+      "h": "a23d8c29ed766da7",
+      "ja": "プラグインにVPが設定されていません"
+    },
+    "IDS_SCEN_ED_ACH_PARAM_DESCRIPTION": {
+      "h": "0cf2814604b4c9ad",
+      "ja": "説明："
+    },
+    "IDS_SCEN_ED_ACH_PARAM_NUMBER": {
+      "h": "30e1564c6033cc1f",
+      "ja": "数："
+    },
+    "IDS_SCEN_ED_ACH_PARAM_TURN": {
+      "h": "8dbf5ae9bc585780",
+      "ja": "期限ターン："
+    },
+    "IDS_SCEN_ED_ACH_PARAM_TYPE": {
+      "h": "8ba65b4c4c70951e",
+      "ja": "部隊種別："
+    },
+    "IDS_SCEN_ED_ACH_PARAM_VP": {
+      "h": "d10998863acf83c4",
+      "ja": "VP："
+    },
+    "IDS_SCEN_ED_ACH_SELECT": {
+      "h": "1a9d347b7f74fd7a",
+      "ja": "下のリストから選択"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_0": {
+      "h": "3cca43de1f577936",
+      "ja": "N VPを保持"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_1": {
+      "h": "6235abfc371334c0",
+      "ja": "N VPを占領"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_10": {
+      "h": "26d8a0fac28e0e44",
+      "ja": "分隊種別の部隊の損失をN未満に抑える"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_11": {
+      "h": "dc9de7a122302f1c",
+      "ja": "分隊種別の部隊をN以上撃破"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_2": {
+      "h": "bac81c2408fb2685",
+      "ja": "N VPを防衛"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_3": {
+      "h": "ca58314ff8b7f499",
+      "ja": "特定のVPを保持"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_4": {
+      "h": "47d57f95078a0c03",
+      "ja": "特定のVPを占領"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_5": {
+      "h": "fc1c1ddcf226f4e7",
+      "ja": "特定のVPを防衛"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_6": {
+      "h": "ad87641255f2c033",
+      "ja": "部隊の損失をN未満に抑える"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_7": {
+      "h": "f5b5b240dbf30057",
+      "ja": "部隊をN以上撃破"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_8": {
+      "h": "2fb35bb7978dc150",
+      "ja": "種別の部隊の損失をN未満に抑える"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_9": {
+      "h": "191eef2cc7ada482",
+      "ja": "種別の部隊をN以上撃破"
+    },
+    "IDS_SCEN_ED_ACH_TYPE_LABEL": {
+      "h": "6cc5ad2e47e3be35",
+      "ja": "種別："
+    },
+    "IDS_SCEN_ED_ACH_UNLIMITED": {
+      "h": "11dde17d6c3e2098",
+      "ja": "無制限"
+    },
+    "IDS_SCEN_ED_ADVANCED_LABEL": {
+      "h": "bd6e546e1d0fedbd",
+      "ja": "上級モード："
+    },
+    "IDS_SCEN_ED_BONUS": {
+      "h": "d587622d277c4be4",
+      "ja": "ボーナス"
+    },
+    "IDS_SCEN_ED_CONFIRM_OVERWRITE_AUTOACH": {
+      "h": "fe05cd5c20defde0",
+      "ja": "実績スクリプトが変更された可能性があります。マップ保存時に上書きしますか？"
+    },
+    "IDS_SCEN_ED_COOP_TEAM": {
+      "h": "27166b30b6d43bf4",
+      "ja": "協力チーム"
+    },
+    "IDS_SCEN_ED_COPY_COPY": {
+      "h": "00db3b3270d585ed",
+      "ja": "選択範囲をコピー"
+    },
+    "IDS_SCEN_ED_COPY_HELP": {
+      "h": "2f3d501a6cfdbfaa",
+      "ja": "タイル、オブジェクト、ユニットのコピー＆ペーストは、標準のCtrl／Command＋Cと Ctrl／Command＋Vのキーボードショートカットで行えます。~~コピー／ペーストウィンドウは、ペースト中、またはShift＋Ctrl／Command＋Cを押したときに表示されます（このウィンドウを開いてタイル選択モードに入りますが、コピーは行われません）。このウィンドウで、ペーストするデータの種類を選択できます。最後にコピーしたデータは、後で使うためにファイルへ書き出すこともできます。クリップボードは、シナリオを読み込むたびに消去されます。~~コピーする範囲を選ぶには、Yを押し、対角の2つの角をクリックして範囲を指定します（もう一度Yを押すとキャンセルされます）。"
+    },
+    "IDS_SCEN_ED_COPY_LOAD": {
+      "h": "105083d5780fa8ec",
+      "ja": "クリップボードのロード/セーブ"
+    },
+    "IDS_SCEN_ED_COPY_OBJECTS": {
+      "h": "de5236ee1561d9d4",
+      "ja": "オブジェクト"
+    },
+    "IDS_SCEN_ED_COPY_TILES": {
+      "h": "4da22a362d386464",
+      "ja": "タイル"
+    },
+    "IDS_SCEN_ED_COPY_TITLE": {
+      "h": "60614075062492d2",
+      "ja": "コピー/貼り付け"
+    },
+    "IDS_SCEN_ED_COPY_UNITS": {
+      "h": "9fb6669a77ea48bb",
+      "ja": "部隊"
+    },
+    "IDS_SCEN_ED_DEP": {
+      "h": "4c236daafb445f86",
+      "ja": "配置"
+    },
+    "IDS_SCEN_ED_DEP_TOGGLE": {
+      "h": "f802bc6806704806",
+      "ja": "配置モード切替"
+    },
+    "IDS_SCEN_ED_EDGING_LABEL": {
+      "h": "b8ff12923912f266",
+      "ja": "自動縁取り："
+    },
+    "IDS_SCEN_ED_ERROR_AUTOACH": {
+      "h": "0df219a230f697d7",
+      "ja": "実績スクリプトを保存できませんでした。読み取り専用か、前回の保存後に編集された可能性があります。"
+    },
+    "IDS_SCEN_ED_ERROR_SAVE": {
+      "h": "6ed22af787fe7a84",
+      "ja": "マップファイルを保存できませんでした。パスが書き込み可能か確認して、もう一度お試しください。"
+    },
+    "IDS_SCEN_ED_EXPORT_MESSAGE_FAILURE": {
+      "h": "ba88055bc94fad95",
+      "ja": "スクリプト断片を書き出せませんでした。"
+    },
+    "IDS_SCEN_ED_EXPORT_MESSAGE_SUCCESS": {
+      "h": "16f49adc8b941b9b",
+      "ja": "スクリプト断片を下のファイルに書き出しました。手作業でシナリオに組み込んでください。このスクリプトをご自身のスクリプトに組み込む場合は、部隊の二重配置を避けるため、グループ内の部隊をマップから削除することをお勧めします。~~"
+    },
+    "IDS_SCEN_ED_FORCE_POINTS": {
+      "h": "2c0a7dc7b5db61fe",
+      "ja": "兵力選択ポイント"
+    },
+    "IDS_SCEN_ED_LIGHTING_CUSTOM": {
+      "h": "e33769856fb069d2",
+      "ja": "カスタム照明"
+    },
+    "IDS_SCEN_ED_LIGHTING_HELP": {
+      "h": "6c7050074fc564a2",
+      "ja": "初期の天候は「なし」「雨」「雪」から設定できます。天候はスクリプトから GetWeather と SetWeather で取得・設定できます。~~現在の時刻に応じて、ゲームは「照明」「薄暮の照明」「夜間の照明」の設定を切り替えます。「標準の照明」を選ぶと、シナリオフォルダに <scenario>_lighting.txt、<scenario>_lighting_twilight.txt、<scenario>_lighting_night.txt があればそれを読み込み、なければキャンペーンまたはコアの data/lighting ディレクトリの default.txt、default_twilight.txt、default_night.txt を読み込みます。data/lighting ディレクトリから別の照明ファイルを選ぶと、この動作を上書きできます。時刻は開始時刻と1ターンあたりの分数で決まります。~~時刻にはゲームプレイへの影響があり、スクリプトから GetTimeOfDay で取得できます。"
+    },
+    "IDS_SCEN_ED_LIGHTING_LIGHTING_LABEL": {
+      "h": "07607d609f9a3592",
+      "ja": "照明"
+    },
+    "IDS_SCEN_ED_LIGHTING_MINUTES": {
+      "h": "0e72eb6000c5839d",
+      "ja": "1ターンあたりの分数："
+    },
+    "IDS_SCEN_ED_LIGHTING_NIGHT_LABEL": {
+      "h": "408ac9ba22917303",
+      "ja": "夜間照明"
+    },
+    "IDS_SCEN_ED_LIGHTING_STANDARD": {
+      "h": "653a07a129c3912e",
+      "ja": "標準照明"
+    },
+    "IDS_SCEN_ED_LIGHTING_START": {
+      "h": "ecf219d864b89ee7",
+      "ja": "開始時刻（24時間）："
+    },
+    "IDS_SCEN_ED_LIGHTING_TWILIGHT_LABEL": {
+      "h": "b6b0ef502414d33e",
+      "ja": "薄明照明"
+    },
+    "IDS_SCEN_ED_LIGHTING_WEATHER_LABEL": {
+      "h": "a0bba63812466406",
+      "ja": "天候"
+    },
+    "IDS_SCEN_ED_MORE_ALL_ROADS": {
+      "h": "8bf18448c0342249",
+      "ja": "全道路を整列"
+    },
+    "IDS_SCEN_ED_MORE_CLEAR_TERRAIN": {
+      "h": "a34e553847623600",
+      "ja": "地面の縁取りをすべて消去"
+    },
+    "IDS_SCEN_ED_MORE_CLEAR_WATER": {
+      "h": "14326f20d79cc66e",
+      "ja": "水の縁取りをすべて消去"
+    },
+    "IDS_SCEN_ED_MORE_CONVERT_STYLE": {
+      "h": "3e7a838fb39bf23a",
+      "ja": "スタイルに変換"
+    },
+    "IDS_SCEN_ED_MORE_CONVERT_STYLE_LABEL": {
+      "h": "0189ec89c7c01056",
+      "ja": "スタイル変換"
+    },
+    "IDS_SCEN_ED_MORE_EDGE_ALL": {
+      "h": "08fc1262fd811725",
+      "ja": "すべて縁取り"
+    },
+    "IDS_SCEN_ED_MORE_LIGHTING_LABEL": {
+      "h": "07607d609f9a3592",
+      "ja": "照明"
+    },
+    "IDS_SCEN_ED_MORE_WEATHER_LABEL": {
+      "h": "a0bba63812466406",
+      "ja": "天候"
+    },
+    "IDS_SCEN_ED_NEW": {
+      "h": "18fdd549b2ed367a",
+      "ja": "新規"
+    },
+    "IDS_SCEN_ED_NEWOFFX": {
+      "h": "9c8ce6eedb4ec590",
+      "ja": "Xオフセット"
+    },
+    "IDS_SCEN_ED_NEWOFFY": {
+      "h": "d2ebd5c7e43126b8",
+      "ja": "Yオフセット"
+    },
+    "IDS_SCEN_ED_NEWSIZEX": {
+      "h": "3019947b6daf18b0",
+      "ja": "幅"
+    },
+    "IDS_SCEN_ED_NEWSIZEY": {
+      "h": "bfe2eca401797325",
+      "ja": "高さ"
+    },
+    "IDS_SCEN_ED_NEWSTYLE": {
+      "h": "2f9438d548718ad8",
+      "ja": "基本地形スタイル"
+    },
+    "IDS_SCEN_ED_Obj_MODE": {
+      "h": "58d2536de6349e5c",
+      "ja": "オブジェクトモード"
+    },
+    "IDS_SCEN_ED_REINF_ADVANCED_LABEL": {
+      "h": "9f088dbebd6c3c70",
+      "ja": "詳細"
+    },
+    "IDS_SCEN_ED_REINF_CAMERA_LABEL": {
+      "h": "5f57579f95dd3d07",
+      "ja": "カメラ移動："
+    },
+    "IDS_SCEN_ED_REINF_EXPORT_BUTTON": {
+      "h": "c5afbdd5bcdd350d",
+      "ja": "ファイルに書き出し"
+    },
+    "IDS_SCEN_ED_REINF_GROUP_LABEL": {
+      "h": "34ca0e76608842ff",
+      "ja": "グループ"
+    },
+    "IDS_SCEN_ED_REINF_LABEL": {
+      "h": "04cd899f1dfc6bd4",
+      "ja": "援軍エディター"
+    },
+    "IDS_SCEN_ED_REINF_MESSAGE_LABEL": {
+      "h": "f5394f7279eef0f3",
+      "ja": "メッセージ："
+    },
+    "IDS_SCEN_ED_REINF_TURN_LABEL": {
+      "h": "10cb509d859415b7",
+      "ja": "到着ターン"
+    },
+    "IDS_SCEN_ED_SQUAD_TEX_DEFAULT": {
+      "h": "4fea6b7a94ced42b",
+      "ja": "デフォルトテクスチャ"
+    },
+    "IDS_SCEN_ED_SQUAD_TEX_HELP": {
+      "h": "5987c0aa75a03365",
+      "ja": "現在のシナリオで使用する、部隊種別ごとの代替テクスチャを選択できます。~~代替テクスチャは UnitTextures ディレクトリのサブディレクトリに置いてください。"
+    },
+    "IDS_SCEN_ED_SQUAD_TEX_LABEL": {
+      "h": "81ccea70f90abf50",
+      "ja": "代替テクスチャを選択："
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_DELETE_BUTTON": {
+      "h": "9b2771a6852b6ec3",
+      "ja": "マーカーを削除"
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_FONT_LABEL": {
+      "h": "64d0b3adcd2dbe33",
+      "ja": "フォント"
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_LABEL": {
+      "h": "8d81595787057178",
+      "ja": "テキストマーカー"
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_NEW_BUTTON": {
+      "h": "afd2dd11077cd3d1",
+      "ja": "新規マーカー"
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_NEW_STRING_BUTTON": {
+      "h": "ffd16f90e6495c8e",
+      "ja": "カスタム文字列を作成"
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_PLACE_BUTTON": {
+      "h": "dfdc483110096989",
+      "ja": "マーカーを配置"
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_TAG_LABEL": {
+      "h": "6e93602eadff3855",
+      "ja": "タグ："
+    },
+    "IDS_SCEN_ED_TEXT_MARKER_TEXT_LABEL": {
+      "h": "796961b8f89ef6cd",
+      "ja": "テキスト："
+    },
+    "IDS_SCEN_ED_TILE_MODE": {
+      "h": "9cd58674586e6a29",
+      "ja": "タイルモード"
+    },
+    "IDS_SCEN_ED_UNIT_MODE": {
+      "h": "a12c43f50f34d221",
+      "ja": "部隊モード"
+    },
+    "IDS_SCEN_ED_USINGSIDE": {
+      "h": "8093ea2483eed491",
+      "ja": "使用する陣営"
+    },
+    "IDS_SCEN_FIXED": {
+      "h": "20f8e860ebff7e61",
+      "ja": "固定："
+    },
+    "IDS_SCEN_LOADSAVE": {
+      "h": "abc7e9892806b047",
+      "ja": "ファイル"
+    },
+    "IDS_SCEN_LOADSAVE_NEWCAMP": {
+      "h": "7deb2b52860c9afb",
+      "ja": "新規キャンペーン"
+    },
+    "IDS_SCEN_REINF_HELP": {
+      "h": "93fc14201a868779",
+      "ja": "増援グループを作成するには~-部隊配置モードで通常どおり部隊を配置します~-増援モードに切り替えます~-マップ上の部隊をクリックして、増援グループに追加します~-グループが到着するターンを選びます~-配置側にメッセージを表示したい場合は、「メッセージ」欄に入力します~-配置側にカメラを移動して部隊を見せたい場合は、「カメラ移動」を「はい」にします~~このエディターでは、1陣営につき最大8つの増援グループを作成できます。"
+    },
+    "IDS_SCEN_TEXT_MARKER_HELP": {
+      "h": "0fa99d9e2e33d3c6",
+      "ja": "1. リストから既存のテキストマーカーを選ぶか、「新規マーカー」をクリックします。~2. マーカーに表示する既存の文字列を選ぶか、「テキスト」欄に文字列を入力します。~3. ＜＜と＞＞のボタンで、フォントと色を選びます。~4. 「マーカーを配置」をクリックし、マーカーを表示するマップ上のタイルを選びます。~~テキストマーカーの一覧に表示されるIDを使うと、スクリプトからテキストマーカーの表示を切り替えられます。~キャンペーンの文字列ファイルに「IDS_MARKER_」で始まる文字列を追加すると、独自の共有文字列を文字列リストに加えられます。~テキストマーカー編集ウィンドウで作成した文字列は、キャンペーンのTEXT9.TXTファイルに保存されます。~テキストマーカーを含むシナリオをキャンペーン内でコピーすると、両方のシナリオが文字列ファイルの同じ文字列を参照します。"
+    },
+    "IDS_SCEN_TT_ACH": {
+      "h": "444e600f9046fb42",
+      "ja": "実績ツール"
+    },
+    "IDS_SCEN_TT_ACH_PARAM_BUTTON": {
+      "h": "db3d0a2aa3314a5e",
+      "ja": "クリックで実績の条件を変更"
+    },
+    "IDS_SCEN_TT_ACH_SCRIPTED": {
+      "h": "2dcff68cc8ef833e",
+      "ja": "スクリプト実績"
+    },
+    "IDS_SCEN_TT_ACH_TYPE_BUTTON": {
+      "h": "778570f286e29921",
+      "ja": "クリックで実績の種類を変更"
+    },
+    "IDS_SCEN_TT_ADVANCED_OFF": {
+      "h": "e9445e984af50056",
+      "ja": "上級モードをオンにする"
+    },
+    "IDS_SCEN_TT_ADVANCED_ON": {
+      "h": "23185666b7b28837",
+      "ja": "上級モードをオフにする"
+    },
+    "IDS_SCEN_TT_AIDATA": {
+      "h": "7c0b9f67c4b94826",
+      "ja": "カスタムAIデータのダイアログを開く"
+    },
+    "IDS_SCEN_TT_AIPOINT": {
+      "h": "bd2ee20ab006fc27",
+      "ja": "使用するAIポイントを切り替える"
+    },
+    "IDS_SCEN_TT_AIPOINTPLACE": {
+      "h": "aede7cc0bb259d57",
+      "ja": "現在のAIポイントをマップ上に設置する"
+    },
+    "IDS_SCEN_TT_BONUS": {
+      "h": "f6ac8c9df7f69f30",
+      "ja": "陣営ボーナスを追加"
+    },
+    "IDS_SCEN_TT_CANCEL": {
+      "h": "19766ed6ccb2f4a3",
+      "ja": "キャンセル"
+    },
+    "IDS_SCEN_TT_COOP": {
+      "h": "ee2a3db107807592",
+      "ja": "協力設定"
+    },
+    "IDS_SCEN_TT_EDGING_OFF": {
+      "h": "160075e705f78d83",
+      "ja": "自動縁取りをオンにする"
+    },
+    "IDS_SCEN_TT_EDGING_ON": {
+      "h": "206be7df639238b2",
+      "ja": "自動縁取りをオフにする"
+    },
+    "IDS_SCEN_TT_EXIT": {
+      "h": "bfdb4c43e61ef442",
+      "ja": "エディターを終了"
+    },
+    "IDS_SCEN_TT_FILE": {
+      "h": "a191c7ddbc9d0499",
+      "ja": "シナリオのロード/セーブ、または新規キャンペーンの作成"
+    },
+    "IDS_SCEN_TT_LIGHTING": {
+      "h": "97d4be8960698f97",
+      "ja": "条件"
+    },
+    "IDS_SCEN_TT_LIGHTING_LIGHTING": {
+      "h": "1a962d5f650276dc",
+      "ja": "0630～2029に使用する照明ファイル"
+    },
+    "IDS_SCEN_TT_LIGHTING_MINUTES": {
+      "h": "c23bec512fd89842",
+      "ja": "1ターンあたりの経過時間~0を入力すると時間が経過しなくなります"
+    },
+    "IDS_SCEN_TT_LIGHTING_NIGHT": {
+      "h": "c1149513a57b53e9",
+      "ja": "2230～0429に使用する照明ファイル"
+    },
+    "IDS_SCEN_TT_LIGHTING_TWILIGHT": {
+      "h": "d92e39e19c51a535",
+      "ja": "0430～0629、2030～2229に使用する照明ファイル"
+    },
+    "IDS_SCEN_TT_LOADSAVE_NEWCAMP": {
+      "h": "0e483095dc2f61bb",
+      "ja": "まったく新しいキャンペーンを作成"
+    },
+    "IDS_SCEN_TT_MORE": {
+      "h": "9e678599ea221d13",
+      "ja": "縁取りとスタイル"
+    },
+    "IDS_SCEN_TT_MORE_ALL_ROADS": {
+      "h": "8c48741c7fdc32cf",
+      "ja": "可能な限り連続した小道・道路・通りを作成し、既存のオーバーレイを上書きします"
+    },
+    "IDS_SCEN_TT_MORE_CLEAR_TERRAIN": {
+      "h": "16a7630f9d2ddff6",
+      "ja": "手動で配置したものを含め、すべての地面から縁とブレンドのオーバーレイを消去します"
+    },
+    "IDS_SCEN_TT_MORE_CLEAR_WATER": {
+      "h": "cbdd3ce8237be274",
+      "ja": "手動で配置したものを含め、すべての水面から縁のオーバーレイを消去します"
+    },
+    "IDS_SCEN_TT_MORE_CONVERT_STYLE": {
+      "h": "c45f2c5d861b041e",
+      "ja": "既存のマップ内容をこのスタイルに変換します。手動の縁取りや道路は失われる場合があります"
+    },
+    "IDS_SCEN_TT_MORE_EDGE_ALL": {
+      "h": "1e6132e3cb1ad967",
+      "ja": "すべての水域と地面を自動縁取りし、既存の縁とブレンドのオーバーレイを上書きします"
+    },
+    "IDS_SCEN_TT_NEW": {
+      "h": "0801d6f721f94993",
+      "ja": "新規マップを作成、またはこのマップをリサイズします"
+    },
+    "IDS_SCEN_TT_NEWMAP": {
+      "h": "dfeb6c9dd58e948e",
+      "ja": "空のマップを新規作成"
+    },
+    "IDS_SCEN_TT_OBJMODE": {
+      "h": "77a913612f5ae1e7",
+      "ja": "オブジェクト配置モード"
+    },
+    "IDS_SCEN_TT_PLUGIN": {
+      "h": "a95e3cf19b168be6",
+      "ja": "ツールとプラグイン"
+    },
+    "IDS_SCEN_TT_POINTS": {
+      "h": "e8c9bc4d97cc6adb",
+      "ja": "固定でない部隊に使えるポイント"
+    },
+    "IDS_SCEN_TT_POINTSDOWN": {
+      "h": "33d2fbb8f2ca434a",
+      "ja": "使えるポイントを減らす"
+    },
+    "IDS_SCEN_TT_POINTSUP": {
+      "h": "ec5c6b6a0b4f9df0",
+      "ja": "使えるポイントを増やす"
+    },
+    "IDS_SCEN_TT_REINF": {
+      "h": "135287b0862f09f9",
+      "ja": "援軍モード"
+    },
+    "IDS_SCEN_TT_REINF_EXPORT_BUTTON": {
+      "h": "59285341a1959269",
+      "ja": "スクリプト断片をファイルに書き出し、手動で組み込む"
+    },
+    "IDS_SCEN_TT_REINF_GROUP_NEXT": {
+      "h": "50d15053d64fcad9",
+      "ja": "次のグループ"
+    },
+    "IDS_SCEN_TT_REINF_GROUP_PREV": {
+      "h": "3746512ca32b17e7",
+      "ja": "前のグループ"
+    },
+    "IDS_SCEN_TT_REINF_SIDE_NEXT": {
+      "h": "195be400febe11f1",
+      "ja": "次の陣営"
+    },
+    "IDS_SCEN_TT_REINF_SIDE_PREV": {
+      "h": "4ada0ad785481069",
+      "ja": "前の陣営"
+    },
+    "IDS_SCEN_TT_REINF_TURN_NEXT": {
+      "h": "559a385d42f2e069",
+      "ja": "到着を遅くする"
+    },
+    "IDS_SCEN_TT_REINF_TURN_PREV": {
+      "h": "cad305f60275b5f9",
+      "ja": "到着を早くする"
+    },
+    "IDS_SCEN_TT_RESIZEMAP": {
+      "h": "acaa4b693d1c5d15",
+      "ja": "現在のマップをリサイズ"
+    },
+    "IDS_SCEN_TT_SIDE0": {
+      "h": "38b263e783cd3788",
+      "ja": "陣営0の陣営ID"
+    },
+    "IDS_SCEN_TT_SIDE1": {
+      "h": "aa6f94faa0a2d30d",
+      "ja": "陣営1の陣営ID"
+    },
+    "IDS_SCEN_TT_SQUAD_TEX": {
+      "h": "c0e4cd18e98f4245",
+      "ja": "部隊テクスチャ"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER": {
+      "h": "1fd44a6f958ec2bc",
+      "ja": "テキストマーカーモード"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_COLOUR": {
+      "h": "35e5520e4ada0991",
+      "ja": "RRGGBB形式の色"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_COLOUR_NEXT": {
+      "h": "d39e24b26ca5e63b",
+      "ja": "次の色"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_COLOUR_PREV": {
+      "h": "328e3dbe4a545217",
+      "ja": "前の色"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_DELETE_BUTTON": {
+      "h": "d598c137e39a426a",
+      "ja": "現在のテキストマーカーを削除"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_FONT": {
+      "h": "305890e1827845fc",
+      "ja": "テキストマーカーのフォント"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_FONT_NEXT": {
+      "h": "533b02a0398fbbe2",
+      "ja": "次のフォント"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_FONT_PREV": {
+      "h": "8d023163430e9be0",
+      "ja": "前のフォント"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_ID": {
+      "h": "017bd144590080e7",
+      "ja": "スクリプトID"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_NEW_BUTTON": {
+      "h": "44a2b885f6f65761",
+      "ja": "新規テキストマーカーを作成"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_NEW_STRING_BUTTON": {
+      "h": "6fc1ea27f49fcc83",
+      "ja": "このマーカー用の新しい文字列を作成"
+    },
+    "IDS_SCEN_TT_TEXT_MARKER_PLACE_BUTTON": {
+      "h": "e08de4b07671845c",
+      "ja": "現在のテキストマーカーを配置/移動（Shiftで微調整）"
+    },
+    "IDS_SCEN_TT_TILEMODE": {
+      "h": "ba788524d7704b3a",
+      "ja": "タイル配置モード"
+    },
+    "IDS_SCEN_TT_UI_WIZ": {
+      "h": "62addd841ccdc162",
+      "ja": "シナリオ説明エクスポーター"
+    },
+    "IDS_SCEN_TT_UNITMODE": {
+      "h": "3140ad933e931e54",
+      "ja": "部隊配置モード"
+    },
+    "IDS_SCN_ENEMY_ARMY_ROUTED_BP0TEXT": {
+      "h": "eba46f97e2a7cd44",
+      "ja": "敵軍は完全に敗走した。"
+    },
+    "IDS_SCN_LOSING_DRAW_LOSS_BP0TEXT": {
+      "h": "215c51b632f5949c",
+      "ja": "夜まで持ちこたえて敗北は免れたが、夜のうちに撤退せねばならず、戦場は敵の手に残る。"
+    },
+    "IDS_SCN_LOSING_DRAW_WIN_BP0TEXT": {
+      "h": "07fdeb4af7184d87",
+      "ja": "夜まで持ちこたえて敗北を免れた。闇に紛れて軍を撤退させることができる。"
+    },
+    "IDS_SCN_LOSING_MUTUAL_DEFEAT_LOSS_BP0TEXT": {
+      "h": "da2130913324af9e",
+      "ja": "どちらの軍にも戦い続ける気力はなく、双方が示し合わせたかのように戦闘を離脱した。夜のうちに撤退せねばならず、戦場は敵の手に残る。"
+    },
+    "IDS_SCN_LOSING_MUTUAL_DEFEAT_WIN_BP0TEXT": {
+      "h": "29c3abd9e78363bd",
+      "ja": "どちらの軍にも戦い続ける気力はなく、双方が示し合わせたかのように戦闘を離脱した。闇に紛れて軍を撤退させることができる。"
+    },
+    "IDS_SCN_MP_ADJUSTED_DEFEAT_BP0TEXT": {
+      "h": "5d7350adf6994065",
+      "ja": "敵を戦場から退却させたが、損害があまりに大きく、戦略的敗北とみなさざるを得ない。"
+    },
+    "IDS_SCN_MP_ADJUSTED_VICTORY_BP0TEXT": {
+      "h": "cf5e0b2a7c977f8e",
+      "ja": "軍は退却を余儀なくされた。しかし敵に十分な損害を与えており、戦略的勝利とみなせる。"
+    },
+    "IDS_SCN_NIGHTFALL_ENDS_SLAUGHTER_BP0TEXT": {
+      "h": "6a7d25611b454b93",
+      "ja": "夜の訪れが殺戮に終止符を打った。"
+    },
+    "IDS_SCN_NO_ORDERS_BP0TEXT": {
+      "h": "ca96a8666bacdd46",
+      "ja": "次のターンまで、部隊に命令を伝えることはできない。"
+    },
+    "IDS_SCN_OVERALL_DEFEAT_BP0TEXT": {
+      "h": "f6a74a4d10c18d46",
+      "ja": "軍は戦意を失った。あなたの敗北だ。"
+    },
+    "IDS_SCN_OVERALL_VICTORY_BP0TEXT": {
+      "h": "95854e721623484a",
+      "ja": "敵は戦意を失った。あなたの勝利だ。"
+    },
+    "IDS_SCN_PLAYON_OFF": {
+      "h": "87adf438d2fe4f12",
+      "ja": "名誉は満たされた。殺戮を終わらせよう。"
+    },
+    "IDS_SCN_PLAYON_ON": {
+      "h": "1a3118c7a6d51f50",
+      "ja": "敵の部隊を一つたりとも無傷で戦場から去らせはしない。"
+    },
+    "IDS_SCN_WINNING_DRAW_LOSS_BP0TEXT": {
+      "h": "d4b260cae3e6870e",
+      "ja": "夜が訪れるまでに敵を撃破できませんでした。後退して態勢を立て直さなければなりません。"
+    },
+    "IDS_SCN_WINNING_DRAW_WIN_BP0TEXT": {
+      "h": "f59486bade55de9c",
+      "ja": "夜の訪れが敵を完全な敗北から救った。だが、夜のうちに撤退するなら、少なくとも戦場を確保した名誉は得られる。"
+    },
+    "IDS_SCN_WINNING_MUTUAL_DEFEAT_LOSS_BP0TEXT": {
+      "h": "683731b33acb2af5",
+      "ja": "どちらの軍にも戦い続ける気力はなく、双方が示し合わせたかのように戦闘を離脱した。敵は夜のうちに逃れることができるだろう。"
+    },
+    "IDS_SCN_WINNING_MUTUAL_DEFEAT_WIN_BP0TEXT": {
+      "h": "85969f2be07b3b3b",
+      "ja": "どちらの軍にも戦い続ける気力はなく、双方が示し合わせたかのように戦闘を離脱した。ただし、敵が夜のうちに撤退するなら、少なくとも戦場を確保した名誉は得られる。"
+    },
+    "IDS_SELECT": {
+      "h": "2a78025de6aae5e7",
+      "ja": "選択"
+    },
+    "IDS_SELECT_UNIT": {
+      "h": "758a6c7817b3e92e",
+      "ja": "部隊を選択"
+    },
+    "IDS_SERIAL_CHOOSE": {
+      "h": "98178e370d3815d0",
+      "ja": "下のドロップダウンリストから、シリアルを入力する拡張を選択してください。"
+    },
+    "IDS_SERIAL_DONE": {
+      "h": "11a6767d5674c7e4",
+      "ja": "完了"
+    },
+    "IDS_SERIAL_ENTRY": {
+      "h": "9caaf349d44f412f",
+      "ja": "下に拡張のシリアルを入力してください。内容が正しければ「シリアル登録」をクリックしてください。"
+    },
+    "IDS_SERIAL_ERROR_EMPTY": {
+      "h": "ad120006c6341769",
+      "ja": "シリアルが入力されていません。指定のテキストボックスにシリアルを入力してください。"
+    },
+    "IDS_SERIAL_ERROR_FAILED": {
+      "h": "ce3c2a4a62494127",
+      "ja": "必要な情報のインストールに失敗しました。解決方法はサポートフォーラム www.slitherine.com をご覧ください"
+    },
+    "IDS_SERIAL_ERROR_INVALID": {
+      "h": "e924c0c47b88d10e",
+      "ja": "入力されたシリアルは、選択した拡張の有効なコードではありません。"
+    },
+    "IDS_SERIAL_GO": {
+      "h": "b2a0c074834eb70f",
+      "ja": "シリアル登録"
+    },
+    "IDS_SERIAL_NONE": {
+      "h": "8bae61e0c65725a4",
+      "ja": "すべての拡張が正常に登録されています。これ以上のシリアルは不要です。"
+    },
+    "IDS_SERIAL_REGISTERED": {
+      "h": "cee1697d2418a7e0",
+      "ja": "登録済み"
+    },
+    "IDS_SERIAL_SUCCESS": {
+      "h": "aa04203e94b941ca",
+      "ja": "拡張が正常に有効化されました。ゲームを再起動すると利用できます。"
+    },
+    "IDS_SERIAL_TITLE": {
+      "h": "62c569807e33045f",
+      "ja": "シリアル番号入力"
+    },
+    "IDS_SHOW_ALL": {
+      "h": "e1c32645f2f85a25",
+      "ja": "すべて表示"
+    },
+    "IDS_SKIRMISH": {
+      "h": "563370a7b0ef8fea",
+      "ja": "マルチプレイ"
+    },
+    "IDS_SKIRMISH_ARMYLIST": {
+      "h": "499b8fd88d7c1559",
+      "ja": "軍リスト"
+    },
+    "IDS_SKIRMISH_ARMYLISTFILTER": {
+      "h": "f283152e30f68a6a",
+      "ja": "軍リストを絞り込み"
+    },
+    "IDS_SKIRMISH_ARMYLISTSELECT": {
+      "h": "ad3f3cc51e5bc92d",
+      "ja": "兵力自動選択"
+    },
+    "IDS_SKIRMISH_ARMYLIST_RANDOM1": {
+      "h": "9be129f231449e33",
+      "ja": "おまかせ"
+    },
+    "IDS_SKIRMISH_CAMPAIGN": {
+      "h": "6c5b55191a841dea",
+      "ja": "キャンペーンを変更..."
+    },
+    "IDS_SKIRMISH_CREATE": {
+      "h": "4759498ac2a719c6",
+      "ja": "作成"
+    },
+    "IDS_SKIRMISH_CUSTOM_0_0": {
+      "h": "67bc484430fe87ba",
+      "ja": "ランダム"
+    },
+    "IDS_SKIRMISH_CUSTOM_0_1": {
+      "h": "85a39ab345d672ff",
+      "ja": "はい"
+    },
+    "IDS_SKIRMISH_CUSTOM_0_2": {
+      "h": "1ea442a134b2a184",
+      "ja": "いいえ"
+    },
+    "IDS_SKIRMISH_CUSTOM_0_DESC": {
+      "h": "2e996c751ec86a5c",
+      "ja": "川"
+    },
+    "IDS_SKIRMISH_DAMAGE": {
+      "h": "0c874f581a4534f1",
+      "ja": "損害"
+    },
+    "IDS_SKIRMISH_DATE": {
+      "h": "99c40ab405926cb5",
+      "ja": "日付"
+    },
+    "IDS_SKIRMISH_ENEMYFLANKMARCHARRIVED_BP0TEXT": {
+      "h": "8715148aeefb087b",
+      "ja": "敵の迂回部隊が戦場に到着した！"
+    },
+    "IDS_SKIRMISH_ENEMYFLANKMARCHFORCEDBACK_BP0TEXT": {
+      "h": "901786812a635a20",
+      "ja": "味方の迂回部隊が戦場に到着し、敵の迂回部隊を押し返した！"
+    },
+    "IDS_SKIRMISH_ENEMY_FLANK_MARCH_INTRO": {
+      "h": "c05878a492010c59",
+      "ja": "敵が迂回部隊を送り込んだ可能性があるが、どちらの側面が脅かされているかはまだ分からない。"
+    },
+    "IDS_SKIRMISH_ENEMY_REINFORCEMENTS_INTRO": {
+      "h": "ac59d75282d73507",
+      "ja": "敵軍が分断されているところを捉えた。夜になる前に撃破せねばならない。さもなくば敵は合流し、我が軍を上回ることになる。それでも、分遣された敵の一部は夜までに到着するかもしれない。"
+    },
+    "IDS_SKIRMISH_FLANK_FORCE_INTRO": {
+      "h": "fed75701d6647b36",
+      "ja": "あなたは"
+    },
+    "IDS_SKIRMISH_FLANK_FORCE_LEFT": {
+      "h": "059b34fe24e13c71",
+      "ja": "部隊を左側面への迂回行軍に送りました。"
+    },
+    "IDS_SKIRMISH_FLANK_FORCE_RIGHT": {
+      "h": "fd939ad28d321824",
+      "ja": "部隊を右側面への迂回行軍に送りました。"
+    },
+    "IDS_SKIRMISH_FORCESELECT": {
+      "h": "a1531d2f0d67198c",
+      "ja": "兵力選択"
+    },
+    "IDS_SKIRMISH_FORCESELECT_0": {
+      "h": "0286249762f7c943",
+      "ja": "自動"
+    },
+    "IDS_SKIRMISH_FORCESELECT_1": {
+      "h": "a52ace420f2175d0",
+      "ja": "すべて"
+    },
+    "IDS_SKIRMISH_FORCESIZE": {
+      "h": "02c5e7656235d377",
+      "ja": "兵力規模"
+    },
+    "IDS_SKIRMISH_FORCESIZE_0": {
+      "h": "f1517403368b98dd",
+      "ja": "極小"
+    },
+    "IDS_SKIRMISH_FORCESIZE_1": {
+      "h": "5263293fc202649b",
+      "ja": "小"
+    },
+    "IDS_SKIRMISH_FORCESIZE_2": {
+      "h": "8e588cd187741f1c",
+      "ja": "中"
+    },
+    "IDS_SKIRMISH_FORCESIZE_3": {
+      "h": "ab80540d98d27456",
+      "ja": "大"
+    },
+    "IDS_SKIRMISH_FORCESIZE_4": {
+      "h": "9e4f3ad5d38637ea",
+      "ja": "極大"
+    },
+    "IDS_SKIRMISH_FORCESIZE_99": {
+      "h": "494ca78f7374e46f",
+      "ja": "カスタム"
+    },
+    "IDS_SKIRMISH_FORTIFICATION": {
+      "h": "9aacedb0ef278426",
+      "ja": "要塞"
+    },
+    "IDS_SKIRMISH_MAPSIZE": {
+      "h": "5539380ce3cff973",
+      "ja": "マップサイズ"
+    },
+    "IDS_SKIRMISH_MAPSIZE_0": {
+      "h": "26d5d3438883ccc7",
+      "ja": "極狭"
+    },
+    "IDS_SKIRMISH_MAPSIZE_1": {
+      "h": "ba227109ba7edbb4",
+      "ja": "狭い"
+    },
+    "IDS_SKIRMISH_MAPSIZE_2": {
+      "h": "8e588cd187741f1c",
+      "ja": "中"
+    },
+    "IDS_SKIRMISH_MAPSIZE_3": {
+      "h": "147170e793c6e58f",
+      "ja": "広い"
+    },
+    "IDS_SKIRMISH_MAPSIZE_4": {
+      "h": "93e799b81af8061d",
+      "ja": "極広"
+    },
+    "IDS_SKIRMISH_MAPSIZE_99": {
+      "h": "494ca78f7374e46f",
+      "ja": "カスタム"
+    },
+    "IDS_SKIRMISH_OPEN": {
+      "h": "c73b8ce361cfc727",
+      "ja": "開放度"
+    },
+    "IDS_SKIRMISH_OWNFLANKMARCHARRIVED_BP0TEXT": {
+      "h": "1d95f60a09089267",
+      "ja": "味方の迂回部隊が戦場に到着した！"
+    },
+    "IDS_SKIRMISH_OWNFLANKMARCHFORCEDBACK_BP0TEXT": {
+      "h": "f7f500ed365a1a46",
+      "ja": "味方の迂回部隊が、敵の迂回部隊に押されて戦場に戻された！"
+    },
+    "IDS_SKIRMISH_OWN_REINFORCEMENTS_INTRO": {
+      "h": "033ec4afd906324f",
+      "ja": "援軍が来る予定だ。戦況を覆すのに間に合う者もいるだろうが、夜まで持ちこたえれば全軍を合流させ、敵を上回ることができる。"
+    },
+    "IDS_SKIRMISH_PLAYER": {
+      "h": "77da970356f827fe",
+      "ja": "プレイヤー陣営"
+    },
+    "IDS_SKIRMISH_PLAYER_MP": {
+      "h": "385b8ca11d8c0f84",
+      "ja": "先手プレイヤー陣営"
+    },
+    "IDS_SKIRMISH_POINTS": {
+      "h": "993e4a08bd4969f6",
+      "ja": "兵力ポイント"
+    },
+    "IDS_SKIRMISH_REINFORCE": {
+      "h": "66c6d3c2c45da50c",
+      "ja": "援軍"
+    },
+    "IDS_SKIRMISH_REINFORCEMENTSENEMY1_BP0TEXT": {
+      "h": "c0560e017b4f42bf",
+      "ja": "敵の援軍が到着した！"
+    },
+    "IDS_SKIRMISH_REINFORCEMENTSENEMY2_BP0TEXT": {
+      "h": "413120d7bcc0ab97",
+      "ja": "さらに敵の援軍が到着した！"
+    },
+    "IDS_SKIRMISH_REINFORCEMENTSOWN1_BP0TEXT": {
+      "h": "ad38704141394934",
+      "ja": "援軍が到着しました！"
+    },
+    "IDS_SKIRMISH_REINFORCEMENTSOWN2_BP0TEXT": {
+      "h": "8c7895fe9fe11ef5",
+      "ja": "さらに援軍が到着した！"
+    },
+    "IDS_SKIRMISH_STYLE": {
+      "h": "7e744141b40ea550",
+      "ja": "スタイル"
+    },
+    "IDS_SKIRMISH_TURN_LIMIT": {
+      "h": "084572ce80afc1e4",
+      "ja": "ターン制限"
+    },
+    "IDS_SKIRMISH_TYPE_0": {
+      "h": "df25c3aeb12f877c",
+      "ja": "野戦"
+    },
+    "IDS_SKIRMISH_TYPE_1": {
+      "h": "22d98020c33dc883",
+      "ja": "援軍（敵）"
+    },
+    "IDS_SKIRMISH_TYPE_2": {
+      "h": "62f669c88a9c8007",
+      "ja": "援軍（味方）"
+    },
+    "IDS_SKIRMISH_TYPE_3": {
+      "h": "5edc44665e5e06ca",
+      "ja": "迂回行軍を送る"
+    },
+    "IDS_SQUADTYPE0": {
+      "h": "499924f23ce43693",
+      "ja": "不屈の歩兵"
+    },
+    "IDS_SQUADTYPE1": {
+      "h": "5223665978b3960e",
+      "ja": "重装歩兵"
+    },
+    "IDS_SQUADTYPE10": {
+      "h": "4714a1a29c6e482f",
+      "ja": "軽砲"
+    },
+    "IDS_SQUADTYPE15": {
+      "h": "a770ab673ca83e1b",
+      "ja": "軽騎兵"
+    },
+    "IDS_SQUADTYPE16": {
+      "h": "5771ec1e288af287",
+      "ja": "騎兵"
+    },
+    "IDS_SQUADTYPE18": {
+      "h": "8f1d8beb1bbbc16d",
+      "ja": "ラクダ兵"
+    },
+    "IDS_SQUADTYPE19": {
+      "h": "4b3677ab651c4b93",
+      "ja": "象"
+    },
+    "IDS_SQUADTYPE2": {
+      "h": "7cda14688a81322b",
+      "ja": "混成歩兵"
+    },
+    "IDS_SQUADTYPE20": {
+      "h": "e99c90db87c0e400",
+      "ja": "輜重隊"
+    },
+    "IDS_SQUADTYPE21": {
+      "h": "90406b7d6704fb3b",
+      "ja": "ボート"
+    },
+    "IDS_SQUADTYPE22": {
+      "h": "40970cf7b5e2e4de",
+      "ja": "船"
+    },
+    "IDS_SQUADTYPE3": {
+      "h": "ed5fc9f1c56dc315",
+      "ja": "中装歩兵"
+    },
+    "IDS_SQUADTYPE4": {
+      "h": "3fae3f8daeddc90e",
+      "ja": "戦士"
+    },
+    "IDS_SQUADTYPE5": {
+      "h": "5a7498cc9ab8dba1",
+      "ja": "軽歩兵"
+    },
+    "IDS_SQUADTYPE7": {
+      "h": "15e5c91a8167622d",
+      "ja": "暴徒"
+    },
+    "IDS_SQUADTYPE8": {
+      "h": "036ac3f613ac81e5",
+      "ja": "戦闘馬車"
+    },
+    "IDS_SQUADTYPE9": {
+      "h": "6689b19f22eb8c77",
+      "ja": "砲兵"
+    },
+    "IDS_SQUAD_TYPE_ARTILLERY": {
+      "h": "6689b19f22eb8c77",
+      "ja": "砲兵"
+    },
+    "IDS_SQUAD_TYPE_BATTLE_WAGONS": {
+      "h": "036ac3f613ac81e5",
+      "ja": "戦闘馬車"
+    },
+    "IDS_SQUAD_TYPE_BOAT": {
+      "h": "90406b7d6704fb3b",
+      "ja": "ボート"
+    },
+    "IDS_SQUAD_TYPE_CAMELRY": {
+      "h": "8f1d8beb1bbbc16d",
+      "ja": "ラクダ兵"
+    },
+    "IDS_SQUAD_TYPE_CAVALRY": {
+      "h": "5771ec1e288af287",
+      "ja": "騎兵"
+    },
+    "IDS_SQUAD_TYPE_ELEPHANTS": {
+      "h": "4b3677ab651c4b93",
+      "ja": "象"
+    },
+    "IDS_SQUAD_TYPE_HEAVY_FOOT": {
+      "h": "5223665978b3960e",
+      "ja": "重装歩兵"
+    },
+    "IDS_SQUAD_TYPE_LIGHT_ARTILLERY": {
+      "h": "4714a1a29c6e482f",
+      "ja": "軽砲"
+    },
+    "IDS_SQUAD_TYPE_LIGHT_FOOT": {
+      "h": "5a7498cc9ab8dba1",
+      "ja": "軽歩兵"
+    },
+    "IDS_SQUAD_TYPE_LIGHT_HORSE": {
+      "h": "a770ab673ca83e1b",
+      "ja": "軽騎兵"
+    },
+    "IDS_SQUAD_TYPE_MEDIUM_FOOT": {
+      "h": "ed5fc9f1c56dc315",
+      "ja": "中装歩兵"
+    },
+    "IDS_SQUAD_TYPE_MIXED_FOOT": {
+      "h": "7cda14688a81322b",
+      "ja": "混成歩兵"
+    },
+    "IDS_SQUAD_TYPE_MOB": {
+      "h": "15e5c91a8167622d",
+      "ja": "暴徒"
+    },
+    "IDS_SQUAD_TYPE_SHIP": {
+      "h": "40970cf7b5e2e4de",
+      "ja": "船"
+    },
+    "IDS_SQUAD_TYPE_TRAIN": {
+      "h": "e99c90db87c0e400",
+      "ja": "輜重隊"
+    },
+    "IDS_SQUAD_TYPE_WARRIORS": {
+      "h": "3fae3f8daeddc90e",
+      "ja": "戦士"
+    },
+    "IDS_START": {
+      "h": "e4bb9f1ece9af926",
+      "ja": "開始"
+    },
+    "IDS_STARTOF": {
+      "h": "df2f7f127d584d9d",
+      "ja": "の開始時"
+    },
+    "IDS_STRING_OFF": {
+      "h": "ca7981b46ecf2c17",
+      "ja": "オフ"
+    },
+    "IDS_STRING_ON": {
+      "h": "130011756125313c",
+      "ja": "オン"
+    },
+    "IDS_TERRAIN_BUILDING": {
+      "h": "87c5912f2cefdf9d",
+      "ja": "建物"
+    },
+    "IDS_TERRAIN_BUILTUPAREA": {
+      "h": "42fa8268cd6bf6c7",
+      "ja": "市街地"
+    },
+    "IDS_TERRAIN_CLIFF": {
+      "h": "1a06a61d02db7796",
+      "ja": "崖"
+    },
+    "IDS_TERRAIN_DEADGROUND": {
+      "h": "8aa0cf29b162ca64",
+      "ja": "死角"
+    },
+    "IDS_TERRAIN_DEEPWATER": {
+      "h": "c30369e3273bc87d",
+      "ja": "深い水"
+    },
+    "IDS_TERRAIN_DIFFICULTSLOPE": {
+      "h": "b3786e509a50e2bd",
+      "ja": "急斜面"
+    },
+    "IDS_TERRAIN_DUNE": {
+      "h": "544a557f0c84d74c",
+      "ja": "砂丘"
+    },
+    "IDS_TERRAIN_ENCLOSED": {
+      "h": "037ef7f04300fea7",
+      "ja": "囲い地"
+    },
+    "IDS_TERRAIN_FOREST": {
+      "h": "b59c32d835b41d68",
+      "ja": "森"
+    },
+    "IDS_TERRAIN_HEAVYFORTIFICATIONS": {
+      "h": "6dd192db3eef865b",
+      "ja": "重防御施設"
+    },
+    "IDS_TERRAIN_HIGHVEGETATION": {
+      "h": "5516f3470f709ebc",
+      "ja": "高い植生"
+    },
+    "IDS_TERRAIN_LIGHTFORTIFICATIONS": {
+      "h": "d2b84904641f7442",
+      "ja": "軽防御施設"
+    },
+    "IDS_TERRAIN_MARSH": {
+      "h": "9c342342dfac15dd",
+      "ja": "湿地"
+    },
+    "IDS_TERRAIN_MEDIUMFORTIFICATIONS": {
+      "h": "8a824217ef0a431c",
+      "ja": "中防御施設"
+    },
+    "IDS_TERRAIN_OPENGROUND": {
+      "h": "a0e70f5fa142bd6d",
+      "ja": "開けた地形"
+    },
+    "IDS_TERRAIN_POLDER": {
+      "h": "d39f1c8346b07d05",
+      "ja": "ポルダー"
+    },
+    "IDS_TERRAIN_RAISEDGROUND": {
+      "h": "2e9236be76453612",
+      "ja": "高台"
+    },
+    "IDS_TERRAIN_RAISEDROADS": {
+      "h": "2158eff9e67b8435",
+      "ja": "盛り土道路"
+    },
+    "IDS_TERRAIN_RAISEDTRACKS": {
+      "h": "6effdb64fe5527ec",
+      "ja": "盛り土小道"
+    },
+    "IDS_TERRAIN_ROADS": {
+      "h": "02e78db22d1c2215",
+      "ja": "道路"
+    },
+    "IDS_TERRAIN_ROUGHGROUND": {
+      "h": "d52c5b24f182a3df",
+      "ja": "荒れ地"
+    },
+    "IDS_TERRAIN_STREAM": {
+      "h": "1eec3071dd26e224",
+      "ja": "小川"
+    },
+    "IDS_TERRAIN_STREAMDEEP": {
+      "h": "11d5fcf19f963a24",
+      "ja": "深い小川"
+    },
+    "IDS_TERRAIN_STREAMMEDIUM": {
+      "h": "cc94ea22437a50cc",
+      "ja": "大きな小川"
+    },
+    "IDS_TERRAIN_STYLE_GENERIC": {
+      "h": "0228c6d48ecf92b9",
+      "ja": "汎用"
+    },
+    "IDS_TERRAIN_STYLE_NORTHERNEUROPE": {
+      "h": "d03cab993bc2e53e",
+      "ja": "北ヨーロッパ"
+    },
+    "IDS_TERRAIN_STYLE_NOSTYLE": {
+      "h": "ae25d6481fc1741f",
+      "ja": "クラシック"
+    },
+    "IDS_TERRAIN_STYLE_RUSSIA": {
+      "h": "33a3d8ed92b0709b",
+      "ja": "ロシア"
+    },
+    "IDS_TERRAIN_STYLE_RUSSIA_SNOW": {
+      "h": "7c55e15ec652ab5c",
+      "ja": "ロシア（雪）"
+    },
+    "IDS_TERRAIN_STYLE_SOUTHERNEUROPE": {
+      "h": "aaf8c23d1c102c4e",
+      "ja": "南ヨーロッパ"
+    },
+    "IDS_TERRAIN_TRACKS": {
+      "h": "88980154513d7413",
+      "ja": "小道"
+    },
+    "IDS_TERRAIN_TRENCH": {
+      "h": "e1d2439aa6241a93",
+      "ja": "塹壕"
+    },
+    "IDS_TERRAIN_VINEYARD": {
+      "h": "4a36824c4fadf7a6",
+      "ja": "ブドウ畑"
+    },
+    "IDS_TERRAIN_WATER": {
+      "h": "7ca7dea906800f87",
+      "ja": "水"
+    },
+    "IDS_TERRAIN_WRECK": {
+      "h": "5fa0b7302d7b08b7",
+      "ja": "残骸"
+    },
+    "IDS_TIME_DAWN": {
+      "h": "0dfd8feb99c09519",
+      "ja": "夜明け"
+    },
+    "IDS_TIME_DAWN_BEGINS": {
+      "h": "5396b96944ec49a1",
+      "ja": "夜明け開始："
+    },
+    "IDS_TIME_DAY": {
+      "h": "30dfa1dd5d120984",
+      "ja": "昼間"
+    },
+    "IDS_TIME_DAY_BEGINS": {
+      "h": "dfd55168dc5ec68c",
+      "ja": "昼開始："
+    },
+    "IDS_TIME_DUSK": {
+      "h": "abd7160c1f46a064",
+      "ja": "夕暮れ"
+    },
+    "IDS_TIME_DUSK_BEGINS": {
+      "h": "bfa1d4b7dd44a7df",
+      "ja": "夕暮れ開始："
+    },
+    "IDS_TIME_NIGHT": {
+      "h": "4e9f8db8242b57e7",
+      "ja": "夜"
+    },
+    "IDS_TIME_NIGHT_BEGINS": {
+      "h": "5941e0977f03ca2e",
+      "ja": "夜開始："
+    },
+    "IDS_TIME_TURNS": {
+      "h": "53cf0c9bbf40a04a",
+      "ja": "ターン"
+    },
+    "IDS_TOTAL_ORIGINAL_STRENGTH": {
+      "h": "7e7b0e56143e97e9",
+      "ja": "当初兵力"
+    },
+    "IDS_TT_ABOVE_AVERAGE": {
+      "h": "8b97b4fde76ce28b",
+      "ja": "平均以上"
+    },
+    "IDS_TT_APPLY": {
+      "h": "97a5e41b45ddd2b2",
+      "ja": "適用"
+    },
+    "IDS_TT_AP_DIFFBONUS": {
+      "h": "e44262bb81145e4e",
+      "ja": "難易度補正：+"
+    },
+    "IDS_TT_ARMOUR": {
+      "h": "642ebd131f30be5b",
+      "ja": "装甲"
+    },
+    "IDS_TT_ARMOUR_ADVANTAGE": {
+      "h": "8e68dfd73a0c029d",
+      "ja": "装甲優位"
+    },
+    "IDS_TT_ARMOUR_LONG": {
+      "h": "0ec1f9ed4e8e9596",
+      "ja": "遠距離での装甲歩兵"
+    },
+    "IDS_TT_ARTILLERY": {
+      "h": "6689b19f22eb8c77",
+      "ja": "砲兵"
+    },
+    "IDS_TT_AT": {
+      "h": "b1d6b91b67c2afa5",
+      "ja": "対"
+    },
+    "IDS_TT_AVERAGE": {
+      "h": "b38ae2c5b84529e8",
+      "ja": "標準"
+    },
+    "IDS_TT_BELOW_AVERAGE": {
+      "h": "8a327ce10ead88ce",
+      "ja": "平均以下"
+    },
+    "IDS_TT_BREAK_ON_IMPACT": {
+      "h": "5c7c4b655a4fc044",
+      "ja": "（側面・背面突撃：敵は接触時に崩れます）"
+    },
+    "IDS_TT_CANNOTSHOOT": {
+      "h": "5428eaff859f4cab",
+      "ja": "射撃不可："
+    },
+    "IDS_TT_CANNOTSHOOTMOVED": {
+      "h": "c67cd3e3297c7dd7",
+      "ja": "移動後は射撃できません"
+    },
+    "IDS_TT_CANNOTTURN_PRIORITY": {
+      "h": "0f86dffd13a5195e",
+      "ja": "優先敵から背を向ける静止旋回はできません（側面の脅威を減らす場合を除く）"
+    },
+    "IDS_TT_CANNOTUNLOAD": {
+      "h": "5d2339e5083ce200",
+      "ja": "ここには配置できません"
+    },
+    "IDS_TT_CANNOT_CONTROL": {
+      "h": "2764cedc4bfaa792",
+      "ja": "指揮不可"
+    },
+    "IDS_TT_CANTCHARGEEVER": {
+      "h": "bb636421e9325f6b",
+      "ja": "突撃は一切できません"
+    },
+    "IDS_TT_CANTCHARGEFRAGMENTED": {
+      "h": "699bdfcfe93f73eb",
+      "ja": "崩壊寸前の部隊は突撃できません"
+    },
+    "IDS_TT_CANTCHARGETHISTYPE": {
+      "h": "b456553bdb9bf6a1",
+      "ja": "その目標種別には突撃できません"
+    },
+    "IDS_TT_CHANCETOHIT": {
+      "h": "3af008d331adad32",
+      "ja": "命中率："
+    },
+    "IDS_TT_CHANCETOKILL": {
+      "h": "fc900f16269927e3",
+      "ja": "総合撃破率："
+    },
+    "IDS_TT_CHANCETOPEN": {
+      "h": "23afac79853c1798",
+      "ja": "貫通率："
+    },
+    "IDS_TT_CHARGE": {
+      "h": "ff9f88ce353a2228",
+      "ja": "突撃"
+    },
+    "IDS_TT_CLAIM": {
+      "h": "c52b43461c63c76e",
+      "ja": "放棄を主張してこのゲームを終了する"
+    },
+    "IDS_TT_COMBAT_REPORTS": {
+      "h": "916c7aefab016daa",
+      "ja": "接近戦レポートの表示切替"
+    },
+    "IDS_TT_COMBAT_STRENGTH_MODIFIER": {
+      "h": "2dac3d4d206615e3",
+      "ja": "戦闘力修正"
+    },
+    "IDS_TT_COMPASS": {
+      "h": "f082ac980336071f",
+      "ja": "コンパス"
+    },
+    "IDS_TT_CPF": {
+      "h": "f7d2e46cac3cdfb9",
+      "ja": "キャンペーンパッケージファイル（CPF）を作成"
+    },
+    "IDS_TT_CUSTOMDOWNLOAD": {
+      "h": "25e31b9eab90a01c",
+      "ja": "インターネットからキャンペーンパッケージをダウンロード"
+    },
+    "IDS_TT_DEFENDING_FORTIFICATIONS": {
+      "h": "727f651f09835969",
+      "ja": "防衛側の築城"
+    },
+    "IDS_TT_DELETE_CONTENT": {
+      "h": "f2cab6fb767655a0",
+      "ja": "このキャンペーンをコンピューターから削除"
+    },
+    "IDS_TT_DEMORALISED": {
+      "h": "86b229ee48f2c1a7",
+      "ja": "士気喪失"
+    },
+    "IDS_TT_DEPLOY": {
+      "h": "613c548adc0769ab",
+      "ja": "ここに配置"
+    },
+    "IDS_TT_DISHEARTENED": {
+      "h": "d5b0e46e3371ca0c",
+      "ja": "戦意低下"
+    },
+    "IDS_TT_DOWNLOAD_CONTENT": {
+      "h": "e56e732d3ee362b3",
+      "ja": "コミュニティシナリオをダウンロード"
+    },
+    "IDS_TT_DOWNLOAD_THIS": {
+      "h": "17da66bfab03e5da",
+      "ja": "選択したキャンペーンをダウンロード"
+    },
+    "IDS_TT_DRAW": {
+      "h": "61517c08b3bf84b4",
+      "ja": "引き分け"
+    },
+    "IDS_TT_EFFECTIVE": {
+      "h": "46e0876178516073",
+      "ja": "有効"
+    },
+    "IDS_TT_ELITE": {
+      "h": "1d6953e03ac29b9a",
+      "ja": "精鋭"
+    },
+    "IDS_TT_ENEMY": {
+      "h": "0021d5fe20a08754",
+      "ja": "敵"
+    },
+    "IDS_TT_ENTHUSIASTIC": {
+      "h": "2da186d578f2cd83",
+      "ja": "意気軒昂"
+    },
+    "IDS_TT_EQUIVALENT": {
+      "h": "3faeafdc1b279cd1",
+      "ja": "相当："
+    },
+    "IDS_TT_EXIT_MP": {
+      "h": "9ffc984535e21df3",
+      "ja": "マルチプレイを終了"
+    },
+    "IDS_TT_FIXED": {
+      "h": "1246fc93bca00b90",
+      "ja": "固定"
+    },
+    "IDS_TT_FLANKREAR_ATTACK": {
+      "h": "fe57b452ffe6e1d9",
+      "ja": "側面/背面攻撃"
+    },
+    "IDS_TT_FOOT": {
+      "h": "2417736088433b42",
+      "ja": "歩兵"
+    },
+    "IDS_TT_FORT_INFO_HEAVY": {
+      "h": "c995eabb7c86b605",
+      "ja": "攻撃は極めて危険です。"
+    },
+    "IDS_TT_FORT_INFO_MEDIUM": {
+      "h": "a585cc549ad77015",
+      "ja": "騎乗兵と密集隊形の歩兵の攻撃側を著しく混乱させ、軽歩兵以外の他の攻撃側も混乱させます。"
+    },
+    "IDS_TT_GAMESPEED": {
+      "h": "0810641b40dacb4d",
+      "ja": "ゲームモデルの更新速度を変更"
+    },
+    "IDS_TT_HELP": {
+      "h": "18e074108f06e9ec",
+      "ja": "ヘルプを表示"
+    },
+    "IDS_TT_HELPER_MODE": {
+      "h": "5eeba4e6b495ac08",
+      "ja": "ヘルパーモード切替"
+    },
+    "IDS_TT_HIGHLY_SUPERIOR": {
+      "h": "795aa7fe7677648f",
+      "ja": "非常に熟練"
+    },
+    "IDS_TT_HILLS": {
+      "h": "d4d81eb8665c77ae",
+      "ja": " （丘）"
+    },
+    "IDS_TT_IMPACT": {
+      "h": "d1f23f0d13613e27",
+      "ja": "衝突"
+    },
+    "IDS_TT_INVITE": {
+      "h": "e6b73a37ddc24c72",
+      "ja": "ゲームを持っていない友達も、マルチプレイに招待できます！"
+    },
+    "IDS_TT_LARGE_INFILADED": {
+      "h": "d27dc9a77ca25610",
+      "ja": "大型目標、または縦射を受ける目標"
+    },
+    "IDS_TT_LIMBER": {
+      "h": "f732581f51a8f722",
+      "ja": "砲兵隊を牽引状態にする"
+    },
+    "IDS_TT_LOAD": {
+      "h": "6c157abd9e8de7e9",
+      "ja": "部隊を積載"
+    },
+    "IDS_TT_LOADFULL": {
+      "h": "d97b85782471c2ed",
+      "ja": "輸送満載"
+    },
+    "IDS_TT_LONG_RANGE": {
+      "h": "f7fd27a906cb281f",
+      "ja": "遠射程"
+    },
+    "IDS_TT_LOSE": {
+      "h": "bd4d69ec491c8164",
+      "ja": "敗北"
+    },
+    "IDS_TT_MELEE": {
+      "h": "2e24eb8ac3378a24",
+      "ja": "白兵戦"
+    },
+    "IDS_TT_MELEE_NOTE1": {
+      "h": "476a40aed1a06b3f",
+      "ja": "（衝突戦闘で士気が低下しなかった場合）"
+    },
+    "IDS_TT_MELEE_NOTE2": {
+      "h": "4a07e779a1a6d3b8",
+      "ja": "（衝突戦闘で士気がさらに低下しなかった場合）"
+    },
+    "IDS_TT_MEN": {
+      "h": "d66f151aaeaf3888",
+      "ja": "兵数"
+    },
+    "IDS_TT_MODIFIERS_CLARIFICATION": {
+      "h": "c6353828fc6cd684",
+      "ja": "（修正は合算せず、順番に個別に適用されます）"
+    },
+    "IDS_TT_MORALE": {
+      "h": "18bb9492c49f640d",
+      "ja": "士気"
+    },
+    "IDS_TT_MOUNTED_TROOPS": {
+      "h": "bd806e996a59da18",
+      "ja": "騎乗部隊"
+    },
+    "IDS_TT_MOUNTED_V_SOFT_FOOT": {
+      "h": "3195198c36b22aa0",
+      "ja": "騎乗 vs"
+    },
+    "IDS_TT_MULTIPLE_ENEMIES": {
+      "h": "3ecb67b9b968dcb1",
+      "ja": "複数の敵部隊と対峙している"
+    },
+    "IDS_TT_NET_POA": {
+      "h": "e0184404bec485b6",
+      "ja": "正味POA"
+    },
+    "IDS_TT_NEWCAMP_COPYLESS": {
+      "h": "afe25f2a20bec4dd",
+      "ja": "チェックするとコピーからシナリオを除外します。分隊を含むその他のデータはコピーされます。"
+    },
+    "IDS_TT_NEW_CONTENT": {
+      "h": "4e67e46e897325f3",
+      "ja": "新しい無料のユーザーコンテンツをダウンロードできます！"
+    },
+    "IDS_TT_NEXT_MELEE": {
+      "h": "0ba327f7f6f4ceb3",
+      "ja": "次の白兵戦ラウンド"
+    },
+    "IDS_TT_NOLOS": {
+      "h": "54905d9d1e05a7bc",
+      "ja": "視線なし"
+    },
+    "IDS_TT_NONE": {
+      "h": "dc937b59892604f5",
+      "ja": "なし"
+    },
+    "IDS_TT_NOTCLOSEENOUGH": {
+      "h": "9f7d61c55ed47e50",
+      "ja": "距離が足りません"
+    },
+    "IDS_TT_NOTENOUGHAP": {
+      "h": "26332397b411558b",
+      "ja": "APが足りません"
+    },
+    "IDS_TT_NOTENOUGHAPLEFT": {
+      "h": "b6e81526569f498e",
+      "ja": "残りAPが足りません"
+    },
+    "IDS_TT_NOT_PRIORITY_CHARGE_TARGET": {
+      "h": "7c42e75e038c8c70",
+      "ja": "優先突撃目標ではありません"
+    },
+    "IDS_TT_NO_IMPACT_CAPABILITIES": {
+      "h": "86656bfb56fbf839",
+      "ja": "衝突能力なし"
+    },
+    "IDS_TT_NO_INFILTRATE_ROAD": {
+      "h": "0aa55edd9e864cb8",
+      "ja": "浸透できる遮蔽がありません"
+    },
+    "IDS_TT_NO_MELEE_CAPABILITIES": {
+      "h": "a0697a59c404a800",
+      "ja": "白兵戦能力なし"
+    },
+    "IDS_TT_NO_SHOOTING_CAPABILITY": {
+      "h": "7435deb1201d7375",
+      "ja": "射撃能力なし"
+    },
+    "IDS_TT_OUR": {
+      "h": "1d20526a076c0916",
+      "ja": "味方の"
+    },
+    "IDS_TT_OUTOFRANGE": {
+      "h": "ac4a2d133192be93",
+      "ja": "射程外"
+    },
+    "IDS_TT_OVERLAPPERS": {
+      "h": "3a52fbf0cf0b80f0",
+      "ja": "回り込み部隊"
+    },
+    "IDS_TT_OWN": {
+      "h": "81b34dba3d5d07dd",
+      "ja": "自軍の"
+    },
+    "IDS_TT_PACK_CAMP": {
+      "h": "62a62df3f5ffd74d",
+      "ja": "このキャンペーンをオンライン共有用にパッケージ化"
+    },
+    "IDS_TT_POA": {
+      "h": "cfdff0bee36595e9",
+      "ja": "優位点（POA）"
+    },
+    "IDS_TT_POA_MODIFIER": {
+      "h": "a67c689acd51ca3c",
+      "ja": "POA修正"
+    },
+    "IDS_TT_POINTS": {
+      "h": "77deabe238de2f6d",
+      "ja": "ポイント"
+    },
+    "IDS_TT_PROTECTED": {
+      "h": "b0ed263373361b8e",
+      "ja": "軽装甲"
+    },
+    "IDS_TT_QUALITY": {
+      "h": "22ff9bef1d05877b",
+      "ja": "部隊練度"
+    },
+    "IDS_TT_QUALITY_MODIFIER": {
+      "h": "b86ded96d15ff95d",
+      "ja": "練度修正"
+    },
+    "IDS_TT_RAW": {
+      "h": "848123d14f84faa2",
+      "ja": "新兵"
+    },
+    "IDS_TT_REPLAY_MP": {
+      "h": "96b2d33e011018f0",
+      "ja": "前のターンのリプレイをもう一度見る"
+    },
+    "IDS_TT_RETURN_TO_BATTLE": {
+      "h": "40bfa28ec185b283",
+      "ja": "戦闘に戻る"
+    },
+    "IDS_TT_REVERSE": {
+      "h": "fae1c6f105d6fca1",
+      "ja": "反転"
+    },
+    "IDS_TT_RG": {
+      "h": "1a5492a9a54e4cd3",
+      "ja": "付属砲"
+    },
+    "IDS_TT_RG_BONUS": {
+      "h": "9c28e84c1b4de03b",
+      "ja": "付属砲"
+    },
+    "IDS_TT_ROUTE_ZOCD": {
+      "h": "250809bae21f8059",
+      "ja": "敵の支配領域により突撃できません"
+    },
+    "IDS_TT_SAVE_MP": {
+      "h": "298e1e72f5bdbd85",
+      "ja": "ターンを終了せずに現在の状態を保存"
+    },
+    "IDS_TT_SCROLLSPEED": {
+      "h": "c40535d6a9496b71",
+      "ja": "スクロール速度の切替"
+    },
+    "IDS_TT_SETDESTINATION": {
+      "h": "293d404a500f5f9a",
+      "ja": "目的地"
+    },
+    "IDS_TT_SHOOT": {
+      "h": "7323a3f05886c8b2",
+      "ja": "射撃："
+    },
+    "IDS_TT_SHOOTAVDAMAGE": {
+      "h": "7b812e1dbe00c35c",
+      "ja": "平均射撃損害："
+    },
+    "IDS_TT_SHOOTING_AT_PURSUERS": {
+      "h": "199f3e7a3cdfb783",
+      "ja": "追撃部隊への射撃：-50%"
+    },
+    "IDS_TT_SHOOTING_AT_SKIRMISHERS": {
+      "h": "5e5e692ea61a2d87",
+      "ja": "散兵への射撃：-34%"
+    },
+    "IDS_TT_SHOOTVOLLEY0": {
+      "h": "98e901b2dcc1f673",
+      "ja": "射界なし"
+    },
+    "IDS_TT_SHOOTVOLLEY1": {
+      "h": "6d084774462b4ea0",
+      "ja": "半射界"
+    },
+    "IDS_TT_SHOOTVOLLEY2": {
+      "h": "6d084774462b4ea0",
+      "ja": "半射界"
+    },
+    "IDS_TT_SHOOTVOLLEY3": {
+      "h": "71608a97500898e9",
+      "ja": "全射界"
+    },
+    "IDS_TT_SHORT_RANGE": {
+      "h": "57a6880e393f5f28",
+      "ja": "近距離"
+    },
+    "IDS_TT_SHOTS": {
+      "h": "09fe70881253e354",
+      "ja": "発"
+    },
+    "IDS_TT_SILENTASSAULT": {
+      "h": "a26133fcafb0d730",
+      "ja": "無音突撃"
+    },
+    "IDS_TT_SMALLARMS": {
+      "h": "8eb02e531b96d2ed",
+      "ja": "小火器"
+    },
+    "IDS_TT_SUPERIOR": {
+      "h": "9e88817f791b050d",
+      "ja": "熟練"
+    },
+    "IDS_TT_SWAP": {
+      "h": "6ec282d40a8a71fe",
+      "ja": "入れ替え"
+    },
+    "IDS_TT_SWAP_BAD_TERRAIN": {
+      "h": "a4e64440e9974fed",
+      "ja": "選択した地形には移動できません"
+    },
+    "IDS_TT_SWAP_NO_AP": {
+      "h": "26332397b411558b",
+      "ja": "APが足りません"
+    },
+    "IDS_TT_SWAP_TARGET_BAD_TERRAIN": {
+      "h": "75421c81875c2e33",
+      "ja": "目標は、この地形には移動できません"
+    },
+    "IDS_TT_SWAP_TARGET_NO_AP": {
+      "h": "da4642dd9b6d72a3",
+      "ja": "目標のAPが足りません"
+    },
+    "IDS_TT_SWAP_UNITS": {
+      "h": "deb63da0bfb58d7a",
+      "ja": "部隊の位置を入れ替え"
+    },
+    "IDS_TT_TARGETINCLOSECOMBAT": {
+      "h": "2a63728fa2e85e58",
+      "ja": "目標は接近戦中です"
+    },
+    "IDS_TT_TARGETPURSUED": {
+      "h": "1f0cc95a05ed4344",
+      "ja": "目標は追撃を受けている敗走兵です"
+    },
+    "IDS_TT_TILEHEIGHT": {
+      "h": "0efc9f5a5e8e9bb1",
+      "ja": "高さ："
+    },
+    "IDS_TT_TOGGLEOSD": {
+      "h": "1ccf2158f072e2eb",
+      "ja": "ミッション情報の表示切替"
+    },
+    "IDS_TT_TOGGLE_COMPASS": {
+      "h": "482accec5a5ab183",
+      "ja": "戦闘中コンパスの切替"
+    },
+    "IDS_TT_TOGGLE_FACING": {
+      "h": "360a88635dadc9d3",
+      "ja": "向きマーカーの切替"
+    },
+    "IDS_TT_TOOCLOSE": {
+      "h": "b5d2aaa96857e1e3",
+      "ja": "目標が近すぎます"
+    },
+    "IDS_TT_TOOFEWAPTOTURN": {
+      "h": "4109f7cb2e1d8e4f",
+      "ja": "旋回に必要な残りAPが足りません"
+    },
+    "IDS_TT_TOOLTIP": {
+      "h": "6a136dd9fa008a7e",
+      "ja": "簡易/詳細ツールチップの切替"
+    },
+    "IDS_TT_TOTAL": {
+      "h": "c9b3c38247f744e1",
+      "ja": "合計"
+    },
+    "IDS_TT_TOTAL_COST": {
+      "h": "a93db3a45d58b6f0",
+      "ja": "固定でない部隊の合計コスト："
+    },
+    "IDS_TT_TROOP_TYPE": {
+      "h": "a850bb2ccda13aa2",
+      "ja": "部隊種別"
+    },
+    "IDS_TT_UIMODE": {
+      "h": "b4d9db4aad29496e",
+      "ja": "UIのマウスモードを切り替え"
+    },
+    "IDS_TT_UNFIXED": {
+      "h": "6a83856c4995edfb",
+      "ja": "固定なし"
+    },
+    "IDS_TT_UNIT": {
+      "h": "385cfdbc00ec3203",
+      "ja": "部隊"
+    },
+    "IDS_TT_UNITBLOCKINGLOS": {
+      "h": "d88fe0dc7d55e742",
+      "ja": "部隊や防御施設により視線が遮られています"
+    },
+    "IDS_TT_UNLIMBER": {
+      "h": "ecdc98ce23305739",
+      "ja": "砲兵隊を展開する"
+    },
+    "IDS_TT_UNLOAD": {
+      "h": "a1c71071a159c9f2",
+      "ja": "部隊を配置"
+    },
+    "IDS_TT_UNPROTECTED": {
+      "h": "11f20f0f1ff06fdd",
+      "ja": "無防備"
+    },
+    "IDS_TT_UNTRAINED": {
+      "h": "84aba5b423fa80fc",
+      "ja": "未訓練"
+    },
+    "IDS_TT_UPHILL": {
+      "h": "4f2f273a92b9f27c",
+      "ja": "上り坂"
+    },
+    "IDS_TT_UPTO": {
+      "h": "3e2884632c01454f",
+      "ja": "最大"
+    },
+    "IDS_TT_VS": {
+      "h": "f130559f0e7ff9f8",
+      "ja": "対"
+    },
+    "IDS_TT_WEAPON_MODIFIER": {
+      "h": "d1a9f6141f50e81a",
+      "ja": "武器修正"
+    },
+    "IDS_TT_WIN": {
+      "h": "b980a145c5e8c9e2",
+      "ja": "勝利"
+    },
+    "IDS_TT_YELLOW_QUESTION_MARKS": {
+      "h": "174ec649633bbb48",
+      "ja": "黄色の？マークの切替"
+    },
+    "IDS_TURNS": {
+      "h": "55098902225242a2",
+      "ja": "残りターン："
+    },
+    "IDS_TURN_TUTORIAL_MODE_OFF": {
+      "h": "7ed3ea50b385b44b",
+      "ja": "ヘルパーメッセージをオフにする"
+    },
+    "IDS_TURN_TUTORIAL_MODE_ON": {
+      "h": "782251c4e0648b16",
+      "ja": "ヘルパーメッセージをオンにする"
+    },
+    "IDS_TUT_BONUSMODE": {
+      "h": "28b6b0a1aa6653e4",
+      "ja": "各陣営に、神の加護などのボーナスを設定できます。左クリックでボーナスを追加、右クリックで削除します。ボーナスボタンをもう一度クリックすると、編集する陣営を切り替えます。~~同じボーナスを複数設定することもできます。"
+    },
+    "IDS_TUT_CAMPLIST": {
+      "h": "f44ee539452e3ba3",
+      "ja": "キャンペーン選択~~ここでは利用可能なすべてのキャンペーンを確認できます。まずチュートリアルキャンペーンをプレイすることをお勧めします。プレミアム拡張キャンペーンは、購入前に閲覧できます。"
+    },
+    "IDS_TUT_CARRYOVER": {
+      "h": "a6d10d69dd8b6580",
+      "ja": "持ち越しを使うと、以前のシナリオで生き残った部隊を、指定した地点からマップに登場させられます。部隊を持ち越せるようにするには、部隊モードでCキーを使います。~~持ち越しモードで持ち越し元のシナリオを選び、左右のマウスボタンで、そのシナリオのプレイヤー部隊／敵部隊それぞれの到着タイルを配置します。到着タイルをマップに置くことで、過去の任意のシナリオ（複数も可）の、生き残ったプレイヤー部隊と敵部隊のどちらか、または両方を登場させられます。"
+    },
+    "IDS_TUT_FORCE": {
+      "h": "2eb99d2ed9ddf221",
+      "ja": "兵力選択~~兵力画面では、シナリオの部隊を確認できます。~~進行すると、一部のシナリオでは追加の部隊を購入できます。"
+    },
+    "IDS_TUT_FORCE2": {
+      "h": "e4ce39679e570982",
+      "ja": "このシナリオでは、ポイントを使って追加で持ち込む部隊を選べます。~~部隊にマウスカーソルを合わせると詳細が表示されるので、それを参考に最適な組み合わせを決めてください。~~使えるポイントは画面下部に表示されます。左クリックで部隊を購入、右クリックで払い戻しができます。なお、同じ種類の部隊に、固定のものと任意のものが混在する場合があります。"
+    },
+    "IDS_TUT_INTRO": {
+      "h": "63e3c23ad2111b6e",
+      "ja": "エディターへようこそ。ここではマップの作成、兵力の選択、新しいミッションの作成ができます。~~左側はタイルの一覧です。上の一覧がタイルセット、下の一覧が選択中のセットに含まれるタイルです。道路のように、地面のタイルの上に重ねるオーバーレイのタイルもあります。~~左ボタンを押し続けるとタイルを配置できます。Rキーで、使用中のタイルを回転できます。"
+    },
+    "IDS_TUT_MOUSE1": {
+      "h": "361b4cb21fce7153",
+      "ja": "左マウスボタンで部隊を選択し、命令を出します。単純な移動は即座に実行され、その他の命令は確認用の命令ボタンが表示されます。すでに選択中の部隊に可能な命令がある場合でも、左ボタンを押し続けるとマウス下の部隊を選択できます。"
+    },
+    "IDS_TUT_MOUSE2": {
+      "h": "465dd3db24c80b57",
+      "ja": "右マウスボタンで現在の部隊の選択を解除します。"
+    },
+    "IDS_TUT_MOVENOAP": {
+      "h": "afbb1c30de66c3f8",
+      "ja": "1ターンで、ここまで移動するにはAPが足りません"
+    },
+    "IDS_TUT_MOVENOGO": {
+      "h": "68b90c6dc5c3f44a",
+      "ja": "このタイルには移動できません"
+    },
+    "IDS_TUT_NEWMAP": {
+      "h": "09416c76c09a4f61",
+      "ja": "このダイアログでは、空のマップを新規作成したり、作業中のマップをリサイズしたりできます。~~幅と高さはマップのサイズです。XとYのオフセットはリサイズ時にのみ使用します。正の値はマップの内容を原点方向へ、負の値は原点から離れる方向へ動かします。"
+    },
+    "IDS_TUT_OBJMODE": {
+      "h": "a5f7371325072b3a",
+      "ja": "ここでは、木や建物などのオブジェクトをマップに配置します。配置は左クリックで行います。~~オブジェクトによっては、タイル内の置ける位置や、辺に沿った配置に制限があります。また、建物の一部のように、置いたタイルの地形を変化させるものもあります。~~Homeキー、Endキーで拡大縮小、PgUpキー、PgDnキーで回転します。SHIFTキーを押しながら操作すると、細かく調整できます。"
+    },
+    "IDS_TUT_TITLE": {
+      "h": "53688fd03b2a3850",
+      "ja": "ヒント！"
+    },
+    "IDS_TUT_TURN1": {
+      "h": "127d553e0ba7cbaa",
+      "ja": "各陣営が順番に動きます。部隊の行動ポイント（AP）には限りがあり、移動できる範囲が決まります。各部隊は1ターンに1回射撃できます。"
+    },
+    "IDS_TUT_TURN2": {
+      "h": "90e4123ac883202f",
+      "ja": "行動ポイントは各ターンの開始時に回復します。ターンを終了するには、ターン終了ボタンを使うか、ENTER/RETURNキーを押します。"
+    },
+    "IDS_TUT_UNITMODE": {
+      "h": "77cd399444c7eb9b",
+      "ja": "この部隊モードボタンをクリックすると、2つの陣営を切り替えられます。~~一覧から部隊を選び、左クリックでマップに配置します。Deleteキーを押しながら左クリックすると、部隊を削除できます。~~既存の部隊をクリックすると、搭載する部隊を追加または削除できます。~~マウスカーソル下の部隊は、Rキーで回転できます。"
+    },
+    "IDS_T_NorthernEurope_Base_Tile1": {
+      "h": "1379d0a0f2de9506",
+      "ja": "デフォルトの開けた地形"
+    },
+    "IDS_T_NorthernEurope_Base_Tile13": {
+      "h": "b59c32d835b41d68",
+      "ja": "森"
+    },
+    "IDS_T_NorthernEurope_Base_Tile5": {
+      "h": "4dc22e25c8799593",
+      "ja": "荒野"
+    },
+    "IDS_T_NorthernEurope_Base_Tile64": {
+      "h": "4b470ce454a06fe3",
+      "ja": "マップ境界"
+    },
+    "IDS_T_NorthernEurope_Base_Tile9": {
+      "h": "6f45c3d13a45630a",
+      "ja": "荒れ地"
+    },
+    "IDS_T_NorthernEurope_Base_Water": {
+      "h": "7ca7dea906800f87",
+      "ja": "水"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile1": {
+      "h": "1149e16aeb03d36d",
+      "ja": "道路（直線）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile11": {
+      "h": "117ed8a905e63065",
+      "ja": "小道（曲がり）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile13": {
+      "h": "ed3a12557a2fe8d2",
+      "ja": "小道（行き止まり）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile14": {
+      "h": "7faa8db3893215c9",
+      "ja": "小道（交差点）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile15": {
+      "h": "3442ec5435024e38",
+      "ja": "小道（T字路）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile16": {
+      "h": "d53178c2e7395156",
+      "ja": "道路・小道（直線）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile17": {
+      "h": "556d334c7d702b4d",
+      "ja": "道路の浅瀬"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile18": {
+      "h": "713b44281b6c5668",
+      "ja": "小道の浅瀬"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile19": {
+      "h": "6ae24ce3cb997bf9",
+      "ja": "水辺（内角）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile20": {
+      "h": "d74eebc1a495f728",
+      "ja": "水辺（直線）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile21": {
+      "h": "c30369e3273bc87d",
+      "ja": "深い水"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile22": {
+      "h": "fd79c3a9d7666d19",
+      "ja": "池"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile23": {
+      "h": "037ef7f04300fea7",
+      "ja": "囲い地"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile29": {
+      "h": "2e19e374c34ad3d4",
+      "ja": "水辺（外角）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile3": {
+      "h": "7a59bae76bbb0101",
+      "ja": "道路（曲がり）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile31": {
+      "h": "951987cc7b7297a2",
+      "ja": "河口"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile32": {
+      "h": "7c92b8f36ded8f23",
+      "ja": "小川の河口"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile33": {
+      "h": "a9783829b34b6070",
+      "ja": "川（直線）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile35": {
+      "h": "30f61947acf8033b",
+      "ja": "川（曲がり）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile37": {
+      "h": "a65aca2bcb673e62",
+      "ja": "川（T字路）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile38": {
+      "h": "db466bcdd88f74d5",
+      "ja": "川・小川（T字路）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile39": {
+      "h": "c29ba37c6855dcc1",
+      "ja": "湿地の縁"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile40": {
+      "h": "9a135ffd48cfa523",
+      "ja": "湿地の角"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile41": {
+      "h": "64218963e453d821",
+      "ja": "小川（直線）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile43": {
+      "h": "5eb43a3225364674",
+      "ja": "小川（曲がり）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile44": {
+      "h": "fd9b7b4b0e8257ee",
+      "ja": "小川・小川（T字路）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile45": {
+      "h": "b68c1c789c0dcba3",
+      "ja": "小川の源流"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile46": {
+      "h": "9c342342dfac15dd",
+      "ja": "湿地"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile5": {
+      "h": "de49c27ffa0db1a1",
+      "ja": "道路（行き止まり）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile6": {
+      "h": "d794d774f5c525df",
+      "ja": "道路（交差点）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile67": {
+      "h": "8aa0cf29b162ca64",
+      "ja": "死角"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile68": {
+      "h": "6085f6bfba9e13dc",
+      "ja": "荒れ地オーバーレイ"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile69": {
+      "h": "098ee7794af01a0e",
+      "ja": "山岳オーバーレイ"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile7": {
+      "h": "5b40745dbc6c3b91",
+      "ja": "道路（T字路）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile70": {
+      "h": "bc7c1dec39940086",
+      "ja": "崖オーバーレイ"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile8": {
+      "h": "bf392ed35a47f453",
+      "ja": "道路・小道（T字路）"
+    },
+    "IDS_T_NorthernEurope_Overlay_Tile9": {
+      "h": "6bd88a6cc52943af",
+      "ja": "小道（直線）"
+    },
+    "IDS_T_SouthernEurope_Base_Tile1": {
+      "h": "1379d0a0f2de9506",
+      "ja": "デフォルトの開けた地形"
+    },
+    "IDS_T_SouthernEurope_Base_Tile13": {
+      "h": "b59c32d835b41d68",
+      "ja": "森"
+    },
+    "IDS_T_SouthernEurope_Base_Tile5": {
+      "h": "4dc22e25c8799593",
+      "ja": "荒野"
+    },
+    "IDS_T_SouthernEurope_Base_Tile64": {
+      "h": "4b470ce454a06fe3",
+      "ja": "マップ境界"
+    },
+    "IDS_T_SouthernEurope_Base_Tile9": {
+      "h": "6f45c3d13a45630a",
+      "ja": "荒れ地"
+    },
+    "IDS_T_SouthernEurope_Base_Water": {
+      "h": "7ca7dea906800f87",
+      "ja": "水"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile1": {
+      "h": "1149e16aeb03d36d",
+      "ja": "道路（直線）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile11": {
+      "h": "117ed8a905e63065",
+      "ja": "小道（曲がり）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile13": {
+      "h": "ed3a12557a2fe8d2",
+      "ja": "小道（行き止まり）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile14": {
+      "h": "7faa8db3893215c9",
+      "ja": "小道（交差点）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile15": {
+      "h": "3442ec5435024e38",
+      "ja": "小道（T字路）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile16": {
+      "h": "d53178c2e7395156",
+      "ja": "道路・小道（直線）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile17": {
+      "h": "556d334c7d702b4d",
+      "ja": "道路の浅瀬"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile18": {
+      "h": "713b44281b6c5668",
+      "ja": "小道の浅瀬"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile19": {
+      "h": "6ae24ce3cb997bf9",
+      "ja": "水辺（内角）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile20": {
+      "h": "d74eebc1a495f728",
+      "ja": "水辺（直線）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile21": {
+      "h": "c30369e3273bc87d",
+      "ja": "深い水"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile22": {
+      "h": "fd79c3a9d7666d19",
+      "ja": "池"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile23": {
+      "h": "037ef7f04300fea7",
+      "ja": "囲い地"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile29": {
+      "h": "2e19e374c34ad3d4",
+      "ja": "水辺（外角）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile3": {
+      "h": "7a59bae76bbb0101",
+      "ja": "道路（曲がり）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile31": {
+      "h": "951987cc7b7297a2",
+      "ja": "河口"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile32": {
+      "h": "7c92b8f36ded8f23",
+      "ja": "小川の河口"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile33": {
+      "h": "a9783829b34b6070",
+      "ja": "川（直線）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile35": {
+      "h": "30f61947acf8033b",
+      "ja": "川（曲がり）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile37": {
+      "h": "a65aca2bcb673e62",
+      "ja": "川（T字路）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile38": {
+      "h": "db466bcdd88f74d5",
+      "ja": "川・小川（T字路）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile39": {
+      "h": "c29ba37c6855dcc1",
+      "ja": "湿地の縁"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile40": {
+      "h": "9a135ffd48cfa523",
+      "ja": "湿地の角"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile41": {
+      "h": "64218963e453d821",
+      "ja": "小川（直線）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile43": {
+      "h": "5eb43a3225364674",
+      "ja": "小川（曲がり）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile44": {
+      "h": "fd9b7b4b0e8257ee",
+      "ja": "小川・小川（T字路）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile45": {
+      "h": "b68c1c789c0dcba3",
+      "ja": "小川の源流"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile46": {
+      "h": "9c342342dfac15dd",
+      "ja": "湿地"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile5": {
+      "h": "de49c27ffa0db1a1",
+      "ja": "道路（行き止まり）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile6": {
+      "h": "d794d774f5c525df",
+      "ja": "道路（交差点）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile67": {
+      "h": "8aa0cf29b162ca64",
+      "ja": "死角"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile68": {
+      "h": "6085f6bfba9e13dc",
+      "ja": "荒れ地オーバーレイ"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile69": {
+      "h": "098ee7794af01a0e",
+      "ja": "山岳オーバーレイ"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile7": {
+      "h": "5b40745dbc6c3b91",
+      "ja": "道路（T字路）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile70": {
+      "h": "bc7c1dec39940086",
+      "ja": "崖オーバーレイ"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile8": {
+      "h": "bf392ed35a47f453",
+      "ja": "道路・小道（T字路）"
+    },
+    "IDS_T_SouthernEurope_Overlay_Tile9": {
+      "h": "6bd88a6cc52943af",
+      "ja": "小道（直線）"
+    },
+    "IDS_UINVITE_INTRO_0_BP0TEXT": {
+      "h": "676248cfe4fdf25f",
+      "ja": "部隊は丘の上から、小規模なドイツ軍の哨戒隊を見下ろしている。VP旗を占領して勝利せよ。戦闘中、双方に援軍が到着する。"
+    },
+    "IDS_UI_CAN_SHOOT": {
+      "h": "9f16d0051377128a",
+      "ja": "射撃可能"
+    },
+    "IDS_UI_COMBAT_RESULT": {
+      "h": "6e7d50e84f4731ef",
+      "ja": "結果"
+    },
+    "IDS_UI_COMBAT_RESULT_CASUALTIES": {
+      "h": "8787d18237588076",
+      "ja": "損害"
+    },
+    "IDS_UI_COMBAT_RESULT_DRAW": {
+      "h": "b8385256e4d9b02b",
+      "ja": "決着つかず"
+    },
+    "IDS_UI_COMBAT_RESULT_WIN": {
+      "h": "acdf2907db3d0f90",
+      "ja": "勝利"
+    },
+    "IDS_UI_CONTROL_NONE": {
+      "h": "abac8bd53d01c41b",
+      "ja": "現在、命令を受け付けていません"
+    },
+    "IDS_UI_CONTROL_STATUS": {
+      "h": "8de9e100b5468f83",
+      "ja": "統制状況"
+    },
+    "IDS_UI_INFO_IMPACT_SPEARMEN_PREAMBLE": {
+      "h": "4572b7434fbc9ee9",
+      "ja": "（崩壊寸前または著しく混乱している場合を除く）"
+    },
+    "IDS_UI_INFO_LARGE_TARGET": {
+      "h": "511408b1bbfaf688",
+      "ja": "大型の砲撃目標"
+    },
+    "IDS_UI_INFO_MELEE_ELEPHANTS": {
+      "h": "b9b51f592b63441f",
+      "ja": "あらゆる敵に対して+100 POA。象との白兵戦に敗れた敵部隊の結束判定に、追加のマイナス修正が付きます。"
+    },
+    "IDS_UI_INFO_MELEE_OVERLAP": {
+      "h": "b8046e897cb0c4c5",
+      "ja": "小さな部隊を回り込んで+15 POA。"
+    },
+    "IDS_UI_INFO_QUALITY": {
+      "h": "f0b769f45ffcc909",
+      "ja": "あらゆる敵に対するPOA。"
+    },
+    "IDS_UI_IN_CLOSE_COMBAT": {
+      "h": "6295bc8123faa091",
+      "ja": "接近戦"
+    },
+    "IDS_UI_MODERATE_DISORDER": {
+      "h": "25f4753d1b1084fc",
+      "ja": "中程度の混乱"
+    },
+    "IDS_UI_MORALE_DISORDER_STATUS": {
+      "h": "7329eac1bdcdee29",
+      "ja": "士気/混乱状態"
+    },
+    "IDS_UI_NORMAL": {
+      "h": "a7248eeb45eb1ce2",
+      "ja": "通常"
+    },
+    "IDS_UI_PURSUING": {
+      "h": "9eb973bb4102fb55",
+      "ja": "追撃中"
+    },
+    "IDS_UI_SCENARIO_INFO": {
+      "h": "fecbf55124369fdc",
+      "ja": "目標情報"
+    },
+    "IDS_UI_SEVERE_DISORDER": {
+      "h": "fde65278c1dc7cca",
+      "ja": "著しい混乱"
+    },
+    "IDS_UI_SHOOTING_BOMBS": {
+      "h": "a374ec2baabafd5c",
+      "ja": "爆弾：射程1。装甲による効果の減少なし。このターンの射撃による目標部隊の結束判定に、追加のマイナス修正が付きます。"
+    },
+    "IDS_UI_SHOOTING_HEAVY_ARTILLERY": {
+      "h": "82dc6ec20e50e41d",
+      "ja": "重砲：近距離射程6、遠距離射程9。装甲による効果の減少なし。このターンの射撃による目標部隊の結束判定に、追加のマイナス修正が付きます。"
+    },
+    "IDS_UI_SHOOTING_LIGHT_ARTILLERY": {
+      "h": "681583de2af024b3",
+      "ja": "軽砲：射程6。装甲による効果の減少なし。このターンの射撃による目標部隊の結束判定に、追加のマイナス修正が付きます。"
+    },
+    "IDS_UI_SLIGHT_DISORDER": {
+      "h": "12256f7ea5e54aa3",
+      "ja": "軽度の混乱"
+    },
+    "IDS_UI_SPECIAL_UNIT": {
+      "h": "a1faa9375bc7d7af",
+      "ja": "特殊部隊の特徴"
+    },
+    "IDS_UI_STRENGTH": {
+      "h": "90af44dc083cd31b",
+      "ja": "現在兵力"
+    },
+    "IDS_UI_TOOL_ARMOUR": {
+      "h": "09faeedd83316423",
+      "ja": "装甲値："
+    },
+    "IDS_UI_TOOL_CLOSE_COMBAT": {
+      "h": "02228c3ec9902f9b",
+      "ja": "接近戦値："
+    },
+    "IDS_UI_TOOL_SHOOTING": {
+      "h": "0f81c8a42e7df953",
+      "ja": "射撃攻撃値："
+    },
+    "IDS_UI_VC_ADVANTAGE0": {
+      "h": "d990e030529e93c2",
+      "ja": "当初の~兵力差を考慮："
+    },
+    "IDS_UI_VC_ADVANTAGE1": {
+      "h": "f50e2833627f43ed",
+      "ja": "のプレイヤーがポイントでリード。"
+    },
+    "IDS_UNIT_AMBUSH": {
+      "h": "a169a86ecaffd037",
+      "ja": "待ち伏せ！"
+    },
+    "IDS_UNIT_AUTOBREAK": {
+      "h": "eb6d503dd14d0770",
+      "ja": "自動敗走"
+    },
+    "IDS_UNIT_AUTOBROKEN": {
+      "h": "59fc2bf7511cb069",
+      "ja": "全体の損害により敗走"
+    },
+    "IDS_UNIT_BROKEN": {
+      "h": "6d027fce254d8bcc",
+      "ja": "敗走"
+    },
+    "IDS_UNIT_CHARGING": {
+      "h": "d84e102765128a4d",
+      "ja": "突撃！"
+    },
+    "IDS_UNIT_COST": {
+      "h": "97c94efff0143f2b",
+      "ja": "コスト："
+    },
+    "IDS_UNIT_DISAPPEARED": {
+      "h": "88a6c7164a6f2000",
+      "ja": "消滅"
+    },
+    "IDS_UNIT_DISPERSED": {
+      "h": "db88c79107531a5d",
+      "ja": "四散"
+    },
+    "IDS_UNIT_DISRUPTED": {
+      "h": "db58b4077d62e445",
+      "ja": "動揺"
+    },
+    "IDS_UNIT_EVADING": {
+      "h": "f1d77c5e4cfdc385",
+      "ja": "回避中"
+    },
+    "IDS_UNIT_FALLBACK": {
+      "h": "c7c90697d11f639c",
+      "ja": "後退（結束判定が発生する場合あり）"
+    },
+    "IDS_UNIT_FALLSBACK": {
+      "h": "c533bbdd2c143012",
+      "ja": "後退する"
+    },
+    "IDS_UNIT_FLANK_ATTACK": {
+      "h": "9599d6864e27a303",
+      "ja": "側面攻撃！"
+    },
+    "IDS_UNIT_FRAGMENTED": {
+      "h": "4e8f5d1878b6da0f",
+      "ja": "崩壊寸前"
+    },
+    "IDS_UNIT_LOADING": {
+      "h": "1ba4f80ab21f8678",
+      "ja": "乗り込む"
+    },
+    "IDS_UNIT_RALLIED": {
+      "h": "3545bfbc361611de",
+      "ja": "立て直した"
+    },
+    "IDS_UNIT_REAR_ATTACK": {
+      "h": "a88fecee6e84dcda",
+      "ja": "背面攻撃！"
+    },
+    "IDS_UNIT_RETREATING": {
+      "h": "55a81600110655b4",
+      "ja": "退却中"
+    },
+    "IDS_UNIT_RETURNED": {
+      "h": "3610231fdcabed6d",
+      "ja": "復帰"
+    },
+    "IDS_UNIT_ROUTING": {
+      "h": "bcba696f3eb10053",
+      "ja": "敗走中"
+    },
+    "IDS_UNIT_SPOTTED": {
+      "h": "0d5c321fdf4ee1aa",
+      "ja": "発見された！"
+    },
+    "IDS_UNIT_UNLIMBERING": {
+      "h": "2fed6776107a6df9",
+      "ja": "展開済み"
+    },
+    "IDS_UNIT_UNLOADING": {
+      "h": "a5dc3fe9452f54e9",
+      "ja": "配置済み"
+    },
+    "IDS_UTIL_GAMEREGISTERED": {
+      "h": "eed4d7b52ada8af2",
+      "ja": "ゲームの登録が完了しました。終了して再起動するとプレイできます。"
+    },
+    "IDS_UTIL_PASTE": {
+      "h": "f3380f7b44bd70af",
+      "ja": "貼り付け"
+    },
+    "IDS_VILLAGE": {
+      "h": "deb5075c05208761",
+      "ja": "村を占領："
+    },
+    "IDS_VLCAPTURED": {
+      "h": "11ae76390369e792",
+      "ja": "勝利地点を占領"
+    },
+    "IDS_VLLOST": {
+      "h": "b877b5431d817513",
+      "ja": "勝利地点を喪失"
+    },
+    "IDS_VPS": {
+      "h": "68883d46c7f64f1f",
+      "ja": "VPを占領して保持："
+    },
+    "IDS_VPS_FORENEMY": {
+      "h": "13748b004f647d7d",
+      "ja": "勝利のため敵が占領すべきVP："
+    },
+    "IDS_VPS_FORME": {
+      "h": "cefdd816a4d2fb32",
+      "ja": "勝利に必要なVP："
+    },
+    "IDS_VPS_WIN_MOST": {
+      "h": "6502d4dcf1c53474",
+      "ja": "終了時にVPが最も多い側が勝利："
+    },
+    "IDS_VP_HELD": {
+      "h": "264300d88b83ec82",
+      "ja": "保持中の勝利ポイント -"
+    },
+    "IDS_VP_LOST_BP0TEXT": {
+      "h": "289c08e8e2405c9b",
+      "ja": "対戦相手が獲得可能な総VPの50%超を獲得し、もはや追いつけない。あなたの敗北だ！"
+    },
+    "IDS_VP_SCORE": {
+      "h": "cd688f902c50ae0d",
+      "ja": "合計スコア -"
+    },
+    "IDS_VP_WIN_BP0TEXT": {
+      "h": "a8b4eef3f206eb53",
+      "ja": "総VPの50%超を獲得し、対戦相手はもはや追いつけない。おめでとう、あなたの勝利だ！"
+    },
+    "IDS_WARNING": {
+      "h": "e981ddae45d8f4ca",
+      "ja": "警告"
+    },
+    "IDS_WEATHER_0": {
+      "h": "dc937b59892604f5",
+      "ja": "なし"
+    },
+    "IDS_WEATHER_1": {
+      "h": "a6d20aa6a4c73f0d",
+      "ja": "雨"
+    },
+    "IDS_WEATHER_2": {
+      "h": "4f946da92e825d36",
+      "ja": "雪"
+    },
+    "IDS_results_Casualties": {
+      "h": "8787d18237588076",
+      "ja": "損害"
+    },
+    "IDS_results_enemy": {
+      "h": "0021d5fe20a08754",
+      "ja": "敵"
+    },
+    "IDS_results_friendly": {
+      "h": "397423500c32c55a",
+      "ja": "味方"
+    },
+    "IDS_waiting": {
+      "h": "ce51e8ef17f8c36e",
+      "ja": "待機中..."
+    },
+    "ids_music": {
+      "h": "6eb00b4b2614a144",
+      "ja": "音楽"
+    },
+    "ids_musicdown": {
+      "h": "adfc92052d32fbd2",
+      "ja": "音楽音量を下げる"
+    },
+    "ids_musicup": {
+      "h": "a13b1cf33da2dc9c",
+      "ja": "音楽音量を上げる"
+    },
+    "ids_newscen_desc": {
+      "h": "517181cd5cdfa3f0",
+      "ja": "新規シナリオ設定"
+    },
+    "ids_options_desc": {
+      "h": "d0db8b5e364b6989",
+      "ja": "オプション"
+    },
+    "ids_scendata_desc": {
+      "h": "28be5cd7cdf5ac3b",
+      "ja": "シナリオAIデータ"
+    },
+    "ids_sfx": {
+      "h": "62cfdd08b935924c",
+      "ja": "効果音"
+    },
+    "ids_sfxdown": {
+      "h": "d9188ff9f670e505",
+      "ja": "効果音量を下げる"
+    },
+    "ids_sfxup": {
+      "h": "ec6c7179c9551b06",
+      "ja": "効果音量を上げる"
+    }
+  }
+}

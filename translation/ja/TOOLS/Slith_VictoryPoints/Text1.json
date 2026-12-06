@@ -1,0 +1,105 @@
+{
+  "source": "TOOLS/Slith_VictoryPoints/Text1.txt",
+  "entries": {
+    "IDS_PD_SLITH_VICTORYPOINTS": {
+      "h": "b59cc80d442f8a51",
+      "ja": "シナリオの勝利に必要な勝利ポイントを有効にして設定できます。"
+    },
+    "IDS_P_SLITH_VICTORYPOINTS": {
+      "h": "3caa48f0fced2304",
+      "ja": "Slith勝利ポイントプラグイン"
+    },
+    "IDS_SLITH_VP_ALL": {
+      "h": "a52ace420f2175d0",
+      "ja": "すべて"
+    },
+    "IDS_SLITH_VP_CAPTURE": {
+      "h": "c5839cd19b4d3465",
+      "ja": "占領："
+    },
+    "IDS_SLITH_VP_CAPTURE_TT": {
+      "h": "8616a5e2658b196d",
+      "ja": "この数の勝利ポイントを占領すれば勝利します。~SHIFTを押しながらクリックすると、ターン制限に達するまで保持する必要があります*"
+    },
+    "IDS_SLITH_VP_DEFEND": {
+      "h": "5f262f3a6da21530",
+      "ja": "防衛："
+    },
+    "IDS_SLITH_VP_DEFEND_TT": {
+      "h": "66426d652e2f1a18",
+      "ja": "敗北を避けるには、少なくともこの数の勝利ポイントを保持する必要があります。"
+    },
+    "IDS_SLITH_VP_HELP": {
+      "h": "1fc03a34f42cc930",
+      "ja": "左のボタンで、勝利ポイントの初期所有者を切り替えます。~~配置ボタンを押すと、指定した勝利ポイントを配置または移動できます。~~左クリックまたは右クリックで、占領または防衛に必要な勝利ポイントの数を設定できます。~~ターン制限も設定できます。これらはプレイヤーターンである点に注意してください。~~フラグの付いたAIチームは、最も近い敵対的な勝利ポイントの占領を試みます。"
+    },
+    "IDS_SLITH_VP_NEUTRAL": {
+      "h": "1c6ac69f1e5db9c3",
+      "ja": "中立"
+    },
+    "IDS_SLITH_VP_NOLIMIT": {
+      "h": "f7fcff0d8feaf039",
+      "ja": "制限なし"
+    },
+    "IDS_SLITH_VP_NOTAPPLICABLE": {
+      "h": "e2f79e5b60330bba",
+      "ja": "該当なし"
+    },
+    "IDS_SLITH_VP_OWNTITLE": {
+      "h": "04a35ecbd4813f63",
+      "ja": "所有者／状態"
+    },
+    "IDS_SLITH_VP_PLACETITLE": {
+      "h": "4df9939944a7b324",
+      "ja": "配置"
+    },
+    "IDS_SLITH_VP_SIDE0": {
+      "h": "007cd1a3a7ab6f3b",
+      "ja": "陣営0"
+    },
+    "IDS_SLITH_VP_SIDE1": {
+      "h": "bf9d3916a6e1e5dd",
+      "ja": "陣営1"
+    },
+    "IDS_SLITH_VP_TEAMTITLE": {
+      "h": "24c1d6ea2937786b",
+      "ja": "AIチームが敵対的な勝利ポイントを攻撃するかどうかを切り替えます"
+    },
+    "IDS_SLITH_VP_TT_MOSTWINS": {
+      "h": "cd91f7c70cc74ab6",
+      "ja": "時間切れの時点で勝利ポイントが最も多い側が勝利します。"
+    },
+    "IDS_SLITH_VP_TURNLIMIT": {
+      "h": "084572ce80afc1e4",
+      "ja": "ターン制限"
+    },
+    "IDS_SLITH_VP_RESET": {
+      "h": "e1c518097f23653d",
+      "ja": "すべてリセット"
+    },
+    "IDS_SLITH_VP_ENABLEVICTORY": {
+      "h": "89b1cef35b25f718",
+      "ja": "勝利を許可する陣営："
+    },
+    "IDS_SLITH_VP_TT_ENABLEVICTORY_SIDE0": {
+      "h": "7627715b290f8c03",
+      "ja": "勝利ポイントプラグインがサイド0に勝利を与えることを許可します"
+    },
+    "IDS_SLITH_VP_TT_ENABLEVICTORY_SIDE1": {
+      "h": "69953151fd51bdb6",
+      "ja": "勝利ポイントプラグインがサイド1に勝利を与えることを許可します"
+    },
+    "IDS_SLITH_VP_LASTTURN": {
+      "h": "548f0a644faee36d",
+      "ja": "最終ターン"
+    },
+    "IDS_SLITH_VP_OVERTIME": {
+      "h": "de4d7bb8653ca1b1",
+      "ja": "延長戦"
+    },
+    "IDS_SLITH_VP_TT_TURN_LIMIT": {
+      "h": "9c158379b5252948",
+      "ja": "クリックでターン制限を増やし、右クリックで減らします"
+    }
+  }
+}

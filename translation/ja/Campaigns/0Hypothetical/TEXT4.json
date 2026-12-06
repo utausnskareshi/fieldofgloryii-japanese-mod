@@ -1,0 +1,393 @@
+{
+  "source": "Campaigns/0Hypothetical/TEXT4.TXT",
+  "entries": {
+    "IDS_HYPO_AngloIrishIrish1": {
+      "h": "bccf63cb24c1d9e9",
+      "ja": "2：エドワード・ブルースの戦役 1316年"
+    },
+    "IDS_HYPO_INTRO_AngloIrishIrish1": {
+      "h": "5d048d0551332a41",
+      "ja": "1315年、スコットランド王ロバート・ブルースは、イングランドに対する第二戦線を開くため弟エドワードをアイルランドへ送った。この戦役は、1318年のフォーハートの戦いでエドワードが敗れて戦死するまで続いた。"
+    },
+    "IDS_HYPO_AngloIrishIrish2": {
+      "h": "ccc5f1fe8b1f1fd7",
+      "ja": "3：トラバイレ戦役 1399年"
+    },
+    "IDS_HYPO_INTRO_AngloIrishIrish2": {
+      "h": "0855dddb2c909744",
+      "ja": "1399年、アングロ・アイルランド勢はラウス州ダンドーク近郊のトラバイレの戦いでオニール家を破った。"
+    },
+    "IDS_HYPO_CastileAragon2": {
+      "h": "93e81be270ff09e7",
+      "ja": "二人のペドロの戦争 1362年"
+    },
+    "IDS_HYPO_INTRO_CastileAragon2": {
+      "h": "7288dd9661ce69fa",
+      "ja": "二人のペドロの戦争は、1356年から1375年まで、カスティーリャ王ペドロ1世残酷王とアラゴン王ペラ4世との間で戦われた。"
+    },
+    "IDS_HYPO_AragonNaples": {
+      "h": "0cafc1d9389f153d",
+      "ja": "シチリアの晩祷戦争 1282年"
+    },
+    "IDS_HYPO_INTRO_AragonNaples": {
+      "h": "d08ed1ae5fe4df95",
+      "ja": "1282年、シチリアの島民はシチリア王国（島のほか南イタリアを含む）の王アンジュー家のシャルルに対して反乱を起こし、アラゴン王ペラ3世に自分たちの王となるよう要請した。"
+    },
+    "IDS_HYPO_AragonFrance": {
+      "h": "19ec6e006ab0eed1",
+      "ja": "2：シチリアの晩祷戦争 1285年"
+    },
+    "IDS_HYPO_INTRO_AragonFrance": {
+      "h": "5c567b3e0be48c04",
+      "ja": "1285年、フランス軍はナポリのシャルルを支援してアラゴンに侵攻した。教皇の承認のもと、フランス王フィリップ3世の弟シャルル・ド・ヴァロワをアラゴン王位に就けることが目的であった。"
+    },
+    "IDS_HYPO_GranadineCastile2": {
+      "h": "31d6c8b5d8e2bf68",
+      "ja": "1：レコンキスタ 1406年"
+    },
+    "IDS_HYPO_INTRO_GranadineCastile2": {
+      "h": "2b818fa7b4b1c1f1",
+      "ja": "1406年、ムハンマド7世率いるグラナダ軍が、カスティーリャ王エンリケ3世の領土に侵攻した。"
+    },
+    "IDS_HYPO_CastileMarinid2": {
+      "h": "45a21a356477aa70",
+      "ja": "タリファ戦役 1340年"
+    },
+    "IDS_HYPO_INTRO_CastileMarinid2": {
+      "h": "50baf27fa05cfc45",
+      "ja": "1340年、マリーン朝のスルタン、アブー・アル＝ハサン・アリーは、前世紀のキリスト教勢力の進出を覆そうとイベリア半島に侵攻した。"
+    },
+    "IDS_HYPO_PortugalCastile": {
+      "h": "7623d062eff5694e",
+      "ja": "ポルトガル王位継承危機 1384年"
+    },
+    "IDS_HYPO_INTRO_PortugalCastile": {
+      "h": "497a91f0e27e75ff",
+      "ja": "1383年にポルトガル王フェルナンド1世が死去すると、唯一の直系の相続人ベアトリス王女の夫であるカスティーリャ王フアン1世の支持者と、フェルナンドの庶子の異母弟であるアヴィス騎士団長ジョアンの支持者との間で内戦が起こった。"
+    },
+    "IDS_HYPO_FrenchHafsid": {
+      "h": "d9a33adadc511f70",
+      "ja": "バルバリア十字軍 1390年"
+    },
+    "IDS_HYPO_INTRO_FrenchHafsid": {
+      "h": "8f16c0479041172e",
+      "ja": "1390年のバルバリア十字軍は、ハフス朝イフリーキヤ（現在のチュニジア）のバルバリア海賊に対する、フランスとジェノヴァの合同遠征であった。十字軍はマハディアを包囲したが、ハフス朝のスルタンが大規模な救援軍を率いて到着するまでに攻略できなかった。"
+    },
+    "IDS_HYPO_EnglishFrench2": {
+      "h": "00febfa41c23dc7a",
+      "ja": "2：英仏戦争 1297年"
+    },
+    "IDS_HYPO_INTRO_EnglishFrench2": {
+      "h": "ffb9fac5c87d3571",
+      "ja": "イングランド王エドワード1世とフランス王フィリップ4世との英仏戦争は、ガスコーニュとフランドルを舞台に、1294年から1303年まで続いた。"
+    },
+    "IDS_HYPO_EnglishFrench3": {
+      "h": "d5572963b02303de",
+      "ja": "3：百年戦争 1347年"
+    },
+    "IDS_HYPO_INTRO_EnglishFrench3": {
+      "h": "d8bf7c0581e76d83",
+      "ja": "百年戦争の初期、フランスの重装兵はおおむね騎乗して戦い、イングランド軍は自然の地形や急造の落とし穴に頼って陣地を守った。"
+    },
+    "IDS_HYPO_EnglishFrench4": {
+      "h": "ad8ec9230b57b87e",
+      "ja": "4：百年戦争 1355年"
+    },
+    "IDS_HYPO_INTRO_EnglishFrench4": {
+      "h": "90fbb76ee5c1ae35",
+      "ja": "最初の敗北の後、フランス軍はイングランド軍との戦いで多くの重装兵を下馬させるようになった。"
+    },
+    "IDS_HYPO_EnglishFrench5": {
+      "h": "4ada6fc0abbe0ff2",
+      "ja": "5：百年戦争 1416年"
+    },
+    "IDS_HYPO_INTRO_EnglishFrench5": {
+      "h": "8faa91f400585d5d",
+      "ja": "1415年以降、イングランドの弓兵は、騎乗突撃から身を守る携行式の障害物として先を尖らせた杭を用いた。"
+    },
+    "IDS_HYPO_EnglishFrench6": {
+      "h": "9b2f1c36f240cf72",
+      "ja": "6：百年戦争 1446年"
+    },
+    "IDS_HYPO_INTRO_EnglishFrench6": {
+      "h": "073550671f39822f",
+      "ja": "1445年、フランス王シャルル7世は、重装兵と長弓兵からなる常備軍を編成した。"
+    },
+    "IDS_HYPO_EnglishWelsh3": {
+      "h": "c6651b5f1b9a85a9",
+      "ja": "3：イングランドのウェールズ侵攻 1277年"
+    },
+    "IDS_HYPO_INTRO_EnglishWelsh3": {
+      "h": "8caf3780f1a3b6f5",
+      "ja": "1277年、エドワード1世は、反抗的な臣下とみなしたリウェリン・アプ・グリフィズを屈服させるため、ウェールズ北西部のグウィネッズに侵攻した。ほかのウェールズ諸侯の何人かは降伏し、エドワードの軍に加わった。"
+    },
+    "IDS_HYPO_EnglishWelsh4": {
+      "h": "2e5aa280fdf86c4c",
+      "ja": "4：オワイン・グリンドゥールの反乱 1405年"
+    },
+    "IDS_HYPO_INTRO_EnglishWelsh4": {
+      "h": "8f0c2cfba9ff11c4",
+      "ja": "1400年、ポウィス諸侯の子孫オワイン・グリンドゥールは自らウェールズ公を宣言し、イングランドに対して反旗を翻した。当初は成功を収めたが、1405年にウスター近郊で、オワインとそのフランスの同盟軍がヘンリー4世率いるイングランド王軍と対峙して膠着状態に陥ったとき、反乱は頂点に達した。"
+    },
+    "IDS_HYPO_ScotsEnglish2": {
+      "h": "6393707c82159e83",
+      "ja": "2：第一次スコットランド独立戦争 1298年"
+    },
+    "IDS_HYPO_INTRO_ScotsEnglish2": {
+      "h": "d5cab2f52210f9ef",
+      "ja": "1296年、イングランド王エドワード1世はスコットランドに侵攻した。第一次スコットランド独立戦争は、1328年のエディンバラ＝ノーサンプトン条約まで続くことになる。"
+    },
+    "IDS_HYPO_ScotsEnglish3": {
+      "h": "a5921f4e3e163203",
+      "ja": "3：第二次スコットランド独立戦争 1333年"
+    },
+    "IDS_HYPO_INTRO_ScotsEnglish3": {
+      "h": "891b428267c8745f",
+      "ja": "第二次スコットランド独立戦争は、1332年から1357年まで続いた。"
+    },
+    "IDS_HYPO_ScotsEnglish4": {
+      "h": "00f4fc15f926a940",
+      "ja": "4：ホミルドン・ヒル戦役 1402年"
+    },
+    "IDS_HYPO_INTRO_ScotsEnglish4": {
+      "h": "22cda0a56c41b2f0",
+      "ja": "1402年、ダグラス伯アーチボルドは、ノーサンブリアへの懲罰的侵攻を率いた。"
+    },
+    "IDS_HYPO_ScotsEnglish5": {
+      "h": "6f2a1ef2e287782e",
+      "ja": "5：百年戦争 1421年"
+    },
+    "IDS_HYPO_INTRO_ScotsEnglish5": {
+      "h": "8e46ee83ffb88ae1",
+      "ja": "1419年から1429年にかけて、スコットランドの大規模な遠征軍がフランスで活動し、王太子シャルルを支援してイングランドおよびブルゴーニュに対抗した。"
+    },
+    "IDS_HYPO_ScotsBurgundian": {
+      "h": "4f2e3d04009c80bf",
+      "ja": "百年戦争 1423年"
+    },
+    "IDS_HYPO_INTRO_ScotsBurgundian": {
+      "h": "8e46ee83ffb88ae1",
+      "ja": "1419年から1429年にかけて、スコットランドの大規模な遠征軍がフランスで活動し、王太子シャルルを支援してイングランドおよびブルゴーニュに対抗した。"
+    },
+    "IDS_HYPO_FrenchNavarrese": {
+      "h": "18653cb05599d7fb",
+      "ja": "コシュレル戦役 1364年"
+    },
+    "IDS_HYPO_INTRO_FrenchNavarrese": {
+      "h": "f4fd694266073548",
+      "ja": "1364年、ナバラ王悪王シャルルは、ブルゴーニュ公国の継承をめぐってフランス王家に異を唱えた。"
+    },
+    "IDS_HYPO_FrenchFlemish1": {
+      "h": "8d34687dbf2c03f8",
+      "ja": "1：フランス・フランドル戦争 1302年"
+    },
+    "IDS_HYPO_INTRO_FrenchFlemish1": {
+      "h": "c68c72b5b45c7ebc",
+      "ja": "フランス王国とフランドル伯領とのフランス・フランドル戦争は、1297年から1305年まで続いた。"
+    },
+    "IDS_HYPO_FrenchFlemish2": {
+      "h": "44d9e8f3b03821bc",
+      "ja": "2：サントメール戦役 1340年"
+    },
+    "IDS_HYPO_INTRO_FrenchFlemish2": {
+      "h": "d982cc4c8346135b",
+      "ja": "1340年、イングランド王エドワード3世は、フランドルで全面侵攻の兵力を集める間にフランス軍を足止めするため、フランドル人主体の軍をサントメールへ送って攻撃させた。"
+    },
+    "IDS_HYPO_GermanDanish2": {
+      "h": "b227e7ed8f433be1",
+      "ja": "2：デンマーク・ハンザ戦争 1427年"
+    },
+    "IDS_HYPO_INTRO_GermanDanish2": {
+      "h": "c2de1308f6c436d1",
+      "ja": "1426年から1435年のデンマーク・ハンザ戦争は、デンマーク王国と、ハンザ同盟およびホルシュタイン伯領との紛争であった。"
+    },
+    "IDS_HYPO_DanishSwedish": {
+      "h": "849e6b9533568369",
+      "ja": "デンマーク・スウェーデン戦争 1471年"
+    },
+    "IDS_HYPO_INTRO_DanishSwedish": {
+      "h": "d62530b0aa8d7d93",
+      "ja": "1471年、デンマーク王クリスチャン1世は、カルマル同盟の復活を図ってスウェーデンに侵攻した。"
+    },
+    "IDS_HYPO_BurgundianFlemish": {
+      "h": "3af7ce8a4280774a",
+      "ja": "オテ戦役 1408年"
+    },
+    "IDS_HYPO_INTRO_BurgundianFlemish": {
+      "h": "7fbc45410e696c99",
+      "ja": "1408年、反乱を起こしたリエージュの市民は、ブルゴーニュ公ジャン無畏公とその同盟軍と、リエージュ近郊のオテで会戦した。"
+    },
+    "IDS_HYPO_SwissHabsburg": {
+      "h": "95ad2f586c39448e",
+      "ja": "1：モルガルテン戦役 1315年"
+    },
+    "IDS_HYPO_INTRO_SwissHabsburg": {
+      "h": "c6d32fd1e08497ec",
+      "ja": "1315年、オーストリア公レオポルト1世は、反乱を起こしたウーリ、シュヴィーツ、ウンターヴァルデンの森林カントンのスイス盟約者団を打ち破るため軍を率いた。"
+    },
+    "IDS_HYPO_SwissFribourg": {
+      "h": "f0ae1de88ccdb1b4",
+      "ja": "ラウペン戦役 1339年"
+    },
+    "IDS_HYPO_INTRO_SwissFribourg": {
+      "h": "02a69e5ed6e95573",
+      "ja": "1339年、フリブール市は近隣の封建領主たちとともにベルン市の領土に侵攻した。ベルンはウーリ、シュヴィーツ、ウンターヴァルデンの森林カントンの援軍を得た。"
+    },
+    "IDS_HYPO_BurgundianFrench": {
+      "h": "c2c9647031d042ff",
+      "ja": "百年戦争 1419年"
+    },
+    "IDS_HYPO_INTRO_BurgundianFrench": {
+      "h": "58b3c07bac30522a",
+      "ja": "1419年から1435年にかけて、ブルゴーニュ公フィリップ3世善良公は、王太子（のちのフランス王シャルル7世）シャルルに対抗してイングランドと同盟を結んでいた。"
+    },
+    "IDS_HYPO_FlorenceFreeCompany": {
+      "h": "07d7e0a1d65f9145",
+      "ja": "カンポ・デッレ・モスケ戦役 1359年"
+    },
+    "IDS_HYPO_INTRO_FlorenceFreeCompany": {
+      "h": "cf385fb92ae8e25d",
+      "ja": "1359年、フィレンツェは、コンラート・フォン・ランダウ率いる大傭兵団による恐喝の脅しに対し、軍を編成して対抗した。"
+    },
+    "IDS_HYPO_FlorencePapal": {
+      "h": "0dec8e2f937abf76",
+      "ja": "八聖人戦争 1376年"
+    },
+    "IDS_HYPO_INTRO_FlorencePapal": {
+      "h": "eef36ac1f44e45c9",
+      "ja": "八聖人戦争（1375～1378年）は、教皇グレゴリウス11世と、フィレンツェを中心とするイタリア都市国家の同盟との戦争であった。"
+    },
+    "IDS_HYPO_NaplesGhibelline": {
+      "h": "0a038d5eaf4fc87a",
+      "ja": "ガメナーリオ戦役 1345年"
+    },
+    "IDS_HYPO_INTRO_NaplesGhibelline": {
+      "h": "aa36f7705c80fb42",
+      "ja": "1344年、ナポリのアンジュー家の女王ジョアンナ1世は、モンフェッラート侯ジョヴァンニ2世とそのギベリン派ロンバルディア同盟者との戦争に決着をつけようと、北イタリアへ軍を送った。"
+    },
+    "IDS_HYPO_NaplesHungarian": {
+      "h": "2c2bb08a3cfe4278",
+      "ja": "ハンガリーのナポリ侵攻 1348年"
+    },
+    "IDS_HYPO_INTRO_NaplesHungarian": {
+      "h": "4df81e614822b4cb",
+      "ja": "1345年に弟アンドラーシュ（ナポリ女王ジョアンナ1世の夫）が殺害されると、ハンガリー王ルートヴィヒ1世は、弟の死の報復と、殺害に加担したと信じる女王ジョアンナの廃位のため、1348年にイタリアへ侵攻した。"
+    },
+    "IDS_HYPO_MilaneseFreeCompany": {
+      "h": "9dd8c57e21b1510b",
+      "ja": "カントゥリーノ戦役 1363年"
+    },
+    "IDS_HYPO_INTRO_MilaneseFreeCompany": {
+      "h": "7c3aefa4842091f4",
+      "ja": "1363年、アルバート・ステルツとジョン・ホークウッド率いる白色傭兵団は、モンフェッラート侯のために、ミラノのヴィスコンティ家とその雇われ軍である大傭兵団と戦った。"
+    },
+    "IDS_HYPO_MilaneseFlorentine": {
+      "h": "a0b8512e034d5564",
+      "ja": "ミラノ・フィレンツェ戦争 1391年"
+    },
+    "IDS_HYPO_INTRO_MilaneseFlorentine": {
+      "h": "9efe939078323c8a",
+      "ja": "14世紀後半、フィレンツェは領土拡張を進めるミラノのヴィスコンティ家（のちの公爵家）と幾度も戦争を繰り広げた。"
+    },
+    "IDS_HYPO_TeutonicPoland1": {
+      "h": "4a843b22c6dbaf59",
+      "ja": "1：ポーランド・ドイツ騎士団戦争 1331年"
+    },
+    "IDS_HYPO_INTRO_TeutonicPoland1": {
+      "h": "4492bd88a8a631b5",
+      "ja": "1326年から1332年のポーランド・ドイツ騎士団戦争は、ポメレリア公国の支配をめぐって戦われた。"
+    },
+    "IDS_HYPO_TeutonicPoland2": {
+      "h": "d7b6fde991192d30",
+      "ja": "2：ポーランド・リトアニア・ドイツ騎士団戦争 1410年"
+    },
+    "IDS_HYPO_INTRO_TeutonicPoland2": {
+      "h": "f8847f5d5ff3b16e",
+      "ja": "1409年から1411年のポーランド・リトアニア・ドイツ騎士団戦争は、ポーランドが扇動したジェマイティヤの反乱に対し、ドイツ騎士団がポーランドへ侵攻したことで始まった。"
+    },
+    "IDS_HYPO_PolandLithuania": {
+      "h": "b29aaafa0282f800",
+      "ja": "リトアニア内戦 1390年"
+    },
+    "IDS_HYPO_INTRO_PolandLithuania": {
+      "h": "450e87511ca63a61",
+      "ja": "1389年から92年のリトアニア内戦は、ポーランド王でリトアニア大公のヨガイラと、その従弟ヴィータウタスとの間で、当時地理的にヨーロッパ最大の国家であったリトアニア大公国の支配をめぐって戦われた。"
+    },
+    "IDS_HYPO_PolishBohemian2": {
+      "h": "27ad7d04df96a099",
+      "ja": "2：ポーランド・ボヘミア戦争 1345年"
+    },
+    "IDS_HYPO_INTRO_PolishBohemian2": {
+      "h": "f839d98fe0f55b40",
+      "ja": "1345年から1348年のポーランド・ボヘミア戦争は、シロンスクの支配をめぐって戦われた。"
+    },
+    "IDS_HYPO_LithuanianTatar": {
+      "h": "8e3ded794b8e8bb2",
+      "ja": "ヴォルスクラ川戦役 1399年"
+    },
+    "IDS_HYPO_INTRO_LithuanianTatar": {
+      "h": "8ce1d31531705b3b",
+      "ja": "1399年、リトアニア大公ヴィータウタスは、タタールのジョチ・ウルスの領土に侵攻した。"
+    },
+    "IDS_HYPO_PolishHungarian2": {
+      "h": "eac9f0d475a14cb2",
+      "ja": "2：ポーランド女王ヤドヴィガのルテニア遠征 1387年"
+    },
+    "IDS_HYPO_INTRO_PolishHungarian2": {
+      "h": "b1143a9f71ed8cd2",
+      "ja": "1387年、14歳のポーランド女王ヤドヴィガは、赤ルテニアにあるハンガリー支配下の総督領を併合するため、自ら軍を率いた。"
+    },
+    "IDS_HYPO_RussianTatar": {
+      "h": "b5ca70e782ce2546",
+      "ja": "クリコヴォ戦役 1380年"
+    },
+    "IDS_HYPO_INTRO_RussianTatar": {
+      "h": "04e1e1439ba81e8d",
+      "ja": "1380年、ママイ率いるジョチ・ウルスの軍はモスクワに進軍した。これにモスクワ公ドミトリーが立ち向かった。"
+    },
+    "IDS_HYPO_RussianLithuanian2": {
+      "h": "a89ba37f758a9a58",
+      "ja": "2：リトアニア・モスクワ戦争 1368年"
+    },
+    "IDS_HYPO_INTRO_RussianLithuanian2": {
+      "h": "34aea3dcf0df0c36",
+      "ja": "1368年から1372年のリトアニア・モスクワ戦争は、リトアニア大公アルギルダス率いるリトアニア軍によるモスクワ領への侵攻から始まった。"
+    },
+    "IDS_HYPO_HungarianAustrian2": {
+      "h": "09d4a8f04c746551",
+      "ja": "2：ハンガリー・オーストリア戦争 1337年"
+    },
+    "IDS_HYPO_INTRO_HungarianAustrian2": {
+      "h": "a760ba339fe90059",
+      "ja": "1337年、ハンガリー王カール（カーロイ）1世は、反抗的なクロアチアのバボニッチ家およびケーセギ家の臣下と同盟していたオーストリアに攻撃を仕掛けた。"
+    },
+    "IDS_HYPO_HungarianLithuanian": {
+      "h": "3f0f276d6b0c5c1d",
+      "ja": "ハンガリー・リトアニア戦争 1377年"
+    },
+    "IDS_HYPO_INTRO_HungarianLithuanian": {
+      "h": "58cdf5ab0aefe423",
+      "ja": "1377年、1370年にポーランド王として戴冠していたハンガリー王ルートヴィヒ（ラヨシュ）1世は、リトアニアによるポーランド襲撃への報復として、リトアニア大公国に侵攻した。"
+    },
+    "IDS_HYPO_HungarianTatar": {
+      "h": "20285a2a54fce895",
+      "ja": "ハンガリー・タタール戦争 1345年"
+    },
+    "IDS_HYPO_INTRO_HungarianTatar": {
+      "h": "4040af42dc5acddc",
+      "ja": "1345年、ハンガリー王ルートヴィヒ（ラヨシュ）1世は、タタールによるハンガリー襲撃への報復として、ジョチ・ウルスの領土に軍を送って侵攻した。"
+    },
+    "IDS_HYPO_BohemianImperial2": {
+      "h": "0d1c5ec3aaecbad3",
+      "ja": "2：帝国内戦 1346年"
+    },
+    "IDS_HYPO_INTRO_BohemianImperial2": {
+      "h": "472d55ce4cc497e4",
+      "ja": "1346年、神聖ローマ帝国の選帝侯たちは、皇帝ルートヴィヒ4世に対抗して、ボヘミア王カール（カレル）1世をローマ王（ドイツ王）に選出した。"
+    },
+    "IDS_ARMY_ML_LITHUANIAN": {
+      "h": "3b395bb72bce1f89",
+      "ja": "リトアニア 1360～1392年"
+    }
+  }
+}

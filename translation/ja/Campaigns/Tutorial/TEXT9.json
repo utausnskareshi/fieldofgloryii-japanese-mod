@@ -1,0 +1,61 @@
+{
+  "source": "Campaigns/Tutorial/TEXT9.TXT",
+  "entries": {
+    "IDS_CUSTOMGENERAL_16": {
+      "h": "da7c952dabd608ad",
+      "ja": "エスティエンヌ・ド・ブラケモン"
+    },
+    "IDS_CUSTOMGENERAL_1": {
+      "h": "4a827d725d9b3862",
+      "ja": "アンドリース・ファン・デル・プラーツェ"
+    },
+    "IDS_CUSTOMGENERAL_2": {
+      "h": "4145e269d4d36f88",
+      "ja": "シフィエントペルク2世公"
+    },
+    "IDS_CUSTOMGENERAL_3": {
+      "h": "7195015465aacc8b",
+      "ja": "ゲルハルト・フォン・マルベルク"
+    },
+    "IDS_CUSTOMGENERAL_4": {
+      "h": "474c5ab3a37511c5",
+      "ja": "ディートマル・フォン・ヴァルデック"
+    },
+    "IDS_CUSTOMGENERAL_5": {
+      "h": "5ee2312d4afe3b2e",
+      "ja": "エッケハルト・フォン・ベルク"
+    },
+    "IDS_CUSTOMGENERAL_6": {
+      "h": "410d3686a53d1d22",
+      "ja": "ヤクプ・コラ"
+    },
+    "IDS_CUSTOMGENERAL_7": {
+      "h": "d17a719271d2f4ee",
+      "ja": "シモン・リソフスキ"
+    },
+    "IDS_CUSTOMGENERAL_8": {
+      "h": "8db2d5b7981e2dfe",
+      "ja": "ムスチスラフ・ムスチスラヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_9": {
+      "h": "0a5987fc02106379",
+      "ja": "ロスチスラフ・ボグダネヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_10": {
+      "h": "8ee783d88b3d3a51",
+      "ja": "イオシフ・チェスラヴェヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_11": {
+      "h": "bf11093c931a8c3a",
+      "ja": "国王アンドラーシュ"
+    },
+    "IDS_CUSTOMGENERAL_12": {
+      "h": "7aea9fc2d6ef605a",
+      "ja": "ヤカブ・ウーイラキ"
+    },
+    "IDS_CUSTOMGENERAL_13": {
+      "h": "417823e37c492816",
+      "ja": "ヘンリク・セーチェーニ"
+    }
+  }
+}

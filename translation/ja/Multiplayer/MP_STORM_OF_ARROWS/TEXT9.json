@@ -1,0 +1,1277 @@
+{
+  "source": "Multiplayer/MP_STORM_OF_ARROWS/TEXT9.TXT",
+  "entries": {
+    "IDS_AUTO_MARKER_1": {
+      "h": "b829685108fcd034",
+      "ja": "スモルカ川"
+    },
+    "IDS_AUTO_MARKER_2": {
+      "h": "e2b44b406af07131",
+      "ja": "ドン川のタティンキ浅瀬へ"
+    },
+    "IDS_AUTO_MARKER_3": {
+      "h": "9b099efda1a1f4f9",
+      "ja": "赤い丘"
+    },
+    "IDS_CUSTOMGENERAL_1": {
+      "h": "9773842e3bc62a21",
+      "ja": "ママイ"
+    },
+    "IDS_CUSTOMGENERAL_2": {
+      "h": "92ecf68303e615cc",
+      "ja": "ブレク・ハン"
+    },
+    "IDS_CUSTOMGENERAL_3": {
+      "h": "7530e8327f093839",
+      "ja": "テリャク"
+    },
+    "IDS_CUSTOMGENERAL_4": {
+      "h": "28ba8ea2b8a4caf9",
+      "ja": "アルツァフ公"
+    },
+    "IDS_CUSTOMGENERAL_5": {
+      "h": "1397b1d1af964f29",
+      "ja": "チェルケスの指導者"
+    },
+    "IDS_CUSTOMGENERAL_6": {
+      "h": "02f2cb3cbaaf5466",
+      "ja": "ドミトリー・イヴァノヴィチ公"
+    },
+    "IDS_CUSTOMGENERAL_7": {
+      "h": "986b2dd510c98207",
+      "ja": "ミハイル・イヴァノヴィチ・アキンフォフ"
+    },
+    "IDS_CUSTOMGENERAL_8": {
+      "h": "df13b4e2eb6f9342",
+      "ja": "ミクラ・ヴァシーリエヴィチ・ヴェリヤミノフ"
+    },
+    "IDS_CUSTOMGENERAL_9": {
+      "h": "29705d705b26bdef",
+      "ja": "ニコライ・ヴェリヤミノフ"
+    },
+    "IDS_CUSTOMGENERAL_10": {
+      "h": "604769b449da1b8a",
+      "ja": "ヴァシーリー・ヴァシーリエヴィチ公"
+    },
+    "IDS_CUSTOMGENERAL_11": {
+      "h": "3a29333a416908ca",
+      "ja": "ウラジーミル・アンドレーエヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_12": {
+      "h": "68d761de68b971a7",
+      "ja": "サバン・ハルジャ"
+    },
+    "IDS_CUSTOMUNITNAME_1": {
+      "h": "2482b0ddd87655d6",
+      "ja": "アルメニア槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_2": {
+      "h": "4d811d336390567d",
+      "ja": "アルメニア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_3": {
+      "h": "84ba05a218840c0e",
+      "ja": "アルメニア軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_4": {
+      "h": "b3266914e68e9584",
+      "ja": "アルメニアの貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_5": {
+      "h": "7f29389c7cb7660d",
+      "ja": "タタール騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_6": {
+      "h": "b40ace97e06c4fc6",
+      "ja": "タタール軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_7": {
+      "h": "17bfdfbf4c22065e",
+      "ja": "タタール精鋭騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_8": {
+      "h": "bd74b54c0b24a93a",
+      "ja": "チェルケス軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_9": {
+      "h": "63a0f178bce4e80d",
+      "ja": "タタール重装甲騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_10": {
+      "h": "01f0a7956e63e8c2",
+      "ja": "フリャージのパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_11": {
+      "h": "0f44dbdbdcda46ac",
+      "ja": "反乱タタール軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_12": {
+      "h": "ab9a5fadefe1d460",
+      "ja": "ルーシ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_13": {
+      "h": "dbe98c69b4cbb890",
+      "ja": "リトアニア貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_14": {
+      "h": "98c2db153c5b6088",
+      "ja": "ボヤール騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_15": {
+      "h": "fdff5c31d5cf03dd",
+      "ja": "公のドヴォル騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_16": {
+      "h": "7f84450c68a1912c",
+      "ja": "下馬したボヤール騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_17": {
+      "h": "862e75e22dee1737",
+      "ja": "ベセルメン弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_18": {
+      "h": "b7ce187cb3742892",
+      "ja": "ブルガール騎兵"
+    },
+    "IDS_SCN_PERESVETWINS_BP0TEXT": {
+      "h": "b475f85fa3d015d3",
+      "ja": "一騎打ちの初撃で両者とも討ち死にしたが、ペレスヴェトの亡骸は鞍上にとどまり、テミル＝ムルザの遺体は地に落ちた！ルーシ軍はこれを吉兆と受け止め、全部隊の士気がわずかに上昇する。"
+    },
+    "IDS_SCN_PERESVETLOSES_BP0TEXT": {
+      "h": "d87b6d1c354a388e",
+      "ja": "ペレスヴェトはタタールの勇士に討ち取られた！ルーシ軍はこれを凶兆と受け止め、全部隊の士気がわずかに低下する。"
+    },
+    "IDS_SCN_KULIKOVO_RUS2_BP0TEXT": {
+      "h": "30a4484a7b057bcd",
+      "ja": "戦いが佳境に入り、ウラジーミル・アンドレーエヴィチとその師団が攻撃できるようになった！"
+    },
+    "IDS_AUTO_MARKER_4": {
+      "h": "9565490bc68d9098",
+      "ja": "クリコヴォ"
+    },
+    "IDS_AUTO_MARKER_5": {
+      "h": "e56cba77c3bfa48b",
+      "ja": "ダニロフカ"
+    },
+    "IDS_AUTO_MARKER_6": {
+      "h": "6feca5b21236992b",
+      "ja": "ロジュデストヴェノ"
+    },
+    "IDS_CUSTOMUNITNAME_19": {
+      "h": "80c568a255768e71",
+      "ja": "ブルガール歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_20": {
+      "h": "84394e444b9f81e5",
+      "ja": "ブルガール弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_21": {
+      "h": "57be0243b054c519",
+      "ja": "チェルケス騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_22": {
+      "h": "db90db07d47d03b1",
+      "ja": "チェルケス貴族騎兵"
+    },
+    "IDS_AUTO_MARKER_0": {
+      "h": "264ac649ba183d0f",
+      "ja": "ネプリャドヴァ川"
+    },
+    "IDS_CUSTOMUNITNAME_23": {
+      "h": "b7948774973e792d",
+      "ja": "ベセルメン槍兵"
+    },
+    "IDS_AUTO_MARKER_7": {
+      "h": "b705d16ff9b2ce33",
+      "ja": "タンネンベルク"
+    },
+    "IDS_AUTO_MARKER_8": {
+      "h": "a5d4da14f4eb92e4",
+      "ja": "グルンヴァルト"
+    },
+    "IDS_AUTO_MARKER_9": {
+      "h": "882a64019211c3c1",
+      "ja": "ルートヴィヒスドルフ"
+    },
+    "IDS_AUTO_MARKER_10": {
+      "h": "6b9cb38ca30ecbf9",
+      "ja": "ウルノヴォ"
+    },
+    "IDS_AUTO_MARKER_11": {
+      "h": "127a1440417b71e6",
+      "ja": "ログドヴォ"
+    },
+    "IDS_AUTO_MARKER_12": {
+      "h": "2c860e2d9c6ce249",
+      "ja": "ラウベン湖"
+    },
+    "IDS_CUSTOMUNITNAME_24": {
+      "h": "00ceb63fed1f53c7",
+      "ja": "ポーランド・ストシェルツィ"
+    },
+    "IDS_CUSTOMUNITNAME_25": {
+      "h": "694eb8f9ee744372",
+      "ja": "スモレンスク・ボヤール騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_26": {
+      "h": "38aff59cdf1d61d4",
+      "ja": "リトアニア軽砲"
+    },
+    "IDS_CUSTOMUNITNAME_27": {
+      "h": "dbe98c69b4cbb890",
+      "ja": "リトアニア貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_28": {
+      "h": "db96176bdd0c569d",
+      "ja": "リトアニア槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_29": {
+      "h": "c8d898eb5ecac02d",
+      "ja": "リトアニア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_30": {
+      "h": "845b02ba4c79852c",
+      "ja": "民兵のパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_31": {
+      "h": "663700a5be247b55",
+      "ja": "民兵斧兵"
+    },
+    "IDS_CUSTOMUNITNAME_32": {
+      "h": "50ecd6f455f0c04c",
+      "ja": "セルビア軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_33": {
+      "h": "1f624a880b2e828f",
+      "ja": "ワラキア軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_34": {
+      "h": "9a11d8a2459d18a5",
+      "ja": "ボヘミア重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_35": {
+      "h": "0591b94e4e7c5b24",
+      "ja": "十字軍重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_36": {
+      "h": "77366d9dda4e9c7a",
+      "ja": "トゥルコポール"
+    },
+    "IDS_CUSTOMUNITNAME_37": {
+      "h": "02d2c53893ab8682",
+      "ja": "エクィテス・プルテニ"
+    },
+    "IDS_CUSTOMUNITNAME_38": {
+      "h": "5cede01db5ed2e26",
+      "ja": "ドイツ騎士団軽砲"
+    },
+    "IDS_CUSTOMGENERAL_13": {
+      "h": "4ca239d4f6edd059",
+      "ja": "ヴワディスワフ2世ヤギェウォ王"
+    },
+    "IDS_CUSTOMGENERAL_14": {
+      "h": "46597197510b0690",
+      "ja": "ヴィータウタス大公"
+    },
+    "IDS_CUSTOMGENERAL_15": {
+      "h": "68835fb5407b4a29",
+      "ja": "ユーリー公"
+    },
+    "IDS_CUSTOMGENERAL_16": {
+      "h": "723570ebf452df66",
+      "ja": "クラクフ侍従長"
+    },
+    "IDS_CUSTOMGENERAL_17": {
+      "h": "e68ce33b24739851",
+      "ja": "マシュコヴィツェのジンドラム"
+    },
+    "IDS_CUSTOMGENERAL_18": {
+      "h": "fbfad4a0b910a866",
+      "ja": "シモン・レングヴェニス公"
+    },
+    "IDS_CUSTOMGENERAL_19": {
+      "h": "b0b2888a15fcded6",
+      "ja": "ジャラール・アッディーン"
+    },
+    "IDS_CUSTOMGENERAL_20": {
+      "h": "683976891ea0da50",
+      "ja": "ウルリヒ・フォン・ユンギンゲン"
+    },
+    "IDS_CUSTOMGENERAL_21": {
+      "h": "679e221535e8d86a",
+      "ja": "フリードリヒ・ヴァレンローデ"
+    },
+    "IDS_CUSTOMGENERAL_22": {
+      "h": "0c8cc671d0477b84",
+      "ja": "コンラート・フォン・リヒテンシュタイン"
+    },
+    "IDS_CUSTOMGENERAL_23": {
+      "h": "5afd57b95a426132",
+      "ja": "マルクヴァルト・フォン・ザルツバッハ"
+    },
+    "IDS_CUSTOMGENERAL_24": {
+      "h": "6b407cea96eb55b1",
+      "ja": "ハインリヒ・シャウムブルク"
+    },
+    "IDS_CUSTOMGENERAL_25": {
+      "h": "c60787bfec0d49d5",
+      "ja": "ポモジェ公カジミェシュ5世"
+    },
+    "IDS_CUSTOMGENERAL_26": {
+      "h": "088d2c0cfb9437c3",
+      "ja": "白公コンラト7世"
+    },
+    "IDS_AUTO_MARKER_13": {
+      "h": "2c22fe8348587ff7",
+      "ja": "ドイツ騎士団の野営地"
+    },
+    "IDS_AUTO_MARKER_14": {
+      "h": "70c5341d78a87a83",
+      "ja": "ポーランド軍野営地"
+    },
+    "IDS_AUTO_MARKER_15": {
+      "h": "f3368efea1a498f9",
+      "ja": "リトアニア軍野営地"
+    },
+    "IDS_SCN_GRUNWALD_1_BP0TEXT": {
+      "h": "db5cf3e5bef8bbac",
+      "ja": "小雨が降り、戦闘の終わりまですべての火薬兵器が発射できなくなった。"
+    },
+    "IDS_CUSTOMUNITNAME_39": {
+      "h": "c24a8788e60fa5b2",
+      "ja": "新任騎士"
+    },
+    "IDS_AUTO_MARKER_16": {
+      "h": "ed5ce8b0665014e1",
+      "ja": "ブラムベルク村"
+    },
+    "IDS_AUTO_MARKER_17": {
+      "h": "515c927937d59248",
+      "ja": "ラウペン城へ"
+    },
+    "IDS_AUTO_REINF_0_BP0TEXT": {
+      "h": "e78863fbc6671a8a",
+      "ja": "新たに叙任されたフリブール騎士が側面迂回を終えて到着した。~~ベルン軍の予備隊は、背後に敵騎士が現れたことに動揺し、敗走した！"
+    },
+    "IDS_SCN_LAUPEN1_BP0TEXT": {
+      "h": "fd96b50728ca6fa3",
+      "ja": "フリブール予備隊はまだ戦いの準備中で、数ターンの間は動けない。"
+    },
+    "IDS_SCN_LAUPEN2_BP0TEXT": {
+      "h": "c0fd4b10a4db3279",
+      "ja": "フリブール予備隊が前進できる態勢になった！"
+    },
+    "IDS_SIDENAME_LAUPEN_S_0": {
+      "h": "6ec6b25748dbbe7a",
+      "ja": "ベルン"
+    },
+    "IDS_SIDENAME_LAUPEN_S_1": {
+      "h": "9ca13dd0d7c5bf87",
+      "ja": "フリブール"
+    },
+    "IDS_SIDENAME_LAUPEN_I_0": {
+      "h": "9ca13dd0d7c5bf87",
+      "ja": "フリブール"
+    },
+    "IDS_SIDENAME_LAUPEN_I_1": {
+      "h": "6ec6b25748dbbe7a",
+      "ja": "ベルン"
+    },
+    "IDS_AUTO_MARKER_18": {
+      "h": "17ca42a680151b64",
+      "ja": "ブラムベルク"
+    },
+    "IDS_CUSTOMGENERAL_27": {
+      "h": "69fcbc419d00fb51",
+      "ja": "ルドルフ・フォン・エルラッハ"
+    },
+    "IDS_CUSTOMGENERAL_28": {
+      "h": "076429a5044212e7",
+      "ja": "ヴァイセンブルク領主"
+    },
+    "IDS_CUSTOMGENERAL_29": {
+      "h": "17ee81829ee11b46",
+      "ja": "森林州の隊長"
+    },
+    "IDS_CUSTOMGENERAL_30": {
+      "h": "047fc59f05b21099",
+      "ja": "ベルンの隊長"
+    },
+    "IDS_CUSTOMGENERAL_31": {
+      "h": "ab2a17411111dacb",
+      "ja": "ルドルフ3世・フォン・ニダウ"
+    },
+    "IDS_CUSTOMGENERAL_32": {
+      "h": "3ee488c8094b3d63",
+      "ja": "ジェラール・ド・ヴァランジャン"
+    },
+    "IDS_CUSTOMGENERAL_33": {
+      "h": "47b5eb555c4b8698",
+      "ja": "アールベルク伯"
+    },
+    "IDS_CUSTOMGENERAL_34": {
+      "h": "4b32c93b295c5d6e",
+      "ja": "フリブール市長"
+    },
+    "IDS_CUSTOMUNITNAME_40": {
+      "h": "0106121ad3b7de77",
+      "ja": "森林州歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_41": {
+      "h": "9c926b6cd499de33",
+      "ja": "フリブール歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_42": {
+      "h": "36703b1e88513bc8",
+      "ja": "アンファン・ペルデュ"
+    },
+    "IDS_CUSTOMUNITNAME_43": {
+      "h": "7536e20f6c512209",
+      "ja": "ベルン歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_44": {
+      "h": "66eaf3317cdc8e3f",
+      "ja": "封建歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_45": {
+      "h": "deb42aa8d3d8035a",
+      "ja": "封建徴集兵"
+    },
+    "IDS_CUSTOMUNITNAME_46": {
+      "h": "bf87c69ca98bc0d7",
+      "ja": "封建弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_47": {
+      "h": "0ef8079701c43759",
+      "ja": "フリブール弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_48": {
+      "h": "bc2fc699d605c518",
+      "ja": "同盟軍歩兵"
+    },
+    "IDS_AUTO_MARKER_19": {
+      "h": "2f30c192bece31d5",
+      "ja": "ベルンへ"
+    },
+    "IDS_SCN_COURTRAI1_BP0TEXT": {
+      "h": "5d691ed2d63d154f",
+      "ja": "ブルッヘ師団を動かせるようになった。"
+    },
+    "IDS_SCN_COURTRAI2_BP0TEXT": {
+      "h": "53367a22abe4d4a8",
+      "ja": "東フランドル師団を動かせるようになった。"
+    },
+    "IDS_SCN_COURTRAI3_BP0TEXT": {
+      "h": "8b70ac9fb3a178ff",
+      "ja": "フランドル軍の最前線の全師団を動かせるようになった。"
+    },
+    "IDS_SCN_COURTRAI4_BP0TEXT": {
+      "h": "d2e257b58f713168",
+      "ja": "緒戦の小競り合いののち、フランドル軍の歩兵は、フランス軍の弩の射撃を避けるため、小川の少し後方へ退いた。双方の飛び道具部隊は、いまや弾薬が乏しくなっている。フランドル軍の前線の師団は、フランス騎士が大挙して小川を渡ってからしばらくたつまで動かせない。"
+    },
+    "IDS_AUTO_MARKER_20": {
+      "h": "419fb3b818e6e106",
+      "ja": "城"
+    },
+    "IDS_AUTO_MARKER_21": {
+      "h": "eab5f2b796663bd7",
+      "ja": "聖母教会"
+    },
+    "IDS_AUTO_MARKER_22": {
+      "h": "7fc01d1a43f07f1d",
+      "ja": "クルトレー"
+    },
+    "IDS_AUTO_MARKER_23": {
+      "h": "6846d84df57ab852",
+      "ja": "修道院"
+    },
+    "IDS_AUTO_MARKER_24": {
+      "h": "a1c139b6a1949922",
+      "ja": "リス川"
+    },
+    "IDS_AUTO_MARKER_25": {
+      "h": "1187331e707405d0",
+      "ja": "ヘントへ"
+    },
+    "IDS_AUTO_MARKER_26": {
+      "h": "f1edab6980f9fc22",
+      "ja": "フローニンゲ小川"
+    },
+    "IDS_AUTO_MARKER_27": {
+      "h": "e2ec365e3d76c2d0",
+      "ja": "フローテ・ベーク"
+    },
+    "IDS_AUTO_MARKER_28": {
+      "h": "8f8f958d8bc52648",
+      "ja": "アウデナールデへ"
+    },
+    "IDS_CUSTOMGENERAL_35": {
+      "h": "db4bdee998dd0b77",
+      "ja": "ウィレム・ファン・ユーリヒ"
+    },
+    "IDS_CUSTOMGENERAL_36": {
+      "h": "648a81d267fb56fa",
+      "ja": "ギー・ド・ナミュール"
+    },
+    "IDS_CUSTOMGENERAL_37": {
+      "h": "f13158fb6ee73a78",
+      "ja": "ヤン・ファン・レネッセ"
+    },
+    "IDS_CUSTOMGENERAL_38": {
+      "h": "ff34f1a67dea70d7",
+      "ja": "ヘンドリク・ファン・ロンツェン"
+    },
+    "IDS_CUSTOMGENERAL_39": {
+      "h": "21a12df600876c6a",
+      "ja": "アルトワ伯ロベール2世"
+    },
+    "IDS_CUSTOMGENERAL_40": {
+      "h": "9cbcd85a6bf08b1c",
+      "ja": "ラウル・ド・ネール"
+    },
+    "IDS_CUSTOMGENERAL_41": {
+      "h": "397a1fa276cf39b3",
+      "ja": "ルイ・ド・クレルモン"
+    },
+    "IDS_CUSTOMGENERAL_42": {
+      "h": "94b3159ac122c0d4",
+      "ja": "ジャック・ド・サン＝ポル"
+    },
+    "IDS_CUSTOMUNITNAME_49": {
+      "h": "0c07c46921c9010a",
+      "ja": "クルトレー軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_50": {
+      "h": "47f1638358cd5fd0",
+      "ja": "ブルッヘ軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_51": {
+      "h": "bbfa0b107595314c",
+      "ja": "東フランドル軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_52": {
+      "h": "926113bcaf210de9",
+      "ja": "イーペル歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_53": {
+      "h": "cba4f0ce31f0006b",
+      "ja": "ブルッヘ歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_54": {
+      "h": "9375cd21207b902f",
+      "ja": "ブルッヘ自由区歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_55": {
+      "h": "7b64076440396a98",
+      "ja": "東フランドル歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_56": {
+      "h": "a102075dd960350d",
+      "ja": "ブルッヘ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_57": {
+      "h": "facc031798bbe96c",
+      "ja": "ブルッヘ自由区槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_58": {
+      "h": "f058b7068c1c0013",
+      "ja": "東フランドル槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_59": {
+      "h": "d3cd891a1e3dbe07",
+      "ja": "東フランドル軽投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_60": {
+      "h": "6d9c5bbdb25306e7",
+      "ja": "ブルッヘ軽投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_61": {
+      "h": "1c9e45a6a0e64e6e",
+      "ja": "ブルッヘ軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_62": {
+      "h": "ba301bc8b74c0629",
+      "ja": "東フランドル軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_63": {
+      "h": "24fdc5830e700e5a",
+      "ja": "予備歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_64": {
+      "h": "1dec7f6238d2186c",
+      "ja": "下馬したフランドル騎士"
+    },
+    "IDS_CUSTOMUNITNAME_65": {
+      "h": "45e7edf76802a977",
+      "ja": "フランス軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_66": {
+      "h": "79a905cd4555abcd",
+      "ja": "フランス軽投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_67": {
+      "h": "1ebcecddc21f2bee",
+      "ja": "フランスの騎士と従士"
+    },
+    "IDS_CUSTOMUNITNAME_68": {
+      "h": "40579aa782db94f9",
+      "ja": "ブルッヘのパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_69": {
+      "h": "731bea22d96d73c3",
+      "ja": "ブルッヘ自由区のパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_70": {
+      "h": "9a50050f569c41f1",
+      "ja": "東フランドルのパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_71": {
+      "h": "93ba2652a0356637",
+      "ja": "下馬したフランス騎士と従士"
+    },
+    "IDS_AUTO_MARKER_29": {
+      "h": "a4203b5648fa3233",
+      "ja": "破壊された橋"
+    },
+    "IDS_AUTO_MARKER_30": {
+      "h": "a4203b5648fa3233",
+      "ja": "破壊された橋"
+    },
+    "IDS_AUTO_MARKER_31": {
+      "h": "a4203b5648fa3233",
+      "ja": "破壊された橋"
+    },
+    "IDS_CUSTOMUNITNAME_72": {
+      "h": "fea06ebebaea2e87",
+      "ja": "イーペルのパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMGENERAL_43": {
+      "h": "2d6d57078532b61d",
+      "ja": "マチュー・ド・トリー"
+    },
+    "IDS_CUSTOMGENERAL_44": {
+      "h": "5a1d620f44f6611b",
+      "ja": "ジョフロワ・ド・ブラバン"
+    },
+    "IDS_CUSTOMUNITNAME_73": {
+      "h": "8fd689f46d140b6c",
+      "ja": "予備弩兵"
+    },
+    "IDS_CUSTOMGENERAL_45": {
+      "h": "b37a47920e1b3e0f",
+      "ja": "ギー・ド・ネール元帥"
+    },
+    "IDS_CUSTOMGENERAL_46": {
+      "h": "91a16e885c27ed3f",
+      "ja": "大元帥シャルル・ダルブレ"
+    },
+    "IDS_CUSTOMGENERAL_47": {
+      "h": "ac82ba68efe77a52",
+      "ja": "アランソン公"
+    },
+    "IDS_CUSTOMGENERAL_48": {
+      "h": "48ca979acedfd80d",
+      "ja": "ブシコー元帥"
+    },
+    "IDS_CUSTOMGENERAL_49": {
+      "h": "9a82b89a39d81bf5",
+      "ja": "ルイ・ド・ボスルドン"
+    },
+    "IDS_CUSTOMGENERAL_50": {
+      "h": "255cdf32b93e81bb",
+      "ja": "ヘンリー5世王"
+    },
+    "IDS_CUSTOMGENERAL_51": {
+      "h": "ba86c4f10dd6493f",
+      "ja": "ヨーク公エドワード"
+    },
+    "IDS_CUSTOMGENERAL_52": {
+      "h": "b4e07f6964b154a8",
+      "ja": "トマス・キャモイズ男爵"
+    },
+    "IDS_CUSTOMGENERAL_53": {
+      "h": "0ddc44a14711a67e",
+      "ja": "トマス・アーピンガム卿"
+    },
+    "IDS_CUSTOMUNITNAME_74": {
+      "h": "4afa703a4b5bc5bb",
+      "ja": "イングランド重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_75": {
+      "h": "230471b7752ee467",
+      "ja": "フランス重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_76": {
+      "h": "bfa7c3d7b4463f8d",
+      "ja": "フランス騎乗重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_77": {
+      "h": "9414f60f64ffec06",
+      "ja": "フランス・ヴージェ兵"
+    },
+    "IDS_CUSTOMUNITNAME_78": {
+      "h": "f6c298293d094f16",
+      "ja": "フランス・グロ・ヴァレ"
+    },
+    "IDS_CUSTOMUNITNAME_79": {
+      "h": "e91b387725018b93",
+      "ja": "ジェノヴァ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_80": {
+      "h": "46910352d914efd1",
+      "ja": "フランス弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_81": {
+      "h": "0123c7d573a6aa17",
+      "ja": "フランス長弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_82": {
+      "h": "cc4f234cf4e17464",
+      "ja": "フランス・ビデ"
+    },
+    "IDS_CUSTOMUNITNAME_83": {
+      "h": "1e559f93edfbad12",
+      "ja": "フランス・リボー"
+    },
+    "IDS_AUTO_MARKER_32": {
+      "h": "927249404ee14f81",
+      "ja": "アジャンクール城"
+    },
+    "IDS_AUTO_MARKER_33": {
+      "h": "5659e209eeaefa72",
+      "ja": "メゾンセルへ"
+    },
+    "IDS_AUTO_MARKER_34": {
+      "h": "bbeabdf33a6f2a35",
+      "ja": "カレーへ"
+    },
+    "IDS_AUTO_MARKER_35": {
+      "h": "ea1dee9c9f909b63",
+      "ja": "トラムクールへ"
+    },
+    "IDS_AUTO_REINF_1_BP0TEXT": {
+      "h": "eb1950964969b91f",
+      "ja": "フランスの重装兵と農民の部隊がイングランド軍の背後に出現した！"
+    },
+    "IDS_GENERAL102001": {
+      "h": "4dce489036a77202",
+      "ja": "イザンバール・ダザンクール"
+    },
+    "IDS_AUTO_MARKER_36": {
+      "h": "47d2a3ecb30f61a2",
+      "ja": "メ川"
+    },
+    "IDS_AUTO_MARKER_37": {
+      "h": "7cf5f2255764c71a",
+      "ja": "クレシー"
+    },
+    "IDS_AUTO_MARKER_38": {
+      "h": "ba8fdba5f5e11791",
+      "ja": "ワディクールへ"
+    },
+    "IDS_AUTO_MARKER_39": {
+      "h": "befca5c8c2f9d476",
+      "ja": "エストレへ"
+    },
+    "IDS_AUTO_MARKER_40": {
+      "h": "0fcee5fe2f3722dc",
+      "ja": "ヴァレ・デ・クレール"
+    },
+    "IDS_AUTO_MARKER_41": {
+      "h": "ca0fdb9689412681",
+      "ja": "クレシーの森"
+    },
+    "IDS_AUTO_MARKER_42": {
+      "h": "0daa97eb7e3927f3",
+      "ja": "クレシー農場"
+    },
+    "IDS_AUTO_REINF_2_BP0TEXT": {
+      "h": "77d47ae375b645bb",
+      "ja": "フランス歩兵が到着した。"
+    },
+    "IDS_AUTO_REINF_3_BP0TEXT": {
+      "h": "30c6a0d8fa4b88a8",
+      "ja": "さらなるフランス歩兵が到着した。"
+    },
+    "IDS_AUTO_REINF_4_BP0TEXT": {
+      "h": "30c6a0d8fa4b88a8",
+      "ja": "さらなるフランス歩兵が到着した。"
+    },
+    "IDS_AUTO_REINF_5_BP0TEXT": {
+      "h": "30c6a0d8fa4b88a8",
+      "ja": "さらなるフランス歩兵が到着した。"
+    },
+    "IDS_CUSTOMGENERAL_54": {
+      "h": "04c5c45fb57af3f8",
+      "ja": "エドワード3世王"
+    },
+    "IDS_CUSTOMGENERAL_55": {
+      "h": "644d1244d53b7630",
+      "ja": "黒太子"
+    },
+    "IDS_CUSTOMGENERAL_56": {
+      "h": "7ad9cd5436bcfdb9",
+      "ja": "アランデル伯"
+    },
+    "IDS_CUSTOMGENERAL_57": {
+      "h": "b7d5537bbe6d1972",
+      "ja": "ウォリック伯"
+    },
+    "IDS_CUSTOMGENERAL_58": {
+      "h": "f57509fee5fe6599",
+      "ja": "オドーネ・ドーリア"
+    },
+    "IDS_CUSTOMGENERAL_59": {
+      "h": "9560395995ad758b",
+      "ja": "アランソン伯シャルル"
+    },
+    "IDS_CUSTOMGENERAL_60": {
+      "h": "59b4b518a66cb7ac",
+      "ja": "ボヘミア王ヨハン"
+    },
+    "IDS_CUSTOMGENERAL_61": {
+      "h": "11c5db34a5277b5f",
+      "ja": "ブロワ伯ルイ"
+    },
+    "IDS_CUSTOMGENERAL_62": {
+      "h": "228312ec3758e353",
+      "ja": "ロレーヌ公ラウル"
+    },
+    "IDS_CUSTOMGENERAL_63": {
+      "h": "8396afe9e01d4d98",
+      "ja": "フィリップ6世王"
+    },
+    "IDS_CUSTOMGENERAL_64": {
+      "h": "cd8e897a9a9bb028",
+      "ja": "マヨルカ王ハイメ2世"
+    },
+    "IDS_CUSTOMUNITNAME_84": {
+      "h": "000556344fbc4f44",
+      "ja": "パヴィスを持たないジェノヴァのパヴィス兵"
+    },
+    "IDS_CUSTOMGENERAL_65": {
+      "h": "2681f2e8cbbd6f3c",
+      "ja": "ジョン・ホークウッド卿"
+    },
+    "IDS_CUSTOMGENERAL_66": {
+      "h": "239004ae6f36eeb9",
+      "ja": "バルトロメオ・チェルミソーネ"
+    },
+    "IDS_CUSTOMGENERAL_67": {
+      "h": "5176702ea09b1fd6",
+      "ja": "フランチェスコ・ノヴェッロ"
+    },
+    "IDS_CUSTOMGENERAL_68": {
+      "h": "a6b3b4ca9a59ed4a",
+      "ja": "ジョヴァンニ・ウバルディーニ"
+    },
+    "IDS_CUSTOMGENERAL_69": {
+      "h": "405b8c5bb011c956",
+      "ja": "アントニオ・ピオ"
+    },
+    "IDS_CUSTOMGENERAL_70": {
+      "h": "538586f2740d1fd8",
+      "ja": "ジョヴァンニ・オルデラッフィ"
+    },
+    "IDS_CUSTOMGENERAL_71": {
+      "h": "c48c412ce1ee595f",
+      "ja": "ウゴロット・ビアンカルド"
+    },
+    "IDS_CUSTOMGENERAL_72": {
+      "h": "ebbcad0a77e19b96",
+      "ja": "アンクル伯"
+    },
+    "IDS_CUSTOMGENERAL_73": {
+      "h": "9a8b4dc0429fa6b2",
+      "ja": "オスタージョ・ダ・ポレンタ"
+    },
+    "IDS_CUSTOMGENERAL_74": {
+      "h": "8b025b14d2176cfc",
+      "ja": "タッデオ・ダル・ヴェルメ"
+    },
+    "IDS_CUSTOMGENERAL_75": {
+      "h": "727cf9f3d529f2f9",
+      "ja": "ベネデット・ダ・マルチェージネ"
+    },
+    "IDS_CUSTOMGENERAL_76": {
+      "h": "c6cab90448647887",
+      "ja": "ルドヴィコ・カンテッリ"
+    },
+    "IDS_GENERAL102002": {
+      "h": "577451568dbbb254",
+      "ja": "ジョヴァンニ・デッリスキア"
+    },
+    "IDS_AUTO_MARKER_43": {
+      "h": "f7ed87affccbe42c",
+      "ja": "堤防"
+    },
+    "IDS_AUTO_MARKER_44": {
+      "h": "67d95ada0b47fc4b",
+      "ja": "アディジェ川"
+    },
+    "IDS_AUTO_MARKER_45": {
+      "h": "573df51d55fadc18",
+      "ja": "通行不能の沼地"
+    },
+    "IDS_AUTO_MARKER_46": {
+      "h": "6e2dae002de16278",
+      "ja": "カスタニャーロ運河"
+    },
+    "IDS_AUTO_MARKER_47": {
+      "h": "8fee3ee86f4bcfb9",
+      "ja": "舟橋とカステルバルドへ"
+    },
+    "IDS_AUTO_REINF_6_BP0TEXT": {
+      "h": "08eed17451a6140b",
+      "ja": "ヴェローナの砲が到着した！"
+    },
+    "IDS_AUTO_REINF_7_BP0TEXT": {
+      "h": "c337beb5bcfa85ca",
+      "ja": "ジョヴァンニ・デッラ・イスキアとヴェローナ民兵が到着した！"
+    },
+    "IDS_CUSTOMUNITNAME_85": {
+      "h": "85dd407403b76e1f",
+      "ja": "下馬したヴェローナ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_86": {
+      "h": "50971b39e52c1540",
+      "ja": "ヴェローナ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_87": {
+      "h": "eea30027e80dbc94",
+      "ja": "パドヴァ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_88": {
+      "h": "b3dc9ac6526f063f",
+      "ja": "下馬したパドヴァ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_89": {
+      "h": "3707c7f232fe4200",
+      "ja": "下馬したホワイト・カンパニーのコンドッティエーレ"
+    },
+    "IDS_CUSTOMUNITNAME_90": {
+      "h": "f3dceceee37b32bf",
+      "ja": "ホワイト・カンパニー長弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_91": {
+      "h": "fb65df8231f702e6",
+      "ja": "パドヴァ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_92": {
+      "h": "71814c9a7915f40b",
+      "ja": "パドヴァのパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_93": {
+      "h": "81b8e557e89b6a92",
+      "ja": "ヴェローナ射石砲"
+    },
+    "IDS_CUSTOMUNITNAME_94": {
+      "h": "7a4968d1f7b6213c",
+      "ja": "ヴェローナ民兵"
+    },
+    "IDS_CUSTOMUNITNAME_95": {
+      "h": "857d7f1d9aca7185",
+      "ja": "ヴェローナ民兵剣士"
+    },
+    "IDS_CUSTOMUNITNAME_96": {
+      "h": "df0b5ea2d44a995d",
+      "ja": "ヴェローナ投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_97": {
+      "h": "a7a993553f1339f4",
+      "ja": "ヴェローナのパヴィス兵と弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_98": {
+      "h": "125328584735b45d",
+      "ja": "ヴェローナ民兵弩兵"
+    },
+    "IDS_SIDENAME_CASTAGNARO_V_0": {
+      "h": "a6cbcfa5f1fdd426",
+      "ja": "ヴェローナ"
+    },
+    "IDS_SIDENAME_CASTAGNARO_V_1": {
+      "h": "25c0354d1f05d27b",
+      "ja": "パドヴァ"
+    },
+    "IDS_SIDENAME_CASTAGNARO_P_0": {
+      "h": "25c0354d1f05d27b",
+      "ja": "パドヴァ"
+    },
+    "IDS_SIDENAME_CASTAGNARO_P_1": {
+      "h": "a6cbcfa5f1fdd426",
+      "ja": "ヴェローナ"
+    },
+    "IDS_CUSTOMUNITNAME_99": {
+      "h": "4c6c9036efa94758",
+      "ja": "パドヴァ軽射石砲"
+    },
+    "IDS_CUSTOMUNITNAME_100": {
+      "h": "6c0a3cdb256a49d2",
+      "ja": "パドヴァ軍旗隊"
+    },
+    "IDS_CUSTOMUNITNAME_101": {
+      "h": "a21b1fa858e6b96f",
+      "ja": "ヴェローナ軍旗隊"
+    },
+    "IDS_CUSTOMUNITNAME_102": {
+      "h": "1e9789dfedba4da3",
+      "ja": "ポルトガル重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_103": {
+      "h": "57e0d96bf59173c9",
+      "ja": "イングランド長弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_104": {
+      "h": "32fe3a6c60a5b357",
+      "ja": "ポルトガル弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_105": {
+      "h": "7cdc6ad0f84f7eef",
+      "ja": "ポルトガル弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_106": {
+      "h": "2b9d3e407d4c694e",
+      "ja": "ポルトガル投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_107": {
+      "h": "a9b74c207422fef8",
+      "ja": "ポルトガル槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_108": {
+      "h": "70241e483a1d8a3f",
+      "ja": "カスティーリャ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_109": {
+      "h": "be16be74155074d1",
+      "ja": "カスティーリャ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_110": {
+      "h": "8fa638ed5ce98676",
+      "ja": "カスティーリャの重装甲槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_111": {
+      "h": "b7ab7015317bab20",
+      "ja": "カスティーリャ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_112": {
+      "h": "80509f7fa2fc9bda",
+      "ja": "カスティーリャ新兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_113": {
+      "h": "326105426dcbb914",
+      "ja": "カスティーリャ投槍兵"
+    },
+    "IDS_CUSTOMGENERAL_77": {
+      "h": "a47f261b62e57673",
+      "ja": "ポルトガル王ジョアン1世"
+    },
+    "IDS_CUSTOMGENERAL_78": {
+      "h": "7299fe1a58ae9613",
+      "ja": "ヌーノ・アルヴァレス・ペレイラ"
+    },
+    "IDS_CUSTOMGENERAL_79": {
+      "h": "b5ecfef99930f75a",
+      "ja": "マルティン・ヴァス・デ・メロ"
+    },
+    "IDS_CUSTOMGENERAL_80": {
+      "h": "6ee21dd34a296416",
+      "ja": "ジョン・ノースベリー"
+    },
+    "IDS_CUSTOMGENERAL_81": {
+      "h": "0286273bf7c595fb",
+      "ja": "ジョフロワ・ド・パルトネー"
+    },
+    "IDS_CUSTOMGENERAL_82": {
+      "h": "0b2f1f09b6f4dabb",
+      "ja": "カスティーリャ王フアン1世"
+    },
+    "IDS_CUSTOMGENERAL_83": {
+      "h": "6c109ac3bc7a7631",
+      "ja": "ペドロ・アルヴァレス・ペレイラ"
+    },
+    "IDS_CUSTOMGENERAL_84": {
+      "h": "2bfa0b3ab161d293",
+      "ja": "カラトラバ騎士団長"
+    },
+    "IDS_SCN_ALJUBARROTA_PORTUGUESE1_BP0TEXT": {
+      "h": "0f7c6b0ec39734f6",
+      "ja": "フランスの重装兵は命令なしでポルトガル軍の陣地へ前進している！カスティーリャ騎兵が到着した。残りの軍は後から到着するかもしれない。"
+    },
+    "IDS_SCENUI_VC_ALJUBARROTA_P": {
+      "h": "68bece898921ef8d",
+      "ja": "次の条件で敵軍を敗走させてください。~a）敵兵力の40%以上を敗走させ、かつ自軍の損失より25%多く敗走させる。または~b）敵兵力の45%を敗走させる。"
+    },
+    "IDS_AUTO_MARKER_48": {
+      "h": "144bdd38008044c1",
+      "ja": "アルジュバロータ村"
+    },
+    "IDS_CUSTOMUNITNAME_114": {
+      "h": "f8d28c01cf91a408",
+      "ja": "アラ・ドス・ナモラードス"
+    },
+    "IDS_CUSTOMUNITNAME_115": {
+      "h": "6129a77c1c0b2c05",
+      "ja": "アラ・デ・マドレシルヴァ"
+    },
+    "IDS_AUTO_REINF_8_BP0TEXT": {
+      "h": "b9c2bea3f28f0375",
+      "ja": "カスティーリャ歩兵が到着した！"
+    },
+    "IDS_AUTO_REINF_9_BP0TEXT": {
+      "h": "d898411ce24c3e2e",
+      "ja": "カスティーリャ軽歩兵が到着した！"
+    },
+    "IDS_AUTO_REINF_10_BP0TEXT": {
+      "h": "c4f7550ac3f10c2f",
+      "ja": "カスティーリャの射石砲が到着した！"
+    },
+    "IDS_CUSTOMUNITNAME_116": {
+      "h": "bd6a90fb85093908",
+      "ja": "カスティーリャ射石砲"
+    },
+    "IDS_CUSTOMGENERAL_85": {
+      "h": "2bff9a35df86dd36",
+      "ja": "ロジエ・ド・リール"
+    },
+    "IDS_CUSTOMUNITNAME_117": {
+      "h": "d221e1ad8856efa9",
+      "ja": "フランス封建槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_118": {
+      "h": "607be57343c9e170",
+      "ja": "フランス民兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_119": {
+      "h": "d8b66256774ab4c2",
+      "ja": "ヘールバン"
+    },
+    "IDS_CUSTOMUNITNAME_120": {
+      "h": "1824a2cc75069c20",
+      "ja": "ブリガン"
+    },
+    "IDS_CUSTOMUNITNAME_121": {
+      "h": "205f0dc5bc474b96",
+      "ja": "下馬したタタール騎兵"
+    },
+    "IDS_SCN_AGINCOURT1_BP0TEXT": {
+      "h": "5212adf800564b87",
+      "ja": "フランス軍の後衛と弓兵が前進できるようになった！"
+    },
+    "IDS_CUSTOMGENERAL_86": {
+      "h": "81188a7243a8ef17",
+      "ja": "ルノー・ド・ソリエ"
+    },
+    "IDS_CUSTOMGENERAL_87": {
+      "h": "9ab973fa67a43f1a",
+      "ja": "サンティアゴ騎士団長"
+    },
+    "IDS_SIDENAME_109": {
+      "h": "4b79a0c75ae54251",
+      "ja": "フランドル"
+    },
+    "IDS_SIDENAME_125": {
+      "h": "2641ca9b35500ddb",
+      "ja": "ジョチ・ウルス"
+    },
+    "IDS_SIDENAME_130": {
+      "h": "34dedcda27054240",
+      "ja": "ポーランド・リトアニア"
+    },
+    "IDS_SIDENAME_900": {
+      "h": "4b79a0c75ae54251",
+      "ja": "フランドル"
+    },
+    "IDS_SIDENAME_901": {
+      "h": "9ca13dd0d7c5bf87",
+      "ja": "フリブール"
+    },
+    "IDS_SIDENAME_902": {
+      "h": "6ec6b25748dbbe7a",
+      "ja": "ベルン"
+    },
+    "IDS_SIDENAME_905": {
+      "h": "a6cbcfa5f1fdd426",
+      "ja": "ヴェローナ"
+    },
+    "IDS_SIDENAME_906": {
+      "h": "25c0354d1f05d27b",
+      "ja": "パドヴァ"
+    },
+    "IDS_ALJUBARROTA_CUSTOM_POA": {
+      "h": "7a9b7e7d3b6a1fd2",
+      "ja": "カスティーリャ重装兵 対 弓兵"
+    },
+    "IDS_ALJUBARROTA_UNIT_UI_INFO": {
+      "h": "1cbf52ef5a1e1473",
+      "ja": "カスティーリャ重装兵：弓兵に対して優位点（POA）+125。"
+    },
+    "IDS_TERRAIN_ENCLOSED": {
+      "h": "6e3ea13a75548154",
+      "ja": "ぬかるんだ畑"
+    },
+    "IDS_AGINCOURT_FRENCH_CUSTOM_POA": {
+      "h": "97f43e41a1cce60b",
+      "ja": "フランス騎乗重装兵 対 長弓兵"
+    },
+    "IDS_AGINCOURT_FRENCH_UNIT_UI_INFO": {
+      "h": "e2908e1954e3af22",
+      "ja": "フランス騎乗重装兵：長弓兵に対して優位点（POA）+100。"
+    },
+    "IDS_AGINCOURT_ENGLISH_CUSTOM_POA": {
+      "h": "95a7d2eed5f00038",
+      "ja": "イングランド長弓兵 対 下馬した重装兵"
+    },
+    "IDS_AGINCOURT_ENGLISH_UNIT1_UI_INFO": {
+      "h": "87ec969efc61f891",
+      "ja": "イングランド長弓兵：下馬した重装兵に対して優位点（POA）+75。"
+    },
+    "IDS_AGINCOURT_ENGLISH_UNIT2_UI_INFO": {
+      "h": "0d4e46c1fcb0bb32",
+      "ja": "イングランド長弓兵：下馬した重装兵に対して優位点（POA）+50。"
+    },
+    "IDS_SCN_AGINCOURT2_BP0TEXT": {
+      "h": "4ddc2995f75317f2",
+      "ja": "フランス軍右翼の弓兵が前進できるようになった！"
+    },
+    "IDS_SCN_AGINCOURT3_BP0TEXT": {
+      "h": "a7f9b2750af6aabf",
+      "ja": "フランス軍左翼の弓兵が前進できるようになった！"
+    },
+    "IDS_SCN_AGINCOURT4_BP0TEXT": {
+      "h": "b5ba866722a3c11b",
+      "ja": "フランス軍の後衛が前進できるようになった！"
+    },
+    "IDS_SCN_AGINCOURT5_BP0TEXT": {
+      "h": "cd9ab2c1612f48f7",
+      "ja": "フランス軍の本隊を操作できるようになった！"
+    },
+    "IDS_SCN_AGINCOURT6_BP0TEXT": {
+      "h": "5846451f8cf0c86f",
+      "ja": "フランス軍の弩兵と弓兵は、自分たちだけで勝利を収めようとはやる重装兵に脇へ押しのけられた。弩兵・弓兵もフランス軍の予備隊もまだ移動できないが、飛び道具兵は射撃だけはできる。"
+    },
+    "IDS_SCN_AGINCOURT7_BP0TEXT": {
+      "h": "5ffa6cdb796e53ec",
+      "ja": "フランス軍の前衛を操作できるようになった！"
+    },
+    "IDS_SCN_AGINCOURT8_BP0TEXT": {
+      "h": "d707ea2ecb8c68cc",
+      "ja": "フランス軍の騎乗重装兵を操作できるようになった。フランス軍の前衛はイングランド軍の中央へ前進しており、5ターン目まではプレイヤーが操作することはできない。"
+    },
+    "IDS_CUSTOMGENERAL_88": {
+      "h": "cbdc04c31d418dae",
+      "ja": "グロスター公ハンフリー"
+    },
+    "IDS_CUSTOMUNITNAME_122": {
+      "h": "87bdf77b051847e0",
+      "ja": "フスクネヒト"
+    },
+    "IDS_SCN_COURTRAI5_BP0TEXT": {
+      "h": "00d0b51d538a05bd",
+      "ja": "序盤の小競り合いの後、フランス歩兵は騎士の前進を可能にするため後退を命じられた。双方の飛び道具兵は弾薬が乏しくなっている。フランス歩兵は、戦いの終盤まで動こうとしない。"
+    },
+    "IDS_SCN_COURTRAI6_BP0TEXT": {
+      "h": "e2c08c165c3200f4",
+      "ja": "フランス歩兵を動かせるようになった。"
+    }
+  }
+}

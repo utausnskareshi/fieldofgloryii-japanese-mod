@@ -1,0 +1,25 @@
+{
+  "source": "Campaigns/4LouisXI/text3.txt",
+  "entries": {
+    "IDS_SKIRMISH_ENEMY_REINFORCEMENTS_INTRO": {
+      "h": "64f8df104d2c180b",
+      "ja": "敵軍が分断されている好機を捉えた。一部の部隊はまだ戦場に到着していない。敵の増援が到着する前に撃破せねばならない。"
+    },
+    "IDS_SKIRMISH_OWN_REINFORCEMENTS_INTRO": {
+      "h": "9b23f91b1ab6d9c6",
+      "ja": "我が軍が分断されているところへ敵が迫っている。残りの部隊が間に合って戦局を覆すことを願うが、それまでは持ちこたえねばならない。"
+    },
+    "IDS_SCN_LOSING_DRAW_WIN_BP0TEXT": {
+      "h": "1bb0d619cec451af",
+      "ja": "日没まで持ちこたえ、敗北を免れた。敵は態勢を立て直すため後退した。"
+    },
+    "IDS_SCN_WINNING_DRAW_LOSS_BP0TEXT": {
+      "h": "d4b260cae3e6870e",
+      "ja": "夜が訪れるまでに敵を撃破できませんでした。後退して態勢を立て直さなければなりません。"
+    },
+    "IDS_BATTLE_CONFIRM_EXIT": {
+      "h": "7dfe383107d31348",
+      "ja": "この戦闘から撤退してよろしいですか？"
+    }
+  }
+}

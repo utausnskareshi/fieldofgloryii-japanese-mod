@@ -1,0 +1,1121 @@
+{
+  "source": "Multiplayer/MP_SUBLIME_PORTE/TEXT9.TXT",
+  "entries": {
+    "IDS_SCN_APROS1_BP0TEXT": {
+      "h": "740eb4d2f8629a53",
+      "ja": "アランはカタルーニャ人の報復を恐れ、総崩れとなって戦場から逃げ出した！"
+    },
+    "IDS_SCN_APROS2_BP0TEXT": {
+      "h": "6196ce4728fa714c",
+      "ja": "アランが逃げたのを見たトゥルコポロイも、同じように逃げ出した！"
+    },
+    "IDS_SCN_APROS3_BP0TEXT": {
+      "h": "6ea33f52d864c362",
+      "ja": "ビザンツ軍が主導権を握っているため、カタルーニャ傭兵団は第1ターンには移動できません。"
+    },
+    "IDS_SCN_APROS4_BP0TEXT": {
+      "h": "06830f6941a99c8f",
+      "ja": "カタルーニャ傭兵団の軍を移動できるようになりました。"
+    },
+    "IDS_SCN_APROS5_BP0TEXT": {
+      "h": "8cb173baa2e32a81",
+      "ja": "アランとトゥルコポロイが前進し、敵に散兵戦を仕掛けます。第1ターンはプレイヤーが移動させることはできませんが、射撃は可能です。"
+    },
+    "IDS_AUTO_MARKER_0": {
+      "h": "7ea6e059e745ba49",
+      "ja": "アプロス"
+    },
+    "IDS_AUTO_MARKER_1": {
+      "h": "93ee76c3f92562b9",
+      "ja": "アドリアノープル方面"
+    },
+    "IDS_AUTO_MARKER_2": {
+      "h": "4084fc40be10fdf4",
+      "ja": "ガリポリ方面"
+    },
+    "IDS_CUSTOMUNITNAME_1": {
+      "h": "0c803fcf45b27c7f",
+      "ja": "アルモガバルスの軽投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_2": {
+      "h": "2f2f2dd3a23586b6",
+      "ja": "アルモガバルスの軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_3": {
+      "h": "8927212ba496a05d",
+      "ja": "カタルーニャ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_4": {
+      "h": "1415814e65546f8c",
+      "ja": "下馬したカヴァルス・アルマッツ"
+    },
+    "IDS_CUSTOMUNITNAME_5": {
+      "h": "7245b3fc317245f6",
+      "ja": "カヴァルス・アルマッツ"
+    },
+    "IDS_CUSTOMUNITNAME_6": {
+      "h": "93e009a9cabd7775",
+      "ja": "トゥルコポロイ"
+    },
+    "IDS_CUSTOMUNITNAME_7": {
+      "h": "70c8f574b5fe8cf3",
+      "ja": "トゥルコポロイ軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_8": {
+      "h": "f02e83fc6f2bdc95",
+      "ja": "アラン軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_9": {
+      "h": "70b12890715d116f",
+      "ja": "アラン騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_10": {
+      "h": "3fdbe0fb552e7351",
+      "ja": "ヴラフ騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_11": {
+      "h": "78bf848de7c206c1",
+      "ja": "ヴラフ軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_12": {
+      "h": "0aa3fb6f0ac77497",
+      "ja": "貧弱なテレマタリオイ・スクタトイ"
+    },
+    "IDS_CUSTOMUNITNAME_13": {
+      "h": "36532aa23f0af437",
+      "ja": "マケドニア騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_14": {
+      "h": "c0e303e827e931d9",
+      "ja": "トラキア騎兵"
+    },
+    "IDS_CUSTOMGENERAL_1": {
+      "h": "6854457d335fed3d",
+      "ja": "ベルナト・デ・ロカフォルト"
+    },
+    "IDS_CUSTOMGENERAL_2": {
+      "h": "a8733b1bacd51576",
+      "ja": "ラモン・ムンタネー"
+    },
+    "IDS_CUSTOMGENERAL_3": {
+      "h": "162cb040dcad7464",
+      "ja": "フェルナンド・ヒメネス"
+    },
+    "IDS_CUSTOMGENERAL_4": {
+      "h": "7988f82269cc17dd",
+      "ja": "皇帝ミカエル9世パライオロゴス"
+    },
+    "IDS_CUSTOMGENERAL_5": {
+      "h": "ffd5f1b9c33032cc",
+      "ja": "メレフ"
+    },
+    "IDS_CUSTOMGENERAL_6": {
+      "h": "9fc763a88f03b93d",
+      "ja": "ヴォッシラス"
+    },
+    "IDS_CUSTOMGENERAL_7": {
+      "h": "0337de747947a0f2",
+      "ja": "テオドロス・パライオロゴス"
+    },
+    "IDS_CUSTOMGENERAL_8": {
+      "h": "893acb84c6b80112",
+      "ja": "メガス・ツァウシオス・フンベルトプーロス"
+    },
+    "IDS_CUSTOMUNITNAME_15": {
+      "h": "d5cd3368f6f793ab",
+      "ja": "皇帝の近侍"
+    },
+    "IDS_CUSTOMUNITNAME_16": {
+      "h": "c843d4c3dcc4ab2f",
+      "ja": "テレマタリオイ・スクタトイ"
+    },
+    "IDS_CUSTOMUNITNAME_17": {
+      "h": "5c8d957e2880d7a1",
+      "ja": "テレマタリオイ弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_18": {
+      "h": "65fbc8780b9040a6",
+      "ja": "テレマタリオイ軽弓兵"
+    },
+    "IDS_SCENUI_VC_APROS_CATALAN": {
+      "h": "7a6bfc80ed1d6aa9",
+      "ja": "目的：次のいずれかで敵軍を撃破してください。~a）敵兵力の60%以上を敗走させ、かつ自軍の損害より25%多く敵を敗走させる。~b）敵兵力の80%を敗走させる。~~自軍の40%が敗走した場合は敗北となります。"
+    },
+    "IDS_SCENUI_VC_APROS_BYZANTINE": {
+      "h": "f810b3b66a1d9f98",
+      "ja": "目的：敵兵力の40%以上を敗走させ、敵軍を撃破してください。~~次の場合は敗北となります。~a）自軍の60%以上が敗走し、かつ敵より25%多く損害を出した場合。~b）自軍の80%以上が敗走した場合。"
+    },
+    "IDS_CUSTOMUNITNAME_19": {
+      "h": "6fac2cb4eab70915",
+      "ja": "アラン槍騎兵"
+    },
+    "IDS_AUTO_MARKER_3": {
+      "h": "bb51b1e012b985a7",
+      "ja": "サン・ジョルジュ城"
+    },
+    "IDS_AUTO_MARKER_4": {
+      "h": "d622ac949c258979",
+      "ja": "サン・ジョルジュ村"
+    },
+    "IDS_CUSTOMUNITNAME_20": {
+      "h": "42828d022df45d8d",
+      "ja": "ギリシアのアルコンテス"
+    },
+    "IDS_CUSTOMUNITNAME_21": {
+      "h": "752e68a1529a3573",
+      "ja": "ギリシア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_22": {
+      "h": "73623ea33e1130a7",
+      "ja": "メリンゴイ"
+    },
+    "IDS_CUSTOMUNITNAME_23": {
+      "h": "0f6ef57a51987535",
+      "ja": "メリンゴイの散兵"
+    },
+    "IDS_CUSTOMUNITNAME_24": {
+      "h": "c5d1fc9f36df8cba",
+      "ja": "ストラティオタイ"
+    },
+    "IDS_CUSTOMUNITNAME_25": {
+      "h": "e19d3d99f08cc429",
+      "ja": "アセンの近侍"
+    },
+    "IDS_CUSTOMUNITNAME_26": {
+      "h": "1602623c3ddf5fbb",
+      "ja": "封建制の重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_27": {
+      "h": "b9caa72d3a995d8e",
+      "ja": "ビザンツ守備隊のスコウタトイ"
+    },
+    "IDS_CUSTOMUNITNAME_28": {
+      "h": "ce92a4ae8b331b7b",
+      "ja": "ビザンツ守備隊の弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_29": {
+      "h": "d04b4987500cf514",
+      "ja": "ビザンツ守備隊の散兵"
+    },
+    "IDS_CUSTOMUNITNAME_30": {
+      "h": "33b415d1f3131625",
+      "ja": "ガスムロイとツァコネス"
+    },
+    "IDS_CUSTOMUNITNAME_31": {
+      "h": "81c9af8e5e1e81b9",
+      "ja": "最精鋭のフランク重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_32": {
+      "h": "89ad5e94d9d0223f",
+      "ja": "フランク重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_33": {
+      "h": "1a09ebd8c7c82690",
+      "ja": "フランク従士"
+    },
+    "IDS_CUSTOMUNITNAME_34": {
+      "h": "6d553975ba372deb",
+      "ja": "フランクの重装甲槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_35": {
+      "h": "b30ebfa1b6d2b979",
+      "ja": "フランク槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_36": {
+      "h": "9c498591bedffb1a",
+      "ja": "フランクの新兵槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_37": {
+      "h": "36214751ab8e1ae8",
+      "ja": "フランク弩兵"
+    },
+    "IDS_CUSTOMGENERAL_9": {
+      "h": "e226cac94be03985",
+      "ja": "アンドロニコス・アセン"
+    },
+    "IDS_CUSTOMGENERAL_10": {
+      "h": "54e9b334861ce6f8",
+      "ja": "パトラスの城主ニコロウチョ"
+    },
+    "IDS_CUSTOMGENERAL_11": {
+      "h": "25cfa0f118960b61",
+      "ja": "ビザンツ騎兵指揮官"
+    },
+    "IDS_CUSTOMGENERAL_12": {
+      "h": "f0cd24e725a4d1fb",
+      "ja": "ビザンツ歩兵指揮官"
+    },
+    "IDS_CUSTOMGENERAL_13": {
+      "h": "8878225c0115c4a3",
+      "ja": "代官フリードリヒ・トロジージオ"
+    },
+    "IDS_CUSTOMGENERAL_14": {
+      "h": "a6aff0ec6ca95ea0",
+      "ja": "キプロスの司教ジェームズ"
+    },
+    "IDS_CUSTOMGENERAL_15": {
+      "h": "c75fe58587f1bf87",
+      "ja": "大元帥バルトロメオ・ギージ"
+    },
+    "IDS_CUSTOMGENERAL_16": {
+      "h": "d1a3d2e059fe180a",
+      "ja": "聖ヨハネ騎士団指揮官"
+    },
+    "IDS_CUSTOMGENERAL_17": {
+      "h": "5f52adb60cce4bd2",
+      "ja": "ドイツ騎士団指揮官"
+    },
+    "IDS_STGEORGE_BYZANTINE_1_BP0TEXT": {
+      "h": "1da8ba9545f75b56",
+      "ja": "アカイア軍が到着する直前、アンドロニコス・アセンは聖ゲオルギオス城の城主に賄賂を渡し、城を明け渡させた！　アンドロニコスはアカイアの旗を掲げ続けるよう命じ、城とその近くの村に2部隊を伏兵として潜ませた！　その後ビザンツ軍は後退し、アカイア軍を罠へ誘い込んだ。わずかに退いたのち、ビザンツ軍は向き直り、戦闘の準備を整えている！"
+    },
+    "IDS_STGEORGE_ACHAIAN_1_BP0TEXT": {
+      "h": "274675dba486ba2a",
+      "ja": "城に掲げられたアカイアの旗は偽装だった！城はビザンツ軍の手に落ちていたに違いない。敵部隊がサン・ジョルジュの城と村から攻撃してきている！"
+    },
+    "IDS_CUSTOMGENERAL_18": {
+      "h": "1332eaceda4ece26",
+      "ja": "ラザル公フレベリャノヴィッチ"
+    },
+    "IDS_CUSTOMGENERAL_19": {
+      "h": "f4135c6b9aaa9ae8",
+      "ja": "ヴラトコ・ヴコヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_20": {
+      "h": "0ad3e10bbe1e2ac1",
+      "ja": "ヴーク・ブランコヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_21": {
+      "h": "04ca9859569d7f7e",
+      "ja": "テオドル・ムザカ"
+    },
+    "IDS_CUSTOMGENERAL_22": {
+      "h": "c0840b6af7357ef2",
+      "ja": "パリスナのヨハン"
+    },
+    "IDS_CUSTOMGENERAL_23": {
+      "h": "f7ee965d64ad6712",
+      "ja": "スルタン・ムラト"
+    },
+    "IDS_CUSTOMGENERAL_24": {
+      "h": "d797ea9416711cb1",
+      "ja": "バヤズィト"
+    },
+    "IDS_CUSTOMGENERAL_25": {
+      "h": "4e795c2a4492fd6b",
+      "ja": "ヤクブ・チェレビ"
+    },
+    "IDS_CUSTOMGENERAL_26": {
+      "h": "cc801f6124eebdfe",
+      "ja": "パシャ・ユイト・ベイ"
+    },
+    "IDS_CUSTOMGENERAL_27": {
+      "h": "ffdc72ad8f600f47",
+      "ja": "コンスタンティン・デヤノヴィッチ"
+    },
+    "IDS_CUSTOMUNITNAME_38": {
+      "h": "bfcc42ea208ace97",
+      "ja": "セルビアのプロニヤル騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_39": {
+      "h": "dfe925be68fb3c62",
+      "ja": "ボスニアのプロニヤル騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_40": {
+      "h": "e3e51039051926d2",
+      "ja": "ボスニア軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_41": {
+      "h": "50ecd6f455f0c04c",
+      "ja": "セルビア軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_42": {
+      "h": "f193a2f80f4afff9",
+      "ja": "セルビア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_43": {
+      "h": "535960c52fe173d3",
+      "ja": "ボスニア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_44": {
+      "h": "63a0e2777be8d270",
+      "ja": "傭兵騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_45": {
+      "h": "165898df465127f6",
+      "ja": "傭兵軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_46": {
+      "h": "1446204f48da51de",
+      "ja": "西欧傭兵の重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_47": {
+      "h": "f8ac67e7ef3a27fb",
+      "ja": "ヴォイニチ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_48": {
+      "h": "0b04248ea5a03006",
+      "ja": "ヴォイニチのビル兵"
+    },
+    "IDS_CUSTOMUNITNAME_49": {
+      "h": "11ea51ae4bdadccc",
+      "ja": "国境歩兵"
+    },
+    "IDS_CUSTOMUNITNAME_50": {
+      "h": "668a8128290bf3b2",
+      "ja": "ブルガリア貴族"
+    },
+    "IDS_CUSTOMUNITNAME_51": {
+      "h": "7fe05f9b53113cea",
+      "ja": "カプ・ハルクのシパーヒー"
+    },
+    "IDS_CUSTOMUNITNAME_52": {
+      "h": "b48a9ed9522966a2",
+      "ja": "ルメリアのティマール・シパーヒー"
+    },
+    "IDS_CUSTOMUNITNAME_53": {
+      "h": "d7cd228bd15924e9",
+      "ja": "アナトリアのティマール・シパーヒー"
+    },
+    "IDS_CUSTOMUNITNAME_54": {
+      "h": "4c7149c69791dc96",
+      "ja": "アクンジ"
+    },
+    "IDS_CUSTOMUNITNAME_55": {
+      "h": "ca979b8d6da7a56c",
+      "ja": "アザブ弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_56": {
+      "h": "3546072befe77f03",
+      "ja": "アザブ軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_57": {
+      "h": "d971818226662a9b",
+      "ja": "アザブ弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_58": {
+      "h": "251d5fe36c53ba6a",
+      "ja": "アザブ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_59": {
+      "h": "dd5be1363f6b00e7",
+      "ja": "セルビアの軽砲"
+    },
+    "IDS_CUSTOMUNITNAME_60": {
+      "h": "265ed020187c419c",
+      "ja": "ボスニアの軽砲"
+    },
+    "IDS_AUTO_MARKER_5": {
+      "h": "29bf2bfa13c5ca28",
+      "ja": "コソヴォ平原"
+    },
+    "IDS_AUTO_MARKER_6": {
+      "h": "b4b731316d2d0f41",
+      "ja": "プリシュティナ方面"
+    },
+    "IDS_AUTO_MARKER_7": {
+      "h": "6605035f6f4c6266",
+      "ja": "ラブ川"
+    },
+    "IDS_CUSTOMUNITNAME_61": {
+      "h": "741c32e723f8d684",
+      "ja": "ホスピタル騎士団と十字軍"
+    },
+    "IDS_CUSTOMUNITNAME_62": {
+      "h": "8f60840e1954a711",
+      "ja": "キリスト教徒のティマール・シパーヒー"
+    },
+    "IDS_SCENUI_VC_KOSOVO_SERBIAN": {
+      "h": "64f9d395dbf90ceb",
+      "ja": "目的：次のいずれかで敵軍を撃破してください。~a）敵兵力の50%以上を敗走させ、かつ自軍の損害より25%多く敵を敗走させる。~b）敵兵力の70%を敗走させる。~~次の場合は敗北となります。~a）自軍の40%以上が敗走し、かつ敵より25%多く損害を出した場合。~b）自軍の60%以上が敗走した場合。"
+    },
+    "IDS_AUTO_MARKER_8": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_AUTO_MARKER_11": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_AUTO_MARKER_12": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_SCN_KOSOVO2_BP0TEXT": {
+      "h": "fc1b84159cf39ae2",
+      "ja": "オスマン歩兵がすべて移動できるようになりました。"
+    },
+    "IDS_SCENUI_VC_KOSOVO_SERBIAN_MP": {
+      "h": "8bf82b03394074c9",
+      "ja": "目的：次のいずれかで敵軍を撃破してください。~a）敵兵力の50%以上を敗走させ、かつ自軍の損害より25%多く敵を敗走させる。~b）敵兵力の70%を敗走させる。~~次の場合は敗北となります。~a）自軍の50%以上が敗走し、かつ敵より25%多く損害を出した場合。~b）自軍の70%以上が敗走した場合。"
+    },
+    "IDS_SCN_KOSOVO3_BP0TEXT": {
+      "h": "33d6b35d82ac0b13",
+      "ja": "右翼のアザブが移動できるようになりました。"
+    },
+    "IDS_SCN_KOSOVO4_BP0TEXT": {
+      "h": "10bf18101c1cadf2",
+      "ja": "中央のアザブが移動できるようになりました。"
+    },
+    "IDS_SCN_KOSOVO5_BP0TEXT": {
+      "h": "3483028a7967aa58",
+      "ja": "左翼のアザブが移動できるようになりました。"
+    },
+    "IDS_SCN_KOSOVO6_BP0TEXT": {
+      "h": "3e9258d5cb0a29ee",
+      "ja": "イェニチェリが移動できるようになりました。"
+    },
+    "IDS_CUSTOMUNITNAME_63": {
+      "h": "3dafb4f3b2f51240",
+      "ja": "クルド槍騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_64": {
+      "h": "8f70f0ef17c82d8d",
+      "ja": "アク・コユンル重騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_65": {
+      "h": "b8e58907f5676948",
+      "ja": "アク・コユンル近衛騎兵"
+    },
+    "IDS_CUSTOMGENERAL_28": {
+      "h": "1059a242e0097dca",
+      "ja": "スルタン・バヤズィト"
+    },
+    "IDS_CUSTOMGENERAL_29": {
+      "h": "abec5140dadc167f",
+      "ja": "ハサン・アー"
+    },
+    "IDS_CUSTOMGENERAL_30": {
+      "h": "185cbcae18f62d51",
+      "ja": "カラ・ティムルタシュ・パシャ"
+    },
+    "IDS_CUSTOMGENERAL_31": {
+      "h": "6fe40eae62352331",
+      "ja": "ステファン・ラザレヴィチ"
+    },
+    "IDS_CUSTOMGENERAL_32": {
+      "h": "f48aa2305b00fe53",
+      "ja": "スレイマン・チェレビ"
+    },
+    "IDS_CUSTOMGENERAL_33": {
+      "h": "2aa0486dc67939f3",
+      "ja": "ヤクプ2世"
+    },
+    "IDS_CUSTOMGENERAL_34": {
+      "h": "19793610c8fe7019",
+      "ja": "コジャ・ザハリア"
+    },
+    "IDS_CUSTOMGENERAL_35": {
+      "h": "7d72fa6716451cb7",
+      "ja": "アミール・ティムール"
+    },
+    "IDS_CUSTOMGENERAL_36": {
+      "h": "5599dca76bf77c78",
+      "ja": "シャー・ルフ"
+    },
+    "IDS_CUSTOMGENERAL_37": {
+      "h": "abad2468241ac8d2",
+      "ja": "スルタン・ヒュセイン"
+    },
+    "IDS_CUSTOMGENERAL_38": {
+      "h": "b322932777bec951",
+      "ja": "ミーラーン・シャー"
+    },
+    "IDS_CUSTOMGENERAL_39": {
+      "h": "edea877e3d6858cb",
+      "ja": "スルタン・エブベキル"
+    },
+    "IDS_CUSTOMGENERAL_40": {
+      "h": "8e8bef5ea1e08c9f",
+      "ja": "ハリル・スルタン"
+    },
+    "IDS_CUSTOMGENERAL_41": {
+      "h": "d54b0870eb262992",
+      "ja": "ウスマーン・ベグ"
+    },
+    "IDS_CUSTOMUNITNAME_66": {
+      "h": "15a56a68672268a0",
+      "ja": "黒タタールの貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_67": {
+      "h": "61908d655d6975bf",
+      "ja": "黒タタール騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_68": {
+      "h": "f6709dc70675038c",
+      "ja": "黒タタール軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_69": {
+      "h": "44ccaa276fb0475f",
+      "ja": "アナトリア・トルクメンの貴族騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_70": {
+      "h": "1a85fe6fb1da7552",
+      "ja": "ティムール朝重騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_71": {
+      "h": "ae53f3cfc21737e3",
+      "ja": "ティムール朝近衛騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_72": {
+      "h": "bed40cc681d0c888",
+      "ja": "ティムール朝戦象"
+    },
+    "IDS_CUSTOMUNITNAME_73": {
+      "h": "8cc812020546e5eb",
+      "ja": "ティムール朝の山岳兵"
+    },
+    "IDS_CUSTOMUNITNAME_74": {
+      "h": "096787bfd2f010f5",
+      "ja": "ティムール朝弓兵"
+    },
+    "IDS_AUTO_MARKER_9": {
+      "h": "c371d594020d40b3",
+      "ja": "メリクシャー村"
+    },
+    "IDS_AUTO_MARKER_10": {
+      "h": "333c22ba4aebf159",
+      "ja": "ラヴルュ村"
+    },
+    "IDS_AUTO_MARKER_13": {
+      "h": "06c6d4430e0c715f",
+      "ja": "サライキョイ村"
+    },
+    "IDS_AUTO_MARKER_14": {
+      "h": "b9b6edc1d2efc45b",
+      "ja": "アンカラ方面"
+    },
+    "IDS_AUTO_MARKER_15": {
+      "h": "2eaa57c497f0977c",
+      "ja": "チュブク川"
+    },
+    "IDS_AUTO_MARKER_16": {
+      "h": "5ce0d9284d444712",
+      "ja": "クズルジャキョイ川"
+    },
+    "IDS_SCN_ANKARA_CHANGED_SIDES_BP0TEXT": {
+      "h": "eae9ab20f2db16db",
+      "ja": "ティムール軍が、オスマン軍の黒タタールとアナトリア・トルクメンを寝返らせた！"
+    },
+    "IDS_CUSTOMUNITNAME_75": {
+      "h": "a7a5b6a87ab19334",
+      "ja": "アナトリア・トルクメン騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_76": {
+      "h": "5fa75d74f959d72c",
+      "ja": "アナトリア・トルクメン軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_77": {
+      "h": "12c4a4073ee26431",
+      "ja": "ティムール朝トルクメン軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_78": {
+      "h": "9196ee60f8f0fd22",
+      "ja": "ティムール朝トルクメン騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_79": {
+      "h": "400782789fa796e7",
+      "ja": "バルカンのヴォイヌク"
+    },
+    "IDS_CUSTOMUNITNAME_80": {
+      "h": "db26b1b72baa3e89",
+      "ja": "ドイツのアルミジェリ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_81": {
+      "h": "5122d9dad5c50b00",
+      "ja": "ブルガリア軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_82": {
+      "h": "1f234f128162e575",
+      "ja": "ハンガリー王の親衛隊"
+    },
+    "IDS_CUSTOMUNITNAME_83": {
+      "h": "fd2936cabdaa0311",
+      "ja": "ポーランド王の親衛隊"
+    },
+    "IDS_CUSTOMUNITNAME_84": {
+      "h": "dcd080d1ee23931a",
+      "ja": "ハンガリーのアルミジェリ重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_85": {
+      "h": "e3969970735a4876",
+      "ja": "ハンガリー貴族の重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_86": {
+      "h": "c064507f678f978b",
+      "ja": "ハンガリーの軽砲"
+    },
+    "IDS_CUSTOMUNITNAME_87": {
+      "h": "f55e3293a023a421",
+      "ja": "クロアチア重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_88": {
+      "h": "0b8c6012f3de80fe",
+      "ja": "アルバニア弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_89": {
+      "h": "113628eb1ac2e675",
+      "ja": "アザブ軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_90": {
+      "h": "43a49bcb955f61aa",
+      "ja": "アザブ手銃兵"
+    },
+    "IDS_CUSTOMUNITNAME_91": {
+      "h": "23b07db3e2148a67",
+      "ja": "オスマンの射石砲"
+    },
+    "IDS_CUSTOMGENERAL_42": {
+      "h": "cd408df4f8382666",
+      "ja": "フニャディ・ヤーノシュ"
+    },
+    "IDS_CUSTOMGENERAL_43": {
+      "h": "96f6e22e0a0efe26",
+      "ja": "ヴワディスワフ3世王"
+    },
+    "IDS_CUSTOMGENERAL_44": {
+      "h": "7edbd2d5b2ce459f",
+      "ja": "チェザリーニ枢機卿"
+    },
+    "IDS_CUSTOMGENERAL_45": {
+      "h": "ca8f3a6e10cb0e4a",
+      "ja": "ヴァラディンの司教ヤン・ドミネク"
+    },
+    "IDS_CUSTOMGENERAL_46": {
+      "h": "f2421d73ae97b11f",
+      "ja": "ミハーイ・シラージ"
+    },
+    "IDS_CUSTOMGENERAL_47": {
+      "h": "a2c0c7b1b1dc065d",
+      "ja": "ベイレルベイ・セハベッディン"
+    },
+    "IDS_CUSTOMGENERAL_48": {
+      "h": "5de6417a18afe08b",
+      "ja": "ベイレルベイ・カラジャ"
+    },
+    "IDS_CUSTOMGENERAL_49": {
+      "h": "fb4cb83fe2165ec3",
+      "ja": "スルタン・ムラト2世"
+    },
+    "IDS_CUSTOMGENERAL_50": {
+      "h": "1d44010542c5fffb",
+      "ja": "ミルチャ"
+    },
+    "IDS_CUSTOMGENERAL_51": {
+      "h": "b6e5dbc4a80d69b6",
+      "ja": "ダウド・パシャ"
+    },
+    "IDS_CUSTOMUNITNAME_92": {
+      "h": "1fcdd39c55274f2b",
+      "ja": "アルバニアの軽騎馬弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_93": {
+      "h": "a4718630ffa84fe6",
+      "ja": "ハンガリー司教領の重装兵"
+    },
+    "IDS_CUSTOMUNITNAME_94": {
+      "h": "1fdaa7d404958514",
+      "ja": "バルカンの徴集弓兵"
+    },
+    "IDS_AUTO_MARKER_17": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_AUTO_MARKER_18": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_AUTO_MARKER_19": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_AUTO_MARKER_20": {
+      "h": "55a00ec5ed167891",
+      "ja": "つながれたラクダなどの障害物"
+    },
+    "IDS_AUTO_MARKER_21": {
+      "h": "a2040f87f05e5802",
+      "ja": "ヴァルナ"
+    },
+    "IDS_AUTO_MARKER_22": {
+      "h": "4ed40e41a0ca38bd",
+      "ja": "ヴァルナ湖"
+    },
+    "IDS_AUTO_MARKER_23": {
+      "h": "bff8dbcc177c5d69",
+      "ja": "黒海"
+    },
+    "IDS_AUTO_MARKER_24": {
+      "h": "e3c2b2b0ca6c6b2d",
+      "ja": "マクロプ"
+    },
+    "IDS_AUTO_MARKER_25": {
+      "h": "93b876679491ac8f",
+      "ja": "カメナル"
+    },
+    "IDS_AUTO_MARKER_26": {
+      "h": "8937dd0e5b2c226b",
+      "ja": "ヴラディスラヴォヴォ"
+    },
+    "IDS_AUTO_MARKER_27": {
+      "h": "2086f0a3bfe302cf",
+      "ja": "フランガ高原"
+    },
+    "IDS_AUTO_MARKER_28": {
+      "h": "410ac78f0fbbc8eb",
+      "ja": "ヴァーゲンブルク"
+    },
+    "IDS_AUTO_MARKER_29": {
+      "h": "cee2622207fbb3b1",
+      "ja": "古代トラキア人の墳丘墓"
+    },
+    "IDS_AUTO_MARKER_30": {
+      "h": "cee2622207fbb3b1",
+      "ja": "古代トラキア人の墳丘墓"
+    },
+    "IDS_CUSTOMUNITNAME_95": {
+      "h": "34dce45f6f42b081",
+      "ja": "トランシルヴァニア貴族"
+    },
+    "IDS_SCENUI_VC_VARNA_O": {
+      "h": "0937c9d5852729d8",
+      "ja": "次のいずれかで敵軍を撃破してください。~a）敵兵力の40%以上を敗走させ、かつ自軍の損害より25%多く敵を敗走させる。~b）敵兵力の50%を敗走させる。~~または、敵の総大将を倒してください。"
+    },
+    "IDS_CUSTOMGENERAL_52": {
+      "h": "6265adb41945f5d7",
+      "ja": "スルタン・メフメト2世"
+    },
+    "IDS_CUSTOMGENERAL_53": {
+      "h": "921d67205a7a8e1d",
+      "ja": "ミハロール・アリ・ベイ"
+    },
+    "IDS_CUSTOMGENERAL_54": {
+      "h": "407332c28c4ae00a",
+      "ja": "イスハク・パシャ"
+    },
+    "IDS_CUSTOMGENERAL_55": {
+      "h": "7320b240c8cb531b",
+      "ja": "マフムト・パシャ"
+    },
+    "IDS_CUSTOMGENERAL_56": {
+      "h": "f22f1e31f72ab0b3",
+      "ja": "ヴラド・ドラキュラ"
+    },
+    "IDS_CUSTOMGENERAL_57": {
+      "h": "fc8107be0e54d71e",
+      "ja": "ガレス"
+    },
+    "IDS_CUSTOMGENERAL_58": {
+      "h": "5099e04a9de75fec",
+      "ja": "ネアゴエ・クライオヴェシュティ"
+    },
+    "IDS_AUTO_MARKER_31": {
+      "h": "1f3ec4a8ef402fe2",
+      "ja": "トゥルゴヴィシュテ方面"
+    },
+    "IDS_AUTO_MARKER_32": {
+      "h": "4ef1ec7b02e5eef6",
+      "ja": "スルタンの天幕の推定位置"
+    },
+    "IDS_AUTO_MARKER_33": {
+      "h": "3806d0dc3183727f",
+      "ja": "アナトリア軍の野営地"
+    },
+    "IDS_AUTO_MARKER_34": {
+      "h": "9e2905cd1634db3d",
+      "ja": "ルメリア軍の野営地"
+    },
+    "IDS_AUTO_MARKER_35": {
+      "h": "004e1398a8610cc6",
+      "ja": "ポルテ軍の野営地"
+    },
+    "IDS_AUTO_MARKER_36": {
+      "h": "10a99baaf41fbbe6",
+      "ja": "オスマンのバザール"
+    },
+    "IDS_SCN_TARGOVISTE1_BP0TEXT": {
+      "h": "17b5071e40340543",
+      "ja": "オスマン軍の哨兵が敵の接近を察知し、警報を鳴らした！"
+    },
+    "IDS_SCENUI_VC_TARGOVISTE_W": {
+      "h": "c8bebe9ebd296c52",
+      "ja": "次のいずれかで敵軍を撃破してください。~a）敵兵力の40%以上を敗走させ、かつ自軍の損害より25%多く敵を敗走させる。~b）敵兵力の60%を敗走させる。~~または、敵の総大将を倒してください。"
+    },
+    "IDS_SCENUI_VC_TARGOVISTE_O": {
+      "h": "31bc75c74d3214b8",
+      "ja": "次のいずれかで敵軍を撃破してください。~a）敵兵力の40%以上を敗走させ、かつ自軍の損失より25%多く敗走させる。~b）敵兵力の60%を敗走させる。"
+    },
+    "IDS_SCN_TARGOVISTE2_BP0TEXT": {
+      "h": "214a4a267d019e89",
+      "ja": "アナトリアのティマール・シパーヒーを移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE3_BP0TEXT": {
+      "h": "1b080e17002e11d3",
+      "ja": "カプ・ハルクのシパーヒーを移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE4_BP0TEXT": {
+      "h": "728f3c9d017f99ba",
+      "ja": "イェニチェリを移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE5_BP0TEXT": {
+      "h": "abf769940db96289",
+      "ja": "ルメリアのティマール・シパーヒーを移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE6_BP0TEXT": {
+      "h": "7e1daa23ee6decfe",
+      "ja": "アナトリアのアザブを移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE7_BP0TEXT": {
+      "h": "402761dd043d8994",
+      "ja": "射石砲を移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE8_BP0TEXT": {
+      "h": "be3d596becc1376b",
+      "ja": "ルメリアのアザブを移動できるようになりました！"
+    },
+    "IDS_SCN_TARGOVISTE9_BP0TEXT": {
+      "h": "110573b37a1b84cd",
+      "ja": "オスマン軍の全部隊が崩壊寸前です。所属する全部隊が安定まで立て直すまで、フリーターンを除き、その指揮下の部隊は移動できません！"
+    },
+    "IDS_CUSTOMGENERAL_59": {
+      "h": "130df3fe179a3506",
+      "ja": "ルメリア・ベイ"
+    },
+    "IDS_SCN_TARGOVISTE_DAWN_OTTOMAN_BP0TEXT": {
+      "h": "908305c73fbb2ab1",
+      "ja": "夜が明けました。ワラキア軍は退却しなければなりません。"
+    },
+    "IDS_SCN_TARGOVISTE_DAWN_WALLACHIAN_BP0TEXT": {
+      "h": "47efe1acd327118e",
+      "ja": "夜が明けましたが、敵は撃破されておらずスルタンも健在なので、撤退して戦場を敵に明け渡さなければなりません。"
+    },
+    "IDS_CUSTOMUNITNAME_96": {
+      "h": "349d4cc812136b95",
+      "ja": "アルバニアの射石砲"
+    },
+    "IDS_CUSTOMUNITNAME_97": {
+      "h": "dc2f8ea41addcb0d",
+      "ja": "ナポリ手銃兵"
+    },
+    "IDS_CUSTOMUNITNAME_98": {
+      "h": "aa3530c7a112cf24",
+      "ja": "アルバニア手銃兵"
+    },
+    "IDS_CUSTOMUNITNAME_99": {
+      "h": "afe5454d8fbb93bf",
+      "ja": "ヴェネツィア弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_100": {
+      "h": "b912f33310ce7e83",
+      "ja": "イタリア弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_101": {
+      "h": "f2c32a15c5dc9b86",
+      "ja": "イタリア斧槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_102": {
+      "h": "7da4b36c6ae30169",
+      "ja": "アルバニアの現地投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_103": {
+      "h": "aef11d7a4ef02200",
+      "ja": "アルバニアの農民徴集兵"
+    },
+    "IDS_CUSTOMUNITNAME_104": {
+      "h": "9e51b27a5df70511",
+      "ja": "アルバニアの軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_105": {
+      "h": "d6a3a51785339ce9",
+      "ja": "アルバニアの軽弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_106": {
+      "h": "7879cf8c942a9355",
+      "ja": "アルバニアの軽投槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_107": {
+      "h": "c0b2dd93dd5d2325",
+      "ja": "アルバニアの軽砲"
+    },
+    "IDS_CUSTOMUNITNAME_108": {
+      "h": "df0809bbcfd0a831",
+      "ja": "アルバニア斧槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_109": {
+      "h": "1cf613d20a5a9862",
+      "ja": "イタリア重装兵"
+    },
+    "IDS_CUSTOMGENERAL_60": {
+      "h": "02400f9018afbe86",
+      "ja": "スカンデルベグ"
+    },
+    "IDS_CUSTOMGENERAL_61": {
+      "h": "3f185d9d82c57e61",
+      "ja": "レク・ドゥカジニ"
+    },
+    "IDS_CUSTOMGENERAL_62": {
+      "h": "8b1ebd48c447d0de",
+      "ja": "ニコロ・モネタ"
+    },
+    "IDS_CUSTOMGENERAL_63": {
+      "h": "1f74195c68f797bf",
+      "ja": "タヌシュ・トピア"
+    },
+    "IDS_CUSTOMGENERAL_64": {
+      "h": "a20783b124386f8e",
+      "ja": "バラバン・バデラ"
+    },
+    "IDS_CUSTOMGENERAL_65": {
+      "h": "3b563aba2c44ac0f",
+      "ja": "オスマンのベイ"
+    },
+    "IDS_AUTO_MARKER_38": {
+      "h": "81645980aead19f9",
+      "ja": "オスマン軍の野営地"
+    },
+    "IDS_AUTO_MARKER_37": {
+      "h": "84e8b1219a618918",
+      "ja": "クルイェ城"
+    },
+    "IDS_AUTO_MARKER_39": {
+      "h": "4d147df469fad081",
+      "ja": "クルイェの町"
+    },
+    "IDS_AUTO_MARKER_40": {
+      "h": "0af74db38a8e3386",
+      "ja": "バカオアニ"
+    },
+    "IDS_AUTO_MARKER_41": {
+      "h": "cdcf081cceadf7fc",
+      "ja": "ムンテニイ・デ・ジョス"
+    },
+    "IDS_AUTO_MARKER_42": {
+      "h": "936564fcc5cc9976",
+      "ja": "コルブ"
+    },
+    "IDS_AUTO_MARKER_43": {
+      "h": "27ed452188f94c5d",
+      "ja": "キトク"
+    },
+    "IDS_AUTO_MARKER_44": {
+      "h": "a83d38ed9d1fcbcb",
+      "ja": "プスカシ"
+    },
+    "IDS_AUTO_MARKER_45": {
+      "h": "7c5030337d2c9e22",
+      "ja": "ヴァスルイ方面"
+    },
+    "IDS_AUTO_MARKER_46": {
+      "h": "fc023c09f8136043",
+      "ja": "ビルラド川"
+    },
+    "IDS_CUSTOMGENERAL_66": {
+      "h": "d4715247808605dc",
+      "ja": "ヴォイヴォダ・ステファン3世"
+    },
+    "IDS_CUSTOMGENERAL_67": {
+      "h": "634526cf29c01c3e",
+      "ja": "ハディム・スレイマン・パシャ"
+    },
+    "IDS_CUSTOMGENERAL_68": {
+      "h": "1cdcaad933ba5475",
+      "ja": "タタール軍指揮官"
+    },
+    "IDS_CUSTOMGENERAL_69": {
+      "h": "f5502f2c63e220fa",
+      "ja": "ミハーイ・ファンツ"
+    },
+    "IDS_CUSTOMGENERAL_70": {
+      "h": "a59edb7fea2f6f82",
+      "ja": "ポーランド軍指揮官"
+    },
+    "IDS_CUSTOMGENERAL_71": {
+      "h": "252a8e3e8feef403",
+      "ja": "モルダヴィアのボヤール"
+    },
+    "IDS_CUSTOMUNITNAME_110": {
+      "h": "0097371d2bd56fca",
+      "ja": "レフェギイ"
+    },
+    "IDS_CUSTOMUNITNAME_111": {
+      "h": "6663f2ba6931a02a",
+      "ja": "ハンガリーのクリペアティとアルマティ"
+    },
+    "IDS_CUSTOMUNITNAME_112": {
+      "h": "812410f54f51c708",
+      "ja": "モルダヴィアの軽弩兵"
+    },
+    "IDS_CUSTOMUNITNAME_113": {
+      "h": "8a6c6a2c5d200cfd",
+      "ja": "トランシルヴァニア手銃兵"
+    },
+    "IDS_CUSTOMUNITNAME_114": {
+      "h": "ffa2c3f7d37abb96",
+      "ja": "モルダヴィアの射石砲"
+    },
+    "IDS_CUSTOMUNITNAME_115": {
+      "h": "43ce7a5308c01305",
+      "ja": "カラライシ軽騎兵"
+    },
+    "IDS_CUSTOMUNITNAME_116": {
+      "h": "b2eb465c94453b7b",
+      "ja": "ペデストラシ槍兵"
+    },
+    "IDS_CUSTOMUNITNAME_117": {
+      "h": "d8f1ccb0c53ca697",
+      "ja": "アルカシ"
+    },
+    "IDS_CUSTOMUNITNAME_118": {
+      "h": "1941ceeed0b34814",
+      "ja": "アルカシ散兵"
+    },
+    "IDS_CUSTOMUNITNAME_119": {
+      "h": "99b7aa18ab5a1b81",
+      "ja": "タタール軽騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_120": {
+      "h": "653683c9b78d4f15",
+      "ja": "タタール騎馬弓兵"
+    },
+    "IDS_CUSTOMUNITNAME_121": {
+      "h": "17cee10ec24c33aa",
+      "ja": "タタール貴族"
+    },
+    "IDS_SCN_VASLUI1_BP0TEXT": {
+      "h": "0fbb444f1a705bb1",
+      "ja": "左翼側の丘から角笛と太鼓の音が聞こえてくる！"
+    },
+    "IDS_SCN_VASLUI2_BP0TEXT": {
+      "h": "40fcd52f49fd4892",
+      "ja": "谷のさらに奥から角笛と太鼓の音が聞こえてくる！"
+    },
+    "IDS_SCN_VASLUI3_BP0TEXT": {
+      "h": "1a3dcb380ccfd21f",
+      "ja": "ポドゥル・インナルトの橋が崩落し、オスマン軍の増援が川を渡るのを妨げた！"
+    },
+    "IDS_AUTO_MARKER_47": {
+      "h": "4792a0d10a9e353d",
+      "ja": "ポドゥル・インナルト"
+    },
+    "IDS_TERRAIN_ENCLOSED": {
+      "h": "1aa4f3d6ea5b4c93",
+      "ja": "浅瀬"
+    },
+    "IDS_SCN_VASLUI4_BP0TEXT": {
+      "h": "0e478fcd3e4ebeaa",
+      "ja": "ステファンは楽士たちに角笛と太鼓を鳴らさせ、オスマン軍を谷の奥へおびき寄せている。"
+    },
+    "IDS_SCN_VASLUI5_BP0TEXT": {
+      "h": "938d5a93545ae340",
+      "ja": "ステファンは伏兵からオスマン軍の注意をそらすため、西の丘で角笛と太鼓を鳴らすよう楽士たちに命じた！"
+    },
+    "IDS_SCN_VASLUI6_BP0TEXT": {
+      "h": "dce074f902bae03a",
+      "ja": "伏兵部隊がビルラド川を渡れるようになりました！"
+    },
+    "IDS_SCN_VASLUI7_BP0TEXT": {
+      "h": "31f23afaebda44e1",
+      "ja": "シュテファンは楽士たちに角笛と太鼓を鳴らさせ、オスマン軍を谷のさらに奥へ誘い込む。~~モルダヴィア軍は谷を横切る防御用の堀を掘り、セーケイ人、レフェギ、ハンガリーの重装歩兵を配置している。これを支えるのはモルダヴィアとポーランドの重騎兵で、両翼にはモルダヴィアの軽騎兵が並ぶ。最外側の両翼は射石砲と軽歩兵が守る。左翼ではシュテファン3世が強力な伏兵部隊を指揮している。作戦は、オスマン軍を正面攻撃に誘い込み、そこへシュテファンの部隊で一撃を加えるというものだ。戦闘開始時、全軍がオスマン軍の視界の外にある。バルラド川はほとんど渡河できないように見えるが、伏兵部隊が前進する際には渡れる場所がある。"
+    }
+  }
+}

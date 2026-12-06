@@ -1,0 +1,541 @@
+{
+  "source": "Campaigns/0Hypothetical/TEXT1.TXT",
+  "entries": {
+    "IDS_CAMPAIGN_NAME": {
+      "h": "257b6750aa99d943",
+      "ja": "クイックバトル"
+    },
+    "IDS_CAMPAIGN_TEXT": {
+      "h": "5603a240455ddaed",
+      "ja": "歴史上の対戦相手同士による仮想戦です。戦争中に起きた小規模な戦闘のいくつかを表現しています。こうした戦闘は詳細な記録に乏しいことが多く、想像をめぐらす余地があります。~~戦場マップ、編成、シナリオの種類は、これらのシナリオをプレイするたびに自動的に新しく生成されます。これらの設定をより細かく管理したい場合は、メインメニューでカスタム戦闘を選び、敵対する軍の編成リストや戦闘の規模を指定してください。"
+    },
+    "IDS_HYPO_AngloNormanAngloNorman": {
+      "h": "c3a91bef3cbc4bed",
+      "ja": "ティンシュブレーの戦役 1106年"
+    },
+    "IDS_HYPO_AngloNormanFrench": {
+      "h": "a60303a8518357d9",
+      "ja": "英仏戦争 1110年"
+    },
+    "IDS_HYPO_AngloNormanScottish": {
+      "h": "a0531d6686f94167",
+      "ja": "スコットランドのイングランド侵攻 1138年"
+    },
+    "IDS_HYPO_AngloNormanWelsh": {
+      "h": "bb4130676951cc1f",
+      "ja": "ノルマンによるグウィネズ侵攻 1073年"
+    },
+    "IDS_HYPO_AngloSaxonScots": {
+      "h": "e77e2bbf718be0aa",
+      "ja": "イングランドによるスコットランド侵攻 1054年"
+    },
+    "IDS_HYPO_AngloSaxonWelsh": {
+      "h": "de32be93380163f3",
+      "ja": "イングランドによるウェールズ侵攻 1062年"
+    },
+    "IDS_HYPO_BalticDanish1": {
+      "h": "df8aca36c196290f",
+      "ja": "1：北方十字軍 1147年"
+    },
+    "IDS_HYPO_BalticDanish2": {
+      "h": "42913ca6089e00f6",
+      "ja": "2：北方十字軍 1219年"
+    },
+    "IDS_HYPO_BohemianAustrian": {
+      "h": "c7404bb17ceb0ece",
+      "ja": "マイルベルクの戦役 1082年"
+    },
+    "IDS_HYPO_BohemianHungarian": {
+      "h": "fca73a9e4675d0dd",
+      "ja": "クレッセンブルンの戦役 1260年"
+    },
+    "IDS_HYPO_BohemianImperial": {
+      "h": "17053e15968cb237",
+      "ja": "1：フルメツの戦役 1126年"
+    },
+    "IDS_HYPO_BretonFrench": {
+      "h": "2216b64167310595",
+      "ja": "ブルターニュのアンジュー侵攻 1066年"
+    },
+    "IDS_HYPO_BretonNorman": {
+      "h": "4b6883b7f2e04d50",
+      "ja": "ブルターニュ・ノルマン戦争 1065年"
+    },
+    "IDS_HYPO_BulgarianCuman": {
+      "h": "ee43c809ec7eb5fa",
+      "ja": "クマン・ブルガール戦争 1118年"
+    },
+    "IDS_HYPO_BulgarianRussian": {
+      "h": "dc4e14225c6fe897",
+      "ja": "フセヴォロド3世の遠征 1182年"
+    },
+    "IDS_HYPO_CumanHungarian": {
+      "h": "b51e861dfcb28293",
+      "ja": "ハンガリー・クマン戦争 1210年"
+    },
+    "IDS_HYPO_EnglishFrench1": {
+      "h": "3f2c21326cb50b7f",
+      "ja": "1：フランスのノルマンディー侵攻 1174年"
+    },
+    "IDS_HYPO_EnglishNorman": {
+      "h": "3a03a39f129282b8",
+      "ja": "1066年の戦役"
+    },
+    "IDS_HYPO_EnglishNorwegian": {
+      "h": "3a03a39f129282b8",
+      "ja": "1066年の戦役"
+    },
+    "IDS_HYPO_EnglishWelsh1": {
+      "h": "8f1bb368e510fe67",
+      "ja": "1：イングランドによるウェールズ侵攻 1157年"
+    },
+    "IDS_HYPO_EnglishWelsh2": {
+      "h": "14ca7524b452fe88",
+      "ja": "2：イングランドによるウェールズ侵攻 1163年"
+    },
+    "IDS_HYPO_FreeCantonDanish": {
+      "h": "3edde856a0fd58eb",
+      "ja": "ディトマルシェン侵攻 1219年"
+    },
+    "IDS_HYPO_FreeCantonGerman": {
+      "h": "7319531f4f339b8b",
+      "ja": "シュテディンガー十字軍 1233年"
+    },
+    "IDS_HYPO_FrenchGerman1": {
+      "h": "ee4d8375445fd03c",
+      "ja": "ブーヴィーヌの戦役 1214年"
+    },
+    "IDS_HYPO_GermanBaltic": {
+      "h": "b62bf01511e90fc2",
+      "ja": "北方十字軍 1147年"
+    },
+    "IDS_HYPO_GermanDanish": {
+      "h": "99af1070edb26d07",
+      "ja": "1：ボルンヘーヴェドの戦役 1227年"
+    },
+    "IDS_HYPO_GermanMongol": {
+      "h": "e025905e00b6370e",
+      "ja": "モンゴル侵攻 1241年"
+    },
+    "IDS_HYPO_GermanPolish1": {
+      "h": "c6e5356e1cf6fa1a",
+      "ja": "1：フンツフェルトの戦役 1109年"
+    },
+    "IDS_HYPO_HungarianAustrian": {
+      "h": "e2fd3ae8d1bce4ec",
+      "ja": "1：ハンガリー・オーストリア戦争 1242年"
+    },
+    "IDS_HYPO_HungarianGerman1": {
+      "h": "479b5737407603eb",
+      "ja": "ハインリヒ3世の遠征 1051年"
+    },
+    "IDS_HYPO_HungarianMongol": {
+      "h": "e025905e00b6370e",
+      "ja": "モンゴル侵攻 1241年"
+    },
+    "IDS_HYPO_HungarianRussian1": {
+      "h": "75a6052897f46025",
+      "ja": "1：イシュトヴァーン2世の遠征 1123年"
+    },
+    "IDS_HYPO_HungarianRussian2": {
+      "h": "0882b20842221c02",
+      "ja": "2：ベーラ3世の遠征 1188年"
+    },
+    "IDS_HYPO_HungarianRussian3": {
+      "h": "53de9bda30f2310a",
+      "ja": "3：アンドラーシュ2世の遠征 1206年"
+    },
+    "IDS_HYPO_INTRO_AngloNormanAngloNorman": {
+      "h": "a41d7b3fc0ae223b",
+      "ja": "1105年から1106年にかけて、イングランド王ヘンリー1世は、兄のノルマンディー公ロベールとノルマンディーで戦った。"
+    },
+    "IDS_HYPO_INTRO_AngloNormanFrench": {
+      "h": "7dfc3902881bd025",
+      "ja": "1109年から1113年にかけて、イングランド王ヘンリー1世とフランス王ルイ6世は、ノルマンディーの帰属をめぐって決着のつかない戦争を繰り広げた。"
+    },
+    "IDS_HYPO_INTRO_AngloNormanScottish": {
+      "h": "566dce49c8484078",
+      "ja": "1138年、スコットランド王デイヴィッド1世がイングランドに侵攻し、ノーサラートンの戦いに至った。"
+    },
+    "IDS_HYPO_INTRO_AngloNormanWelsh": {
+      "h": "9c796a70474b1e2f",
+      "ja": "1073年、ノルマン人がウェールズのグウィネズ王国に侵攻した。"
+    },
+    "IDS_HYPO_INTRO_AngloSaxonScots": {
+      "h": "c1f6f6b884e75fb5",
+      "ja": "1054年、証聖王エドワードはノーサンブリア伯をスコットランドに派遣し、マクベスに対抗するマルカムを支援させた。"
+    },
+    "IDS_HYPO_INTRO_AngloSaxonWelsh": {
+      "h": "fb0f7b92a23be2f5",
+      "ja": "1062年、アングロ・サクソン王国は、長年の国境襲撃への報復として、ウェールズへの一連の懲罰遠征を開始した。"
+    },
+    "IDS_HYPO_INTRO_BalticDanish1": {
+      "h": "acee4b0ddfccb37b",
+      "ja": "1147年、ドイツ、デンマーク、ポーランドの軍は、異教徒の西スラヴ系ヴェンド人に対する十字軍に参加した。"
+    },
+    "IDS_HYPO_INTRO_BalticDanish2": {
+      "h": "7309d0676e69efc2",
+      "ja": "1219年、デンマーク王ヴァルデマー2世は異教徒のエストニアに軍を上陸させ、リンダニッセ（現在のタリン）の戦いが起こった。"
+    },
+    "IDS_HYPO_INTRO_BohemianAustrian": {
+      "h": "919f4c115f0e48a2",
+      "ja": "1082年、ボヘミア公ヴラチスラフ2世はオーストリアに侵攻し、マイルベルクの戦いで辺境伯レオポルト2世と対峙した。"
+    },
+    "IDS_HYPO_INTRO_BohemianHungarian": {
+      "h": "af945f81efd02872",
+      "ja": "1260年、ボヘミア王国とハンガリー王国はオーストリア公国とシュタイアーマルク公国の領有をめぐって開戦し、クレッセンブルンの戦いで頂点に達した。"
+    },
+    "IDS_HYPO_INTRO_BohemianImperial": {
+      "h": "e6a47075a759d309",
+      "ja": "1125年にボヘミア公ヴラディスラフ1世が死去すると、後継をめぐって、弟のソビェスラフ1世とモラヴィアの従兄弟であるオロモウツ・ブルノ公オットー2世が争った。後者はドイツ王ロタール3世の援助を求め、フルメツの戦いに至った。"
+    },
+    "IDS_HYPO_INTRO_BretonFrench": {
+      "h": "52f2cfa2fd1fa530",
+      "ja": "1066年、ブルターニュ公コナン2世はアンジュー公国に侵攻した。遠征は、彼が乗馬用手袋に仕込まれた毒で死んだことで終わり、ノルマンディー公ウィリアムが最有力の容疑者とされた。"
+    },
+    "IDS_HYPO_INTRO_BretonNorman": {
+      "h": "64a1561d36a05a4d",
+      "ja": "1065年、ブルターニュ公コナン2世とノルマンディー公ウィリアム（のちの征服王）の間で戦争が勃発し、ディナンの戦いに至った。"
+    },
+    "IDS_HYPO_INTRO_BulgarianCuman": {
+      "h": "477d8ae445111163",
+      "ja": "12世紀初頭、クマン人のハン、アイェパはヴォルガ・ブルガールへたびたび襲撃をかけたが、ついにブルガール人に毒殺された。"
+    },
+    "IDS_HYPO_INTRO_BulgarianRussian": {
+      "h": "095226f598c21561",
+      "ja": "13世紀の変わり目に、ウラジーミル大公フセヴォロド3世ユーリエヴィチは、ヴォルガ・ブルガールへ繰り返し襲撃を行った。"
+    },
+    "IDS_HYPO_INTRO_CumanHungarian": {
+      "h": "06e27d504cb7204c",
+      "ja": "アンドラーシュ2世の治世、クマン人によるハンガリー襲撃は重大な問題となった。"
+    },
+    "IDS_HYPO_INTRO_EnglishFrench1": {
+      "h": "57898f7780dadf4f",
+      "ja": "1174年、フランス王ルイ7世はノルマンディーに侵攻し、ルーアンを包囲した。しかし城塞が陥落する前にヘンリー2世がアンジュー軍を率いて到着し、ルイは撤退を余儀なくされた。"
+    },
+    "IDS_HYPO_INTRO_EnglishNorman": {
+      "h": "0c5d46e3a9a8f958",
+      "ja": "1066年、ハロルド王のイングランドは、北からはノルウェー王ハーラル・ハードラーダに、南からはノルマンディー公ウィリアムに侵攻された。"
+    },
+    "IDS_HYPO_INTRO_EnglishNorwegian": {
+      "h": "0c5d46e3a9a8f958",
+      "ja": "1066年、ハロルド王のイングランドは、北からはノルウェー王ハーラル・ハードラーダに、南からはノルマンディー公ウィリアムに侵攻された。"
+    },
+    "IDS_HYPO_INTRO_EnglishWelsh1": {
+      "h": "b9c92a97e2bea715",
+      "ja": "1157年、ヘンリー2世は、グウィネズ王オワイン・アプ・グルフィズをチェシャーの国境から追い払うため、北ウェールズに侵攻した。"
+    },
+    "IDS_HYPO_INTRO_EnglishWelsh2": {
+      "h": "14cd75bb9375c8ea",
+      "ja": "1163年、ヘンリー2世は、デヒューバース公リース・アプ・グルフィズによるノルマン人支配地への攻撃を受け、南西ウェールズに侵攻した。"
+    },
+    "IDS_HYPO_INTRO_FreeCantonDanish": {
+      "h": "31395f3d4d9aa655",
+      "ja": "1219年、デンマークはディトマルシェンを征服した。その支配は、1227年のボルンヘーヴェドの戦いでデンマーク軍内のディトマルシェン部隊が寝返り、デンマークが壊滅的な敗北を喫するまでしか続かなかった。"
+    },
+    "IDS_HYPO_INTRO_FreeCantonGerman": {
+      "h": "df28de11d82eb59b",
+      "ja": "1233年、教皇グレゴリウス9世は、ブレーメン近郊のヴェーザー川と下ハンテ川の間の湿地帯に位置する、農民のシュテディンガー共和国に対する十字軍を発した。"
+    },
+    "IDS_HYPO_INTRO_FrenchGerman1": {
+      "h": "5cf7d1fba2c59e3c",
+      "ja": "1214年、イングランド王ジョンと神聖ローマ皇帝オットー4世の同盟軍がフランス王フィリップ2世と戦い、フランス軍と帝国軍の間でブーヴィーヌの戦いが起こった。"
+    },
+    "IDS_HYPO_INTRO_GermanBaltic": {
+      "h": "acee4b0ddfccb37b",
+      "ja": "1147年、ドイツ、デンマーク、ポーランドの軍は、異教徒の西スラヴ系ヴェンド人に対する十字軍に参加した。"
+    },
+    "IDS_HYPO_INTRO_GermanDanish": {
+      "h": "02a6de845709c16b",
+      "ja": "1227年、デンマークの拡張主義に対抗して、北ドイツ軍はデンマーク領のホルシュタインを攻撃し、ボルンヘーヴェドの戦いに至った。"
+    },
+    "IDS_HYPO_INTRO_GermanMongol": {
+      "h": "420d42ea8d6d9bbd",
+      "ja": "1241年、モンゴルの襲撃部隊がザクセンに入り、マイセンを略奪した。"
+    },
+    "IDS_HYPO_INTRO_GermanPolish1": {
+      "h": "83a2c9822e2c8496",
+      "ja": "1109年、ドイツ王ハインリヒ5世はポーランドのボレスワフ3世（曲がり口公）に対して遠征し、フンツフェルト（プシェ・ポレ）の戦いに至った。"
+    },
+    "IDS_HYPO_INTRO_HungarianAustrian": {
+      "h": "5869657073900547",
+      "ja": "1242年、ハンガリー王ベーラ4世はオーストリアに侵攻し、前年のモンゴル侵攻の際に割譲された3つの郡を放棄するようフリードリヒ2世公に迫った。"
+    },
+    "IDS_HYPO_INTRO_HungarianGerman1": {
+      "h": "b35a236a7fd7e1a7",
+      "ja": "1042年から1052年にかけて、神聖ローマ皇帝ハインリヒ3世はハンガリー王国に対して4度の遠征を行った。"
+    },
+    "IDS_HYPO_INTRO_HungarianMongol": {
+      "h": "63bf18f4dbde8078",
+      "ja": "1241年、モンゴルはハンガリーに侵攻し、同時により小規模な陽動部隊でポーランドにも侵攻した。ハンガリー軍はモヒで、ポーランド軍はレグニツァで敗れた。"
+    },
+    "IDS_HYPO_INTRO_HungarianRussian1": {
+      "h": "05dca2f731486f68",
+      "ja": "1123年、ハンガリー王イシュトヴァーン（ステファン）2世は、追放されたヴォルィーニ公ヤロスラフ・スヴャトポルコヴィチの復位を助けるため、ルーシのヴォルィーニ公国に侵攻した。"
+    },
+    "IDS_HYPO_INTRO_HungarianRussian2": {
+      "h": "91b67eed38e47e2c",
+      "ja": "1188年、ハンガリー王ベーラ3世はルーシのハーリチ公国に侵攻した。"
+    },
+    "IDS_HYPO_INTRO_HungarianRussian3": {
+      "h": "700c4a88745a5444",
+      "ja": "1206年から1234年にかけて、ハンガリー王アンドラーシュ2世はルーシのハーリチ公国に対して幾度も遠征を行った。"
+    },
+    "IDS_HYPO_INTRO_ImperialFeudal1": {
+      "h": "4a0158e22c8357ed",
+      "ja": "1075年、ザクセン貴族によるドイツ王ハインリヒ4世への反乱は、ランゲンザルツァの戦いで頂点に達した。"
+    },
+    "IDS_HYPO_INTRO_IrishIrish": {
+      "h": "aa6c795c1dd426d3",
+      "ja": "1151年、アイルランドのレンスター王国とトモンド王国の戦争は、モーン・モールでの大会戦に発展した。"
+    },
+    "IDS_HYPO_INTRO_IslesScots": {
+      "h": "56dea29e6d9fcf4e",
+      "ja": "1164年、島嶼王ソマーレッドはスコットランド本土に侵攻したが、レンフルーの戦いで敗れて戦死した。"
+    },
+    "IDS_HYPO_INTRO_MongolBulgarian": {
+      "h": "2fbc9326242d29c0",
+      "ja": "1223年から1236年にかけて、モンゴルはヴォルガ・ブルガール国を征服した。"
+    },
+    "IDS_HYPO_INTRO_MongolCuman": {
+      "h": "671064c4cb62fbb1",
+      "ja": "1238年から1241年にかけて、モンゴルはクマン・キプチャク連合を征服した。"
+    },
+    "IDS_HYPO_INTRO_NormanFrench": {
+      "h": "2ca485d8b2320dd3",
+      "ja": "1057年、フランス王アンリ1世とアンジュー伯ジョフロワ・マルテルはノルマンディーに侵攻したが、ヴァラヴィルの戦いでウィリアム公に敗れた。"
+    },
+    "IDS_HYPO_INTRO_NormanIrish": {
+      "h": "f33dd30beb3ea106",
+      "ja": "1169年から1175年にかけて、アングロ・ノルマン軍はアイルランドの大部分を征服した。"
+    },
+    "IDS_HYPO_INTRO_NormanWelsh": {
+      "h": "609ed1c9a8e5f09c",
+      "ja": "1067年、ノルマン人がウェールズのグウェント王国に侵攻した。"
+    },
+    "IDS_HYPO_INTRO_NorwegianDanish1": {
+      "h": "bcb3e18ddac8d6a3",
+      "ja": "1048年から1064年にかけて、ノルウェー王ハーラル・ハードラーダは、ノルウェーに加えてデンマークでも支配を確立しようと、デンマークへたびたび侵攻した。最大のものは1062年であった。"
+    },
+    "IDS_HYPO_INTRO_NorwegianDanish2": {
+      "h": "7081497af0337f69",
+      "ja": "1256年、ノルウェー王ホーコン4世はデンマーク領ハッランドに侵攻した。"
+    },
+    "IDS_HYPO_INTRO_NorwegianScotsIsles": {
+      "h": "991323eb089ea726",
+      "ja": "1098年、ノルウェー王マグヌス3世は、スコットランドの島々に対するノルウェーの支配を再び確立するため、艦隊を率いた。"
+    },
+    "IDS_HYPO_INTRO_NorwegianSwedish": {
+      "h": "08a641f879641d1e",
+      "ja": "1099年、ノルウェー王マグヌス3世は、ダールスランドとヴェストイェータランドを奪取しようとスウェーデンに侵攻した。"
+    },
+    "IDS_HYPO_INTRO_PolishBaltic1": {
+      "h": "e40d7d00dbfa7c00",
+      "ja": "曲がり口公ボレスワフ3世は、異教徒のプロイセンに幾度か侵入した。"
+    },
+    "IDS_HYPO_INTRO_PolishBaltic2": {
+      "h": "18a8f9e5c9c2a8ee",
+      "ja": "1215年、マゾフシェ公コンラト1世は、異教徒のプロイセンへ十字軍を率いたが失敗に終わった。"
+    },
+    "IDS_HYPO_INTRO_PolishBohemian1": {
+      "h": "593f7060189f0bef",
+      "ja": "寛大王ボレスワフ2世は、1076年までポーランド公として、その後1079年に廃位されるまでポーランド王として、ボヘミア、ハンガリー、ルーシへ数度の襲撃を行った。"
+    },
+    "IDS_HYPO_INTRO_PolishCuman1": {
+      "h": "1268930151e45a15",
+      "ja": "1101年、クマン人はポーランドに大規模な襲撃を行った。"
+    },
+    "IDS_HYPO_INTRO_PolishGerman2": {
+      "h": "ceae542174c4507e",
+      "ja": "1157年、皇帝フリードリヒ・バルバロッサはポーランドに侵攻し、ボレスワフ4世を神聖ローマ帝国の臣下とした。"
+    },
+    "IDS_HYPO_INTRO_PolishHungarian1": {
+      "h": "593f7060189f0bef",
+      "ja": "寛大王ボレスワフ2世は、1076年までポーランド公として、その後1079年に廃位されるまでポーランド王として、ボヘミア、ハンガリー、ルーシへ数度の襲撃を行った。"
+    },
+    "IDS_HYPO_INTRO_PolishMongol": {
+      "h": "63bf18f4dbde8078",
+      "ja": "1241年、モンゴルはハンガリーに侵攻し、同時により小規模な陽動部隊でポーランドにも侵攻した。ハンガリー軍はモヒで、ポーランド軍はレグニツァで敗れた。"
+    },
+    "IDS_HYPO_INTRO_PolishRussian1": {
+      "h": "593f7060189f0bef",
+      "ja": "寛大王ボレスワフ2世は、1076年までポーランド公として、その後1079年に廃位されるまでポーランド王として、ボヘミア、ハンガリー、ルーシへ数度の襲撃を行った。"
+    },
+    "IDS_HYPO_INTRO_PolishRussian2": {
+      "h": "bb240729d0f3769b",
+      "ja": "ポーランド大公白公レシェク1世は、治世の大半をルーシのハルィチ・ヴォルィーニ公国との戦争に費やした。"
+    },
+    "IDS_HYPO_INTRO_RussianCuman": {
+      "h": "0a0ee323205e5b7a",
+      "ja": "1093年、ルーシ諸侯の連合軍は、ストゥグナ川の戦いでクマン人に敗れた。"
+    },
+    "IDS_HYPO_INTRO_RussianLithuanian": {
+      "h": "0caeb6bb2a3ca85b",
+      "ja": "1245年、リトアニア大公ミンダウガスはノヴゴロド領に侵攻し、いくつかの都市を占領した。"
+    },
+    "IDS_HYPO_INTRO_RussianMongol": {
+      "h": "639c72d90d7702ac",
+      "ja": "1237年、モンゴルはリャザンの略奪をもってルーシの征服を開始した。ウラジーミル大公ユーリー2世は侵略者を迎え撃つため軍を集めた。"
+    },
+    "IDS_HYPO_INTRO_ScotsEnglish1": {
+      "h": "5040caada813b9f6",
+      "ja": "1174年、スコットランド王ウィリアム1世はノーサンブリアに侵攻し、大軍を3つの縦隊に分けた。"
+    },
+    "IDS_HYPO_INTRO_ScotsNorway": {
+      "h": "3f38e9c97e5cd16b",
+      "ja": "1262年、スコットランド諸島の宗主権をめぐってスコットランド王国とノルウェー王国の間で戦争が勃発した。スコットランド諸島はそれまでノルウェーに臣従していた。1263年の大規模なノルウェー遠征は、艦隊の一部が座礁してラーグスで敗れたことで失敗に終わり、ハーコン王はオークニーに退いて冬を越したが、その間に没した。"
+    },
+    "IDS_HYPO_INTRO_Steppes": {
+      "h": "0fe38092c44752fd",
+      "ja": "1213年、モハ伯領をめぐる継承戦争は、リエージュ司教とブラバント公の間のステッペスの戦いで頂点に達した。"
+    },
+    "IDS_HYPO_INTRO_SwedishBaltic": {
+      "h": "9fa1decb71b9cf7e",
+      "ja": "1220年、スウェーデン王ヨハン・スヴェルケルソンは、異教徒のエストニアへスウェーデンの十字軍を率いた。"
+    },
+    "IDS_HYPO_INTRO_SwedishRussian": {
+      "h": "b16223ffdf5bbc00",
+      "ja": "1240年、ノヴゴロド領へのスウェーデンの侵攻は、ネヴァの戦いで撃退された。"
+    },
+    "IDS_HYPO_INTRO_TeutonicBaltic": {
+      "h": "19fc6c21b7e049d1",
+      "ja": "1233年、ドイツ騎士団は十字軍を率いてプロイセンのポメザニアに進軍した。"
+    },
+    "IDS_HYPO_INTRO_TeutonicLithuanian": {
+      "h": "06a08d9349d478a3",
+      "ja": "1260年、ドイツ騎士団の大軍が異教徒のサモギティアに侵攻し、壊滅的なドゥルベの戦いとなった。"
+    },
+    "IDS_HYPO_INTRO_TeutonicRussian": {
+      "h": "b51e45d7d38e8db9",
+      "ja": "1240年、ドイツ騎士団はノヴゴロド領に侵攻し、プスコフ、イズボルスク、コポリエを占領した。これが2年後の壊滅的なペイプス湖の戦いにつながった。"
+    },
+    "IDS_HYPO_ImperialFeudal1": {
+      "h": "5958bacc690e4abd",
+      "ja": "ランゲンザルツァの戦役 1075年"
+    },
+    "IDS_HYPO_IrishIrish": {
+      "h": "222b02bc34370139",
+      "ja": "モーン・モールの戦役 1151年"
+    },
+    "IDS_HYPO_IslesScots": {
+      "h": "8a376f07b9a6bd75",
+      "ja": "島嶼勢力のスコットランド侵攻 1164年"
+    },
+    "IDS_HYPO_MongolBulgarian": {
+      "h": "0b6c6c90cf4062a4",
+      "ja": "モンゴル侵攻 1230年"
+    },
+    "IDS_HYPO_MongolCuman": {
+      "h": "b5a324a56d342070",
+      "ja": "モンゴル侵攻 1238年"
+    },
+    "IDS_HYPO_NormanFrench": {
+      "h": "4ed13b8f9d31ac59",
+      "ja": "フランスのノルマンディー侵攻 1057年"
+    },
+    "IDS_HYPO_NormanIrish": {
+      "h": "600e84365953ea4e",
+      "ja": "1：ノルマンのアイルランド侵攻 1170年"
+    },
+    "IDS_HYPO_NormanWelsh": {
+      "h": "5e23fb78ee270069",
+      "ja": "ノルマンによるグウェント侵攻 1067年"
+    },
+    "IDS_HYPO_NorwegianDanish1": {
+      "h": "109dfab0f3cf00c9",
+      "ja": "1：デンマーク侵攻 1062年"
+    },
+    "IDS_HYPO_NorwegianDanish2": {
+      "h": "1d0de75d70f4fd7a",
+      "ja": "2：デンマーク侵攻 1256年"
+    },
+    "IDS_HYPO_NorwegianScotsIsles": {
+      "h": "7de2dd723714d41c",
+      "ja": "アイリッシュ海の戦役 1098年"
+    },
+    "IDS_HYPO_NorwegianSwedish": {
+      "h": "4bfe977e368b054e",
+      "ja": "スウェーデン侵攻 1099年"
+    },
+    "IDS_HYPO_PolishBaltic1": {
+      "h": "77debd2171e3dcdf",
+      "ja": "1：ボレスワフ3世の遠征 1115年"
+    },
+    "IDS_HYPO_PolishBaltic2": {
+      "h": "d138e872293b28e5",
+      "ja": "2：北方十字軍 1215年"
+    },
+    "IDS_HYPO_PolishBohemian1": {
+      "h": "d9ea9e568d5d1895",
+      "ja": "1：ボレスワフ2世の遠征 1076年"
+    },
+    "IDS_HYPO_PolishCuman1": {
+      "h": "06ecd426e746c99a",
+      "ja": "クマンの襲撃 1101年"
+    },
+    "IDS_HYPO_PolishGerman2": {
+      "h": "3ab7db92de6f7118",
+      "ja": "2：ポーランド侵攻 1157年"
+    },
+    "IDS_HYPO_PolishHungarian1": {
+      "h": "5ee4b176bbd182b6",
+      "ja": "1：ボレスワフ2世の遠征 1077年"
+    },
+    "IDS_HYPO_PolishMongol": {
+      "h": "e025905e00b6370e",
+      "ja": "モンゴル侵攻 1241年"
+    },
+    "IDS_HYPO_PolishRussian1": {
+      "h": "5ee4b176bbd182b6",
+      "ja": "1：ボレスワフ2世の遠征 1077年"
+    },
+    "IDS_HYPO_PolishRussian2": {
+      "h": "4eea235f37524d0e",
+      "ja": "2：レシェク1世の遠征 1207年"
+    },
+    "IDS_HYPO_RussianCuman": {
+      "h": "784e82dabb8a0ec5",
+      "ja": "ストゥグナ川の戦役 1093年"
+    },
+    "IDS_HYPO_RussianLithuanian": {
+      "h": "5cc1be53524f4f7c",
+      "ja": "1：ノヴゴロド・リトアニア戦争 1245年"
+    },
+    "IDS_HYPO_RussianMongol": {
+      "h": "b5a324a56d342070",
+      "ja": "モンゴル侵攻 1238年"
+    },
+    "IDS_HYPO_ScotsEnglish1": {
+      "h": "e009fb76e1ca22f3",
+      "ja": "1：スコットランドのイングランド侵攻 1174年"
+    },
+    "IDS_HYPO_ScotsNorway": {
+      "h": "74b579807bd75bf9",
+      "ja": "ラーグスの戦役 1263年"
+    },
+    "IDS_HYPO_Steppes": {
+      "h": "0f6a0b02c9e1e62d",
+      "ja": "ステッペスの戦役 1213年"
+    },
+    "IDS_HYPO_SwedishBaltic": {
+      "h": "319ea9108e41f55a",
+      "ja": "北方十字軍 1220年"
+    },
+    "IDS_HYPO_SwedishRussian": {
+      "h": "bfc02638e3feaa05",
+      "ja": "ネヴァの戦役 1240年"
+    },
+    "IDS_HYPO_TeutonicBaltic": {
+      "h": "82463d8d71d5703d",
+      "ja": "北方十字軍 1233年"
+    },
+    "IDS_HYPO_TeutonicLithuanian": {
+      "h": "73bde174d5dcd572",
+      "ja": "北方十字軍 1260年"
+    },
+    "IDS_HYPO_TeutonicRussian": {
+      "h": "13f3ad64d3bb0202",
+      "ja": "北方十字軍 1240年"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source": "TOOLS/Slith_RandomMap/Text1.txt",
+  "entries": {
+    "IDS_P_SLITH_RANDOMMAP": {
+      "h": "97cf20ff6c66b702",
+      "ja": "Slithランダムマッププラグイン"
+    },
+    "IDS_SLITH_RM_HELP": {
+      "h": "32675d22b2d5abd5",
+      "ja": "ヘルプ"
+    },
+    "IDS_SLITH_RM_CREATE": {
+      "h": "567736cc3c21e764",
+      "ja": "マップ作成"
+    },
+    "IDS_END_CAMPAIGN_MSG": {
+      "h": "2eb8fe2dadc1a328",
+      "ja": "この戦闘には勝利したが、次なる戦いが待ち受けている……"
+    }
+  }
+}

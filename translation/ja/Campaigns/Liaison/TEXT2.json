@@ -1,0 +1,161 @@
+{
+  "source": "Campaigns/Liaison/TEXT2.TXT",
+  "entries": {
+    "IDS_SIDENAME_300": {
+      "h": "3b1dd477fc3e2ed3",
+      "ja": "山賊"
+    },
+    "IDS_SIDENAME_301": {
+      "h": "39d16c3dbc60a23e",
+      "ja": "奴隷"
+    },
+    "IDS_SIDENAME_302": {
+      "h": "346d91aac476f589",
+      "ja": "海賊"
+    },
+    "IDS_SIDENAME_303": {
+      "h": "f0fed7e963cebc7c",
+      "ja": "反乱軍"
+    },
+    "IDS_SIDENAME_304": {
+      "h": "75abe986086f8dba",
+      "ja": "独立勢力"
+    },
+    "IDS_SIDENAME_305": {
+      "h": "a2dfe79623a80478",
+      "ja": "異端者"
+    },
+    "IDS_SIDENAME_306": {
+      "h": "0fca4d6c8947b280",
+      "ja": "イベリアの騎士修道会"
+    },
+    "IDS_SIDENAME_307": {
+      "h": "07271677ff7398e9",
+      "ja": "サルデーニャ"
+    },
+    "IDS_SIDENAME_308": {
+      "h": "74f2aa6e51863faa",
+      "ja": "コルシカ"
+    },
+    "IDS_SIDENAME_309": {
+      "h": "014f5d7a75bc8137",
+      "ja": "ベルベル（トゥグルト）"
+    },
+    "IDS_SIDENAME_310": {
+      "h": "48ecd461b6f093fb",
+      "ja": "スオミ"
+    },
+    "IDS_SIDENAME_311": {
+      "h": "69ecfce79424390e",
+      "ja": "ヴェプス"
+    },
+    "IDS_SIDENAME_312": {
+      "h": "838b9fa274c62c61",
+      "ja": "モルドヴィン"
+    },
+    "IDS_SIDENAME_313": {
+      "h": "ef459ddfbcf13328",
+      "ja": "バシキール"
+    },
+    "IDS_SIDENAME_314": {
+      "h": "4ebb3cbb4139f0f6",
+      "ja": "クルド"
+    },
+    "IDS_SIDENAME_315": {
+      "h": "85a46ce524dc78c1",
+      "ja": "カラ・キタイ"
+    },
+    "IDS_SIDENAME_316": {
+      "h": "805a36d7b9d66ead",
+      "ja": "カラハン朝"
+    },
+    "IDS_SIDENAME_317": {
+      "h": "55f418dfeb914ee8",
+      "ja": "エチオピア"
+    },
+    "IDS_SIDENAME_318": {
+      "h": "d9471aaea2af3265",
+      "ja": "ヌビア"
+    },
+    "IDS_SIDENAME_319": {
+      "h": "df2197cd5ebbf0e5",
+      "ja": "テンプル騎士団"
+    },
+    "IDS_SIDENAME_320": {
+      "h": "823c2939cb31cf0e",
+      "ja": "ショア"
+    },
+    "IDS_SIDENAME_321": {
+      "h": "bda1534a5c288129",
+      "ja": "ダワロ"
+    },
+    "IDS_SIDENAME_322": {
+      "h": "836ac8eeb30ce29a",
+      "ja": "ザグウェ"
+    },
+    "IDS_SIDENAME_323": {
+      "h": "842d43f79ab24e67",
+      "ja": "ダモト"
+    },
+    "IDS_SIDENAME_324": {
+      "h": "7d94977e033dee63",
+      "ja": "エチオピア"
+    },
+    "IDS_SIDENAME_325": {
+      "h": "9906153e7520abfa",
+      "ja": "イファト"
+    },
+    "IDS_SIDENAME_326": {
+      "h": "261f575008d8b52c",
+      "ja": "アダル"
+    },
+    "IDS_SIDENAME_327": {
+      "h": "583201c1efbf30eb",
+      "ja": "ガーナ"
+    },
+    "IDS_SIDENAME_328": {
+      "h": "ee5721a5a60b7625",
+      "ja": "マリ"
+    },
+    "IDS_SIDENAME_329": {
+      "h": "b4672cb87ff350ef",
+      "ja": "ガオ"
+    },
+    "IDS_SIDENAME_330": {
+      "h": "72eec4c06a54c416",
+      "ja": "ソンガイ"
+    },
+    "IDS_SIDENAME_331": {
+      "h": "41cc19cc19b7fd68",
+      "ja": "カネム・ボルヌ"
+    },
+    "IDS_SIDENAME_332": {
+      "h": "1752604b17d00efb",
+      "ja": "ソロモン"
+    },
+    "IDS_SIDENAME_333": {
+      "h": "ac883f0dbdffac92",
+      "ja": "アガメ"
+    },
+    "IDS_SIDENAME_334": {
+      "h": "0139ba596c01415f",
+      "ja": "シミエン"
+    },
+    "IDS_SIDENAME_335": {
+      "h": "7a98c6767ed6ba42",
+      "ja": "ダフラク"
+    },
+    "IDS_SIDENAME_336": {
+      "h": "be781830ab380044",
+      "ja": "オグズ"
+    },
+    "IDS_SIDENAME_337": {
+      "h": "2868962694d26f44",
+      "ja": "カソグ"
+    },
+    "IDS_SIDENAME_338": {
+      "h": "191d818710b0c208",
+      "ja": "チェルケス"
+    }
+  }
+}

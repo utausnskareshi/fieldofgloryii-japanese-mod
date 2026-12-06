@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FoG2MedievalJP.Core/FoG2MedievalJP.Core.csproj" />
+    <Project Path="src/FoG2MedievalJP/FoG2MedievalJP.csproj" />
+  </Folder>
+</Solution>

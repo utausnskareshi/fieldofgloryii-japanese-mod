@@ -1,0 +1,37 @@
+{
+  "source": "Multiplayer/MP_SUBLIME_PORTE/TEXT2.TXT",
+  "entries": {
+    "IDS_SCENARIO_APROS_B": {
+      "h": "4044ae442cc900cf",
+      "ja": "アプロス（ビザンツ対カタルーニャ傭兵団）"
+    },
+    "IDS_SCENARIO_SAINT_GEORGE_B": {
+      "h": "4ff47b8906f194a7",
+      "ja": "サン・ジョルジュ（ビザンツ対アカイア公国）"
+    },
+    "IDS_SCENARIO_KOSOVO_O": {
+      "h": "38c6dcc6f197b398",
+      "ja": "コソヴォ（オスマン対セルビア）"
+    },
+    "IDS_SCENARIO_ANKARA_O": {
+      "h": "988c77d17960d612",
+      "ja": "アンカラ（オスマン対ティムール朝）"
+    },
+    "IDS_SCENARIO_VARNA_O": {
+      "h": "a68643feb49860a6",
+      "ja": "ヴァルナ（オスマン対十字軍）"
+    },
+    "IDS_SCENARIO_TARGOVISTE_O": {
+      "h": "59040f1477a61bfd",
+      "ja": "トゥルゴヴィシュテ（オスマン対ワラキア）"
+    },
+    "IDS_SCENARIO_KRUJE_A": {
+      "h": "1aef054d46a1345b",
+      "ja": "クルヤ（アルバニア対オスマン）"
+    },
+    "IDS_SCENARIO_VASLUI_O": {
+      "h": "e4fad8bc33dad5ac",
+      "ja": "ヴァスルイ（オスマン対モルダヴィア）"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source": "Multiplayer/MP_MEDIEVAL/TEXT2.TXT",
+  "entries": {
+    "IDS_SCENARIO_HASTINGS_E": {
+      "h": "a5a21ac0e0bd8773",
+      "ja": "ヘイスティングズ（ノルマン対イングランド）"
+    },
+    "IDS_SCENARIO_TINCHEBRAI_N": {
+      "h": "41e3882096e0b48b",
+      "ja": "タンシュブレ（ノルマン対アングロ・ノルマン）"
+    },
+    "IDS_SCENARIO_TRUTINA_B": {
+      "h": "45d82c6de30524bd",
+      "ja": "トルティナ（ボヘミア対ポーランド）"
+    },
+    "IDS_SCENARIO_CRUG_MAWR_W": {
+      "h": "e251b8e877a41707",
+      "ja": "クルグ・マウル（ウェールズ対アングロ・ノルマン）"
+    },
+    "IDS_SCENARIO_STANDARD_A": {
+      "h": "2187a14643d5e8bc",
+      "ja": "旗の戦い（アングロ・ノルマン対スコットランド）"
+    },
+    "IDS_SCENARIO_STEPPES_B": {
+      "h": "f10932d4879f28a5",
+      "ja": "ステッペス（ブラバント傭兵対リエージュ）"
+    },
+    "IDS_SCENARIO_BOUVINES_F": {
+      "h": "29adc8bdd95bd887",
+      "ja": "ブーヴィーヌ（フランス対帝国）"
+    },
+    "IDS_SCENARIO_OTEPAA_T": {
+      "h": "919509ec9a83e28f",
+      "ja": "オテパー（剣の兄弟団対プスコフ・エストニア連合）"
+    },
+    "IDS_SCENARIO_KALKA_RIVER_R": {
+      "h": "d52d60b4350972a1",
+      "ja": "カルカ川（ロシア対モンゴル）"
+    },
+    "IDS_SCENARIO_BORNHOVED_D": {
+      "h": "8ce49862008b40b5",
+      "ja": "ボーンヘーヴェド（デンマーク対ドイツ）"
+    },
+    "IDS_SCENARIO_PEIPUS_T": {
+      "h": "5a58d00e5bd8fbd6",
+      "ja": "ペイプス湖（ドイツ騎士団対ノヴゴロド）"
+    },
+    "IDS_SCENARIO_KRESSENBRUNN_B": {
+      "h": "1c9fed8361f82d01",
+      "ja": "クレッセンブルン（ボヘミア対ハンガリー）"
+    }
+  }
+}

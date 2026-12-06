@@ -1,0 +1,37 @@
+{
+  "source": "Multiplayer/MP_SOUTH_WEST_EARLY/TEXT2.TXT",
+  "entries": {
+    "IDS_SCENARIO_MONTE_MAGGIORE_N": {
+      "h": "35f7ca6a415f5200",
+      "ja": "モンテ・マッジョーレ（ノルマン対ビザンツ）"
+    },
+    "IDS_SCENARIO_CIVITATE_P": {
+      "h": "c4089e4e87852469",
+      "ja": "チヴィターテ（教皇領対ノルマン）"
+    },
+    "IDS_SCENARIO_CABRA_G": {
+      "h": "27aabedf712a1300",
+      "ja": "カブラ（グラナダ対セビリア）"
+    },
+    "IDS_SCENARIO_SAGRAJAS_M": {
+      "h": "c66127e08d0108c2",
+      "ja": "サグラハス（ムラービト朝対カスティーリャ）"
+    },
+    "IDS_SCENARIO_LEGNANO_L": {
+      "h": "8535f9316efa8395",
+      "ja": "レニャーノ（ロンバルディア同盟対帝国派）"
+    },
+    "IDS_SCENARIO_LAS_NAVAS_DE_TOLOSA_A": {
+      "h": "8484a62fcdd35427",
+      "ja": "ラス・ナバス・デ・トロサ（ムワッヒド朝対カスティーリャ十字軍）"
+    },
+    "IDS_SCENARIO_MONTAPERTI_S": {
+      "h": "67578df4e00de2a7",
+      "ja": "モンタペルティ（ギベリン対ゲルフ）"
+    },
+    "IDS_SCENARIO_BENEVENTO_S": {
+      "h": "b8aedf4285dc0851",
+      "ja": "ベネヴェント（シチリア対フランス十字軍）"
+    }
+  }
+}

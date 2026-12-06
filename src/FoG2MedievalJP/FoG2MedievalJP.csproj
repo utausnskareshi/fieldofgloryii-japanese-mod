@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>FoG2MedievalJP</AssemblyName>
+    <RootNamespace>FoG2MedievalJP</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationIcon>..\..\assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FoG2MedievalJP.Core\FoG2MedievalJP.Core.csproj" />
+  </ItemGroup>
+
+  <!-- Patch payload: translation data, OFL fonts (fetched by build/fetch-fonts.ps1), language icons. -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\translation\ja\**\*.json" LogicalName="tr/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\assets\fonts\*.ttf" LogicalName="fonts/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\assets\textures\*.tga" LogicalName="textures/%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <Target Name="CheckFonts" BeforeTargets="BeforeBuild">
+    <ItemGroup>
+      <_RequiredFont Include="ZenAntique-Regular;BIZUDPMincho-Bold;BIZUDPGothic-Regular;BIZUDPGothic-Bold" />
+      <_MissingFont Include="@(_RequiredFont)" Condition="!Exists('..\..\assets\fonts\%(Identity).ttf')" />
+    </ItemGroup>
+    <Error Condition="'@(_MissingFont)' != ''" Text="Fonts missing: @(_MissingFont). Run build\fetch-fonts.ps1 first." />
+  </Target>
+
+</Project>

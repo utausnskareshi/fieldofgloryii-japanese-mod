@@ -1,0 +1,11 @@
+{
+  "comment": "Unmodified OFL fonts from the official google/fonts repository, pinned to one commit. Fetched by build/fetch-fonts.ps1 and verified by SHA-256.",
+  "repository": "https://github.com/google/fonts",
+  "commit": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
+  "fonts": [
+    { "file": "ZenAntique-Regular.ttf",   "path": "ofl/zenantique/ZenAntique-Regular.ttf",     "sha256": "8c5cf7a136837ee705d06bbc133ea18ac06b7dd284f38aace91f5de36725c315", "license": "licenses/OFL-ZenAntique.txt" },
+    { "file": "BIZUDPMincho-Bold.ttf",    "path": "ofl/bizudpmincho/BIZUDPMincho-Bold.ttf",    "sha256": "99618e39b881597efc03d58706bd194757c968c1bf7a7017a893efead6b1b260", "license": "licenses/OFL-BIZUDPMincho.txt" },
+    { "file": "BIZUDPGothic-Regular.ttf", "path": "ofl/bizudpgothic/BIZUDPGothic-Regular.ttf", "sha256": "258d7156c165f2ff774b6efee637c22c3b950de0d8a10e501137061bc8085d01", "license": "licenses/OFL-BIZUDPGothic.txt" },
+    { "file": "BIZUDPGothic-Bold.ttf",    "path": "ofl/bizudpgothic/BIZUDPGothic-Bold.ttf",    "sha256": "30eba52fc837e8b62c97d4b82e6706583149fb7294e3712dd71a655eaea80a90", "license": "licenses/OFL-BIZUDPGothic.txt" }
+  ]
+}

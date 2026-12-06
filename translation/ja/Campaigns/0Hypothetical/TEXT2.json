@@ -1,0 +1,277 @@
+{
+  "source": "Campaigns/0Hypothetical/TEXT2.TXT",
+  "entries": {
+    "IDS_HYPO_AlmohadMurabit": {
+      "h": "d5a7ff099de20757",
+      "ja": "1：ムワッヒド朝の征服 1145年"
+    },
+    "IDS_HYPO_AragonAlbigensian": {
+      "h": "45fd34536a2b4940",
+      "ja": "1：アルビジョア十字軍 1213年"
+    },
+    "IDS_HYPO_AragonAlmohad": {
+      "h": "5dfc7ee49d5dc034",
+      "ja": "2：マヨルカ征服 1229年"
+    },
+    "IDS_HYPO_AragonMurabit": {
+      "h": "ab6896eea4e4e305",
+      "ja": "1：レコンキスタ 1120年"
+    },
+    "IDS_HYPO_AragonTaifa": {
+      "h": "6703c151c8afeade",
+      "ja": "レコンキスタ 1234年"
+    },
+    "IDS_HYPO_ByzantineKalbid": {
+      "h": "d5b7063239cc521b",
+      "ja": "ビザンツのシチリア侵攻 1038年"
+    },
+    "IDS_HYPO_CastileAlmohad1": {
+      "h": "0b357a91b8899ef4",
+      "ja": "2：ムワッヒド朝の反攻 1195年"
+    },
+    "IDS_HYPO_CastileAlmohad2": {
+      "h": "56ceb503fab16339",
+      "ja": "3：レコンキスタ 1212年"
+    },
+    "IDS_HYPO_CastileAragon1": {
+      "h": "5294c19bdea94bc2",
+      "ja": "三人のサンチョの戦争 1066年"
+    },
+    "IDS_HYPO_CastileNavarre1": {
+      "h": "5294c19bdea94bc2",
+      "ja": "三人のサンチョの戦争 1066年"
+    },
+    "IDS_HYPO_CastileTaifa1": {
+      "h": "e3c0365e2d462761",
+      "ja": "1：レコンキスタ 1060年"
+    },
+    "IDS_HYPO_CastileTaifa2": {
+      "h": "8f92ddd0a5489c2d",
+      "ja": "2：レコンキスタ 1248年"
+    },
+    "IDS_HYPO_FrenchSicilian": {
+      "h": "ecf10cead7709b9c",
+      "ja": "アンジューの侵攻 1266年"
+    },
+    "IDS_HYPO_INTRO_AlmohadMurabit": {
+      "h": "617fc91aba2f1569",
+      "ja": "1132年から1147年にかけて、ベルベル人のムワッヒド派はアフリカのムラービト朝を征服した。"
+    },
+    "IDS_HYPO_INTRO_AragonAlbigensian": {
+      "h": "4bf79c7ddf2d3197",
+      "ja": "1213年、アラゴン王ペドロ（ペロ）2世は、アラゴン、カタルーニャ、カタリ派の兵からなる連合軍を率い、シモン4世・ド・モンフォール率いるアルビジョア十字軍の軍勢と戦った。"
+    },
+    "IDS_HYPO_INTRO_AragonAlmohad": {
+      "h": "36fa87f62dca76bb",
+      "ja": "1229年から1231年にかけて、アラゴン王ジャウメ1世は、ムワッヒド朝が支配するバレアレス諸島を征服した。"
+    },
+    "IDS_HYPO_INTRO_AragonMurabit": {
+      "h": "c7f9b5f25188a9e0",
+      "ja": "1120年、アラゴン・ナバラ王アルフォンソ1世の軍は、クタンダ（サラゴサとバレンシアの間）でムラービト朝の軍を破った。"
+    },
+    "IDS_HYPO_INTRO_AragonTaifa": {
+      "h": "c9c3c7c5f1760253",
+      "ja": "1232年から1238年にかけて、イスラム教徒のバレンシア・タイファは、アラゴン王ジャウメ1世に征服された。"
+    },
+    "IDS_HYPO_INTRO_ByzantineKalbid": {
+      "h": "d8044586f599b89e",
+      "ja": "1038年、ビザンツ皇帝ミカエル4世は、ビザンツ領イタリアのカテパナトからイスラム教徒支配下のシチリアへ侵攻した。"
+    },
+    "IDS_HYPO_INTRO_CastileAlmohad1": {
+      "h": "deca94115020295e",
+      "ja": "1195年、ムワッヒド朝のカリフ、ヤアクーブ・マンスールは、前年のアルフォンソ8世によるセビリア襲撃への報復として、カスティーリャへ遠征した。"
+    },
+    "IDS_HYPO_INTRO_CastileAlmohad2": {
+      "h": "de035616a61ff410",
+      "ja": "1212年、カスティーリャ王アルフォンソ8世は、カスティーリャ、アラゴン、ポルトガル、ナバラの各王国の軍を率い、ムワッヒド朝に対する十字軍を起こした。ムワッヒド朝は1195年のアラルコスの勝利ののち、キリスト教徒の都市をいくつも奪っていた。"
+    },
+    "IDS_HYPO_INTRO_CastileAragon1": {
+      "h": "ff9c6e13f6f925b5",
+      "ja": "1065年から1067年にかけて、サンチョ大王の孫たちの間で戦争が行われ、一方はカスティーリャのサンチョ2世、もう一方はナバラのサンチョ4世とアラゴンのサンチョ・ラミレスであった。"
+    },
+    "IDS_HYPO_INTRO_CastileNavarre1": {
+      "h": "ff9c6e13f6f925b5",
+      "ja": "1065年から1067年にかけて、サンチョ大王の孫たちの間で戦争が行われ、一方はカスティーリャのサンチョ2世、もう一方はナバラのサンチョ4世とアラゴンのサンチョ・ラミレスであった。"
+    },
+    "IDS_HYPO_INTRO_CastileTaifa1": {
+      "h": "e7bdfd5ec77ea96e",
+      "ja": "1060年頃、レオン王フェルナンド1世はイスラム教徒のサラゴサ・タイファに侵攻し、そのアミールを臣従させた。"
+    },
+    "IDS_HYPO_INTRO_CastileTaifa2": {
+      "h": "39db0420db6a9e5d",
+      "ja": "1248年、イスラム教徒のセビリア・タイファは、カスティーリャ王フェルナンド3世に陥落した。"
+    },
+    "IDS_HYPO_INTRO_FrenchSicilian": {
+      "h": "dd686febd872d39b",
+      "ja": "1266年、教皇ウルバヌス4世の招きに応じ、アンジュー伯シャルル1世はシチリア王国に侵攻した。ホーエンシュタウフェン家の王マンフレートを倒し、教皇の祝福のもと、王国を自らのものとするためであった。"
+    },
+    "IDS_HYPO_INTRO_ImperialSicilian": {
+      "h": "acc9f128a20fa9b0",
+      "ja": "1191年、神聖ローマ皇帝ハインリヒ6世は、故ウィリアム2世王の正統な継承者である妻コンスタンツェの権利に基づき、庶出のタンクレード王からシチリア王国を奪おうと、ナポリと北アプーリアで遠征を行った。"
+    },
+    "IDS_HYPO_INTRO_ItalianImperial": {
+      "h": "92c0a298e983dde1",
+      "ja": "1176年、神聖ローマ皇帝フリードリヒ1世バルバロッサが、北イタリアのロンバルディア同盟諸都市に自らの意思を押し付けようとした5度目にして最後の試みは、レニャーノの戦いでの敗北に終わった。"
+    },
+    "IDS_HYPO_INTRO_ItalianSicilian": {
+      "h": "6bcec9a2dd07832a",
+      "ja": "1237年、神聖ローマ皇帝にしてシチリア王のフリードリヒ2世は、北イタリア諸都市の第二次ロンバルディア同盟と戦争を行い、コルテヌオーヴァの戦いに至った。"
+    },
+    "IDS_HYPO_INTRO_MarinidAlmohad": {
+      "h": "4d3c0a106c21a42c",
+      "ja": "1244年から1269年にかけて、ベルベル人のマリーン朝はアフリカのムワッヒド朝を征服した。"
+    },
+    "IDS_HYPO_INTRO_MurabitArab": {
+      "h": "48cf3a5a3c4cf038",
+      "ja": "1080年、すでに現在のモロッコ、西サハラ、モーリタニアの大半をベルベル人のムラービト派の支配下に置き、マラケシュの町を建設していたユースフ・イブン・ターシュフィーンは、現在のアルジェリアにあるトレムセン王国を征服した。"
+    },
+    "IDS_HYPO_INTRO_MurabitCastile": {
+      "h": "9c4c1596ee4ce26e",
+      "ja": "1086年、モロッコのベルベル人のムラービト派の指導者ユースフ・イブン・ターシュフィーンは、イベリア半島アンダルスのイスラム教徒タイファ君主たちから、レオン・カスティーリャ王アルフォンソ6世の侵食から領土を守るよう招かれた。"
+    },
+    "IDS_HYPO_INTRO_MurabitTaifa": {
+      "h": "789918c237beb3f9",
+      "ja": "1090年から1094年にかけて、ユースフ・イブン・ターシュフィーン率いる北アフリカのベルベル人ムラービト朝は、アンダルス（現在のスペイン南部・中部）のイスラム教徒タイファ諸王国の大半を併合した。"
+    },
+    "IDS_HYPO_INTRO_NormanArab": {
+      "h": "23566be252f7e995",
+      "ja": "1061年、ノルマン人はイスラム教徒支配下のシチリアに侵攻した。"
+    },
+    "IDS_HYPO_INTRO_NormanByzantine1": {
+      "h": "f78e08f44ae91694",
+      "ja": "1041年、ノルマン人率いる軍はアプーリアのモンテマッジョーレの戦いでビザンツ軍を破った。"
+    },
+    "IDS_HYPO_INTRO_NormanByzantine2": {
+      "h": "b0e71ed95cb81a72",
+      "ja": "1060年から1071年にかけて、ノルマン人はイタリアに残るビザンツ領を征服した。"
+    },
+    "IDS_HYPO_INTRO_NormanLombard": {
+      "h": "8afd67f7ea7fa3ac",
+      "ja": "1053年のチヴィターテの戦いののち、ノルマン人は南イタリアに残るロンバルド人の領地を少しずつ征服し続けた。"
+    },
+    "IDS_HYPO_INTRO_NormanPapal": {
+      "h": "78702c3d93932ffe",
+      "ja": "1053年、ノルマン人は北アプーリアのチヴィターテで教皇軍を破った。"
+    },
+    "IDS_HYPO_INTRO_PapalSicilian": {
+      "h": "a332ce57f9b7658f",
+      "ja": "1229年、神聖ローマ皇帝にしてシチリア王のフリードリヒ2世が十字軍からの帰途にあった間に、教皇グレゴリウス9世はシチリア王国へ侵攻する軍を派遣した。"
+    },
+    "IDS_HYPO_INTRO_PortugalAlmohad": {
+      "h": "906396a7341259a6",
+      "ja": "1179年から1184年にかけて、ムワッヒド朝は最近ポルトガルに奪われた都市の多くを取り戻したが、リスボンは奪還できなかった。"
+    },
+    "IDS_HYPO_INTRO_PortugalLeon": {
+      "h": "13d2d11d8705ed01",
+      "ja": "1140年、成立したばかりのポルトガル王国の王アフォンソ1世は、レオン王アルフォンソ7世の支配下にあったガリシアに侵攻した。"
+    },
+    "IDS_HYPO_INTRO_PortugalMurabit": {
+      "h": "1887965db17e7594",
+      "ja": "1139年、ポルトガル伯アフォンソ・エンリケスは、オーリッケの戦いでコルドバのムラービト朝総督ムハンマド・アッ＝ズバイル・イブン・ウマルを破った。この勝利により、アフォンソ・エンリケスはポルトガル初代の王と宣言された。"
+    },
+    "IDS_HYPO_INTRO_PortugalTaifa": {
+      "h": "f7cb8c2785469e6c",
+      "ja": "1249年、アルガルヴェの攻略をもって、ポルトガルによるレコンキスタは終わりを迎えた。"
+    },
+    "IDS_HYPO_ImperialSicilian": {
+      "h": "67d691bb136f04bb",
+      "ja": "シチリア継承戦争 1191年"
+    },
+    "IDS_HYPO_ItalianImperial": {
+      "h": "162d2f667593cdce",
+      "ja": "教皇派・皇帝派戦争 1176年"
+    },
+    "IDS_HYPO_ItalianSicilian": {
+      "h": "7b438e7cd0ff731f",
+      "ja": "教皇派・皇帝派戦争 1237年"
+    },
+    "IDS_HYPO_MarinidAlmohad": {
+      "h": "d084c717733b56b9",
+      "ja": "2：マリーン朝の征服 1260年"
+    },
+    "IDS_HYPO_MurabitArab": {
+      "h": "064705b79bc79e1d",
+      "ja": "ムラービト朝の征服 1080年"
+    },
+    "IDS_HYPO_MurabitCastile": {
+      "h": "b8b3f717186fd008",
+      "ja": "1：ムラービト朝の征服 1086年"
+    },
+    "IDS_HYPO_MurabitTaifa": {
+      "h": "d613da2bd1fac89a",
+      "ja": "ムラービト朝の征服 1092年"
+    },
+    "IDS_HYPO_NormanArab": {
+      "h": "fb198af519bb8ef1",
+      "ja": "イタリアのノルマン人 1061年"
+    },
+    "IDS_HYPO_NormanByzantine1": {
+      "h": "37e2a0acb709b393",
+      "ja": "1：イタリアのノルマン人 1041年"
+    },
+    "IDS_HYPO_NormanByzantine2": {
+      "h": "af4a5c82912d623a",
+      "ja": "2：イタリアのノルマン人 1068年"
+    },
+    "IDS_HYPO_NormanLombard": {
+      "h": "9df2404f29b0c04f",
+      "ja": "イタリアのノルマン人 1055年"
+    },
+    "IDS_HYPO_NormanPapal": {
+      "h": "fbe0a2d8d677a223",
+      "ja": "イタリアのノルマン人 1053年"
+    },
+    "IDS_HYPO_PapalSicilian": {
+      "h": "f74de1089a745159",
+      "ja": "教皇派・皇帝派戦争 1229年"
+    },
+    "IDS_HYPO_PortugalAlmohad": {
+      "h": "f4a6b90dae19994a",
+      "ja": "2：ムワッヒド朝の反攻 1181年"
+    },
+    "IDS_HYPO_PortugalLeon": {
+      "h": "f2b5797ef2211e23",
+      "ja": "ポルトガル・レオン戦争 1140年"
+    },
+    "IDS_HYPO_PortugalMurabit": {
+      "h": "d699608ab1d06b5d",
+      "ja": "1：レコンキスタ 1139年"
+    },
+    "IDS_HYPO_PortugalTaifa": {
+      "h": "a3fe1b0ec6f5bab7",
+      "ja": "レコンキスタ 1249年"
+    },
+    "IDS_HYPO_ItalianItalian": {
+      "h": "63bfcf0cbcc2af22",
+      "ja": "教皇派・皇帝派戦争 1260年"
+    },
+    "IDS_HYPO_INTRO_ItalianItalian": {
+      "h": "34ae5b501a76cf25",
+      "ja": "1260年、教皇派のフィレンツェと皇帝派のシエナの戦争は、モンタペルティの戦いで頂点に達した。"
+    },
+    "IDS_HYPO_CastileMarinid": {
+      "h": "b0642e4ae189e936",
+      "ja": "4：マリーン朝の反攻 1275年"
+    },
+    "IDS_HYPO_INTRO_CastileMarinid": {
+      "h": "1197b227f57bcf49",
+      "ja": "1275年、モロッコのマリーン朝の君主アブー・ユースフは、グラナダのムハンマド2世の要請により、軍を率いてジブラルタル海峡を渡り、カスティーリャに進軍した。"
+    },
+    "IDS_HYPO_GranadineMarinid": {
+      "h": "e2698c6590dc6881",
+      "ja": "レコンキスタ 1292年"
+    },
+    "IDS_HYPO_INTRO_GranadineMarinid": {
+      "h": "c47217102682264f",
+      "ja": "1292年、グラナダのムハンマド2世はカスティーリャと取り決めを結んだ。彼が陽動としてマリーン朝支配地を襲撃し、その間にカスティーリャがタリファを包囲するというものであった。"
+    },
+    "IDS_HYPO_GranadineCastile": {
+      "h": "af5992425f9866d2",
+      "ja": "レコンキスタ 1295年"
+    },
+    "IDS_HYPO_INTRO_GranadineCastile": {
+      "h": "cc4286b8766f5120",
+      "ja": "1295年、グラナダのムハンマド2世はカスティーリャの国境の要塞をいくつか奪ったが、その後、反撃に直面することとなった。"
+    }
+  }
+}
